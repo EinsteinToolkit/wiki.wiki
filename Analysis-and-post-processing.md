@@ -4,7 +4,23 @@
 
 This page collects information on existing tools which can be used to analyse data produced using the Einstein Toolkit. See also [Visualization of simulation results](Visualization-of-simulation-results).
 
-\_\_TOC\_\_
+**Contents**
+
+- [SimulationTools](#simulationtools)
+- [PostCactus](#postcactus)
+- [yt](#yt)
+- [PyCactus](#pycactus)
+- [rugutils](#rugutils)
+- [scidata](#scidata)
+- [pyGWAnalysis](#pygwanalysis)
+- [POWER](#power)
+- [SkyNet](#skynet)
+- [Kuibit](#kuibit)
+- [watpy](#watpy)
+  - [Requirements](#requirements)
+  - [Features](#features)
+- [MayaWaves](#mayawaves)
+- [aurel](#aurel)
 
 ## SimulationTools
 

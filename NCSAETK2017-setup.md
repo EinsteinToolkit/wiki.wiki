@@ -79,7 +79,7 @@ Please familiarize yourself with the information in the handouts before the scho
 - a web broswer with JavaScript support to run jupyter notebooks. Try it [here](https://try.jupyter.org/).
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/BW-VisIt-gateway.png" title="VisIt setup. Click to enlarge." />
+<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/BW-VisIt-gateway.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/BW-VisIt-gateway.png" title="VisIt setup. Click to enlarge." alt="VisIt setup. Click to enlarge." width="300" /></a>
 <figcaption>VisIt setup. Click to enlarge.</figcaption>
 </figure>
 
@@ -112,7 +112,7 @@ To use `sshfs` with BlueWaters you need to do the following:
     sshfs -o ssh_command="ssh traXXX@bwbay.ncsa.illinois.edu ssh" h2ologin:/ ~/bw
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/winscp2.png" title="WinSCP setup. Click to enlarge." />
+<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/winscp2.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/winscp2.png" title="WinSCP setup. Click to enlarge." alt="WinSCP setup. Click to enlarge." width="300" /></a>
 <figcaption>WinSCP setup. Click to enlarge.</figcaption>
 </figure>
 

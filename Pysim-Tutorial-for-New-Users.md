@@ -85,7 +85,7 @@ and at the gnuplot prompt type:
 This plots the data in column 3 (rho) as a function of the data in column 2 (time).
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/rho_of_time.png" title="rho_of_time.png" />
+<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/rho_of_time.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/rho_of_time.png" title="rho_of_time.png" alt="rho_of_time.png" width="300" /></a>
 <figcaption>rho_of_time.png</figcaption>
 </figure>
 
@@ -96,7 +96,7 @@ A consistent picture can be seen by plotting the minimum of the lapse:
     p 'admbase::lapse.minimum.asc' u 2:3 w lp
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/Lapse_of_time.png" title="Lapse_of_time.png" />
+<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/Lapse_of_time.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/Lapse_of_time.png" title="Lapse_of_time.png" alt="Lapse_of_time.png" width="300" /></a>
 <figcaption>Lapse_of_time.png</figcaption>
 </figure>
 

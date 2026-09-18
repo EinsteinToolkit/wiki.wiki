@@ -25,7 +25,7 @@ This page collects information on existing tools which can be used to analyse da
 ## SimulationTools
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/datavisualisation.png" title="datavisualisation.png" />
+<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/datavisualisation.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/datavisualisation.png" title="datavisualisation.png" alt="datavisualisation.png" width="300" /></a>
 <figcaption>datavisualisation.png</figcaption>
 </figure>
 

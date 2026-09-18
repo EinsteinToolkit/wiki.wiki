@@ -30,7 +30,7 @@ Below are the ET volunteers who will be presenting or heading parts of the sessi
 
 ### Hands on exercises
 
-<table border="1"><tbody><tr><td>Activity </td></tr><tr><td>Running and extending (par-file) of two provided examples: perturbed, <a href="https://github.com/EinsteinToolkit/wiki/blob/main/assets/Onepuncture.par">single BH</a>, and perturbed, single TOV star </td></tr><tr><td>Hands-on: Using visualization tools to look at meaningful quantities ( TOV profile evolutions ) (<a href="https://svn.einsteintoolkit.org/documents/Workshop_Spring_2012/handson_sviz/handson_sviz.pdf">slides</a>) </td></tr><tr><td>Create movie of either BH+GW or TOV oscillations using VisIt (<a href="http://www.tapir.caltech.edu/~pmoesta/handson_viz.pdf">slides</a>, <a href="https://svn.einsteintoolkit.org/documents/Workshop_Spring_2012/handson_viz/rho.final.session">TOV session file</a>, <a href="http://www.physics.gatech.edu/~rhaas3/Workshop_Spring_2012/rho.rl4.h5.xz">TOV data file</a>, <a href="https://svn.einsteintoolkit.org/documents/Workshop_Spring_2012/handson_viz/psi4.volume.session">Psi4 session file</a>, <a href="http://www.physics.gatech.edu/~rhaas3/Workshop_Spring_2012/psir.h5.xz">Psi4 data file</a>) </td></tr><tr><td>Hands-on: Implement your own thorn (neutron star tracking), and visualize it, in teams of about 5 people (<a href="http://www.tapir.caltech.edu/~pmoesta/handson_analysis.pdf">http://www.tapir.caltech.edu/~pmoesta/handson_analysis.pdf</a>), more information at end of wiki </td></tr></tbody></table>
+<table border="1"><tbody><tr><td>Activity </td></tr><tr><td>Running and extending (par-file) of two provided examples: perturbed, <a href="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Onepuncture.par">single BH</a>, and perturbed, single TOV star </td></tr><tr><td>Hands-on: Using visualization tools to look at meaningful quantities ( TOV profile evolutions ) (<a href="https://svn.einsteintoolkit.org/documents/Workshop_Spring_2012/handson_sviz/handson_sviz.pdf">slides</a>) </td></tr><tr><td>Create movie of either BH+GW or TOV oscillations using VisIt (<a href="http://www.tapir.caltech.edu/~pmoesta/handson_viz.pdf">slides</a>, <a href="https://svn.einsteintoolkit.org/documents/Workshop_Spring_2012/handson_viz/rho.final.session">TOV session file</a>, <a href="http://www.physics.gatech.edu/~rhaas3/Workshop_Spring_2012/rho.rl4.h5.xz">TOV data file</a>, <a href="https://svn.einsteintoolkit.org/documents/Workshop_Spring_2012/handson_viz/psi4.volume.session">Psi4 session file</a>, <a href="http://www.physics.gatech.edu/~rhaas3/Workshop_Spring_2012/psir.h5.xz">Psi4 data file</a>) </td></tr><tr><td>Hands-on: Implement your own thorn (neutron star tracking), and visualize it, in teams of about 5 people (<a href="http://www.tapir.caltech.edu/~pmoesta/handson_analysis.pdf">http://www.tapir.caltech.edu/~pmoesta/handson_analysis.pdf</a>), more information at end of wiki </td></tr></tbody></table>
 
 # Developer's workshop
 
@@ -153,7 +153,7 @@ list of votes on topics:
 
 ### Erik Schnetter's Paper
 
-- Performance and Optimization Abstractions for Large Scale Heterogeneous Systems in the Cactus/Chemora Framework: [Media:xscale2013.pdf](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Xscale2013.pdf)
+- Performance and Optimization Abstractions for Large Scale Heterogeneous Systems in the Cactus/Chemora Framework: [Media:xscale2013.pdf](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Xscale2013.pdf)
 
 ### Staggered A-field Evolution
 

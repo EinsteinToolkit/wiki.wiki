@@ -2,7 +2,7 @@
 
 <div style="border: 2px solid black; padding: 4px">
 
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/warning.png" title="warning.png" width="24" alt="warning.png" />
+<img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/warning.png" title="warning.png" width="24" alt="warning.png" />
 <span style="color:red">**This tutorial is obsolete.**</span>
 Please use: the [jupyter based one instead](http://einsteintoolkit.org/documentation/new-user-tutorial)
 
@@ -105,7 +105,7 @@ and at the gnuplot prompt type:
 This plots the data in column 3 (rho) as a function of the data in column 2 (time).
 
 <figure>
-<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/rho_of_time.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/rho_of_time.png" title="rho_of_time.png" alt="rho_of_time.png" width="300" /></a>
+<a href="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/rho_of_time.png"><img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/rho_of_time.png" title="rho_of_time.png" alt="rho_of_time.png" width="300" /></a>
 <figcaption>rho_of_time.png</figcaption>
 </figure>
 
@@ -116,7 +116,7 @@ A consistent picture can be seen by plotting the minimum of the lapse:
     p 'admbase-lapse.minimum.asc' u 2:3 w lp
 
 <figure>
-<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/Lapse_of_time.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/Lapse_of_time.png" title="Lapse_of_time.png" alt="Lapse_of_time.png" width="300" /></a>
+<a href="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Lapse_of_time.png"><img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Lapse_of_time.png" title="Lapse_of_time.png" alt="Lapse_of_time.png" width="300" /></a>
 <figcaption>Lapse_of_time.png</figcaption>
 </figure>
 

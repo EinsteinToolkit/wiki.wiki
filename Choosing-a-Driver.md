@@ -21,7 +21,7 @@ This thornlist provides a basic Cactus checkout, with CarpetX, and its required 
 3.  GRMHD evolution code AsterX
 
 <figure>
-[carpetx.th](https://github.com/EinsteinToolkit/wiki/blob/main/assets/carpetx.th)
+[carpetx.th](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/carpetx.th)
 <figcaption>carpetx.th</figcaption>
 </figure>
 

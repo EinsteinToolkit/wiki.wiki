@@ -1,6 +1,6 @@
 <p align="left">
   <a href="https://einsteintoolkit.org/">
-    <img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/et-logo.png" alt="Einstein Toolkit" width="180" />
+    <img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/et-logo.png" alt="Einstein Toolkit" width="180" />
   </a>
 </p>
 

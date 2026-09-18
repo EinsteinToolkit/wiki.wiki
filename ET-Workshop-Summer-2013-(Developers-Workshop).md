@@ -119,7 +119,7 @@ list of votes on topics:
 
 ### Erik Schnetter's Paper
 
-- Performance and Optimization Abstractions for Large Scale Heterogeneous Systems in the Cactus/Chemora Framework: [Media:xscale2013.pdf](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Xscale2013.pdf)
+- Performance and Optimization Abstractions for Large Scale Heterogeneous Systems in the Cactus/Chemora Framework: [Media:xscale2013.pdf](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Xscale2013.pdf)
 
 ### Staggered A-field Evolution
 

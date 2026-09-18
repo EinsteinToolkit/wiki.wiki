@@ -226,12 +226,12 @@ In summary: GetDependentFunctions({{varnum, gridpart}, ...}, bin) -\>
 #### Whiteboard snapshots
 
 <figure>
-<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/wb0.jpg"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/wb0.jpg" title="Discussion on GPU and changes in the make system" alt="Discussion on GPU and changes in the make system" width="300" /></a>
+<a href="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/wb0.jpg"><img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/wb0.jpg" title="Discussion on GPU and changes in the make system" alt="Discussion on GPU and changes in the make system" width="300" /></a>
 <figcaption>Discussion on GPU and changes in the make system</figcaption>
 </figure>
 
 <figure>
-<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/wb1.jpg"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/wb1.jpg" title="Discussion on scheduling example" alt="Discussion on scheduling example" width="300" /></a>
+<a href="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/wb1.jpg"><img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/wb1.jpg" title="Discussion on scheduling example" alt="Discussion on scheduling example" width="300" /></a>
 <figcaption>Discussion on scheduling example</figcaption>
 </figure>
 

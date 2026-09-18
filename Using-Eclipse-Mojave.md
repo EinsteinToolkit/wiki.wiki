@@ -40,7 +40,7 @@ Installing from the web creates a completely new Cactus installation within the 
 - Regardless of your choice of installation type, filling in the requisite form fields with valid values should enable the "Finish" button.
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/MojaveInstall.png" title="MojaveInstall.png" width="300" />
+<img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/MojaveInstall.png" title="MojaveInstall.png" width="300" />
 <figcaption>MojaveInstall.png</figcaption>
 </figure>
 

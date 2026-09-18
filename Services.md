@@ -3,7 +3,7 @@
 The Einstein Toolkit depends on a number of services managed by the ET maintainers. Here we list each of these, and give any relevant information. Ideally, this page should be sufficient for a maintainer to deal with urgent issues relating to these services in case the primary administrator is unavailable.
 
 On 2018-12-10 and 2018-12-17 Steve Brandt and Roland Haas gave a short introduction to the ET infrastructure services.
-[Here](https://github.com/EinsteinToolkit/wiki/blob/main/assets/ET_web_infrastructure.pdf) are the slides used which may contain information not yet included in this wiki.
+[Here](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/ET_web_infrastructure.pdf) are the slides used which may contain information not yet included in this wiki.
 
 ## Getting Help
 
@@ -36,7 +36,7 @@ On 2018-12-10 and 2018-12-17 Steve Brandt and Roland Haas gave a short introduct
 ### Meeting reminders
 
 Meeting reminders are currently sent by a set of bash scripts running under crontrab of user rhaas on lists.einsteintoolkit.org.
-[weekly reminder scripts](https://github.com/EinsteinToolkit/wiki/blob/main/assets/reminders.zip)
+[weekly reminder scripts](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/reminders.zip)
 
      8 16 * * 3 bash $HOME/bin/carpetx_reminder.sh
     15 17 * * Wed bash $HOME/bin/ET_reminder.sh
@@ -90,7 +90,7 @@ github is used by gitter.im to authenticate users but access to <https://gitter.
 - a regular bitbucket repository at <https://bitbucket.org/einsteintoolkit/tickets> owned by the einsteintoolkit organization
 - default page has been changed to be "Issues" rather than code
 - a [web-hook](https://bitbucket.org/einsteintoolkit/tickets/admin/addon/admin/bitbucket-webhooks/bb-webhooks-repo-admin) has been set up to contact <https://einsteintoolkit.org/hooks/issued_changed.php?secret=XXX> for ticket change notifications where XXX is to be found in <https://bitbucket.org/einsteintoolkit/www/src/master/hooks/issue_changed.php#lines-50>
-- conversion from trac used a [ticket conversion script](https://github.com/EinsteinToolkit/wiki/blob/main/assets/tickets_mod.python) of the [trac2bitbucket](https://bitbucket.org/secdev/trac2bitbucket) code.
+- conversion from trac used a [ticket conversion script](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/tickets_mod.python) of the [trac2bitbucket](https://bitbucket.org/secdev/trac2bitbucket) code.
 
 ## Mailing lists
 

@@ -2961,7 +2961,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/
     - Lean
     - Proca
   - milestones: [from trac](https://trac.einsteintoolkit.org/query?status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&milestone=ET_2018_08&or&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&priority=critical&component=!Mojave&or&priority=blocker&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&component=!Mojave&col=id&col=summary&col=status&col=priority&col=milestone&col=component&col=owner&col=type&col=reporter&order=priority) \[RH\]
-- education working group ([Media:EinsteinToolkit_EducationAndOutreach.pdf](https://github.com/EinsteinToolkit/wiki/blob/main/assets/EinsteinToolkit_EducationAndOutreach.pdf)) \[RH\]
+- education working group ([Media:EinsteinToolkit_EducationAndOutreach.pdf](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/EinsteinToolkit_EducationAndOutreach.pdf)) \[RH\]
 - unanswered question on mailing list / open tickets without responses
 
 Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/006460.html)
@@ -2981,7 +2981,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/
     - Lean
     - Proca
   - milestones: [from trac](https://trac.einsteintoolkit.org/query?status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&milestone=ET_2018_08&or&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&priority=critical&component=!Mojave&or&priority=blocker&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&component=!Mojave&col=id&col=summary&col=status&col=priority&col=milestone&col=component&col=owner&col=type&col=reporter&order=priority) \[RH\]
-- education working group ([Media:EinsteinToolkit_EducationAndOutreach.pdf](https://github.com/EinsteinToolkit/wiki/blob/main/assets/EinsteinToolkit_EducationAndOutreach.pdf)) \[RH\]
+- education working group ([Media:EinsteinToolkit_EducationAndOutreach.pdf](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/EinsteinToolkit_EducationAndOutreach.pdf)) \[RH\]
 - unanswered question on mailing list / open tickets without responses
   - <http://lists.einsteintoolkit.org/pipermail/users/2018-July/006421.html>
   - <http://lists.einsteintoolkit.org/pipermail/users/2018-July/006392.html>
@@ -3016,7 +3016,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/00
 
 <!-- -->
 
-- - [Optimization](https://github.com/EinsteinToolkit/wiki/blob/main/assets/wgopt-update-20180723.pdf): \[RH\]
+- - [Optimization](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/wgopt-update-20180723.pdf): \[RH\]
   - Scheduling: \[SB\]
   - [IllinoisGRMHD](https://docs.google.com/presentation/d/1ojZuRIbr28-sS5uKg7201D2rHcyZNnIAu6O_P-6XQ94/edit?usp=sharing): \[ZE\]
   - Cosmoparticles: \[HW\]
@@ -3091,7 +3091,7 @@ Minutes are here: [here](http://lists.einsteintoolkit.org/pipermail/users/2018-J
 
 ## 2018-06-18
 
-No meeting on 2018-06-18 due to ET meeting at GT. ET meeting [summary slides](https://github.com/EinsteinToolkit/wiki/blob/main/assets/ETWorkshop_Updates_GT2018.pdf).
+No meeting on 2018-06-18 due to ET meeting at GT. ET meeting [summary slides](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/ETWorkshop_Updates_GT2018.pdf).
 
 ## 2018-06-11
 
@@ -3105,7 +3105,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018
 
 - \[ZE\] Working group updates
   - \[ZE\] [IllinoisGRMHD](https://docs.google.com/presentation/d/1NPv2I6MZqgrhMIfLbxYenMmW-ReqYBKd5OudLam69i8/edit?usp=sharing)
-  - \[RH\] [Performance Optimization](https://github.com/EinsteinToolkit/wiki/blob/main/assets/PF-WG-20180527.pdf)
+  - \[RH\] [Performance Optimization](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/PF-WG-20180527.pdf)
 
 Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-May/006295.html)
 

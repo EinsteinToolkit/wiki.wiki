@@ -4,9 +4,9 @@
 
 ### Overview talk
 
-[Zelmani.th](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Zelmani.th)
+[Zelmani.th](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Zelmani.th)
 
-[Roland's slides](https://github.com/EinsteinToolkit/wiki/blob/main/assets/rhaas.pdf)
+[Roland's slides](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/rhaas.pdf)
 
 ### Progress during workshop
 

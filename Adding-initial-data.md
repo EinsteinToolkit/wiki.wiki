@@ -28,7 +28,7 @@ As described in this paper, this slicing has the property that it comes arbitrar
 
 ## Kruskal Solution
 
-As mentioned above, we begin by implementing a Fortran module that evaluates the Kruskal solution at a particular event (t,x,y,z). How to do this is outside the scope of this tutorial; one example implementation is here: [Media:kruskal.F90](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Kruskal.F90).
+As mentioned above, we begin by implementing a Fortran module that evaluates the Kruskal solution at a particular event (t,x,y,z). How to do this is outside the scope of this tutorial; one example implementation is here: [Media:kruskal.F90](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Kruskal.F90).
 
 This module contains a routine that has as its input arguments 4 real numbers t, x, y, and z, describing the spacetime event where the four-metric needs to be evaluated. Its output arguments are alpha, beta^i, and g_ij, which this routine has to fill in. For convenience, this routine also sets the two arguments u and v to the Kruskal coordinates of this event, and two other arguments st and sr to its Schwarzschild coordinates. (Since the metric is spherically symmetric, angular coordinates can be omitted.)
 
@@ -140,7 +140,7 @@ and set the grid functions in the loop only if these conditions hold:
                   betaz(i,j,k) = beta(3)
                end if
 
-For reference, the complete initial data routine is here: [Media:InitialData.F90](https://github.com/EinsteinToolkit/wiki/blob/main/assets/InitialData.F90)
+For reference, the complete initial data routine is here: [Media:InitialData.F90](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/InitialData.F90)
 
 ## CCL Files: Cactus Declarations
 
@@ -166,7 +166,7 @@ It also calculates and stores the Kruskal and Schwarzschild coordinates of every
       kruskal_v
     } "Schwarzschild radius"
 
-The complete file is here: [Media:interface.ccl.txt](https://github.com/EinsteinToolkit/wiki/blob/main/assets/interface.ccl.txt)
+The complete file is here: [Media:interface.ccl.txt](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/interface.ccl.txt)
 
 ### param.ccl
 
@@ -221,7 +221,7 @@ We also set a few parameters of our own:
       (0:* :: ""
     } 1.0e-6
 
-The complete file is here: [Media:param.ccl.txt](https://github.com/EinsteinToolkit/wiki/blob/main/assets/param.ccl.txt)
+The complete file is here: [Media:param.ccl.txt](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/param.ccl.txt)
 
 ### schedule.ccl
 
@@ -250,11 +250,11 @@ ADMBase provides the schedule group "ADMBase_InitialData" for, well, setting up 
 
 Scheduling the initial data routine takes no options, leaving all schedule options at their default values. This means e.g. that this routine is called once for each refinement level (corresponding to "OPTIONS=local"). Also, no grid functions need to be synchronised since all grid points are set, including boundary and ghost points.
 
-The complete file is here: [Media:schedule.ccl.txt](https://github.com/EinsteinToolkit/wiki/blob/main/assets/schedule.ccl.txt)
+The complete file is here: [Media:schedule.ccl.txt](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/schedule.ccl.txt)
 
 ## Setting up and Running an Example
 
-You can obtain a tarball of the complete thorn here: [Media:Kruskal.tar.gz](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Kruskal.tar.gz).
+You can obtain a tarball of the complete thorn here: [Media:Kruskal.tar.gz](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Kruskal.tar.gz).
 
 This section is missing. There are example parameter files in the par subdirectory. It is particularly interesting to run "kruskal-wald-iyer.par", which shows that "numerical apparent horizons" are found after all, although true apparent horizons do not exist. Speak about <http://prd.aps.org/abstract/PRD/v73/i2/e021502> .
 

@@ -11,17 +11,17 @@ The school lectures (**July 31** to **August 2**) will be webcast live via Youtu
 <div>
 
 - <figure>
-  <img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/2017_North_American_Einstein_Toolkit_School_-_Day_1.mp4.jpg" title="Monday recording (click on text, not image). Lecture material" width="360" />
+  <img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/2017_North_American_Einstein_Toolkit_School_-_Day_1.mp4.jpg" title="Monday recording (click on text, not image). Lecture material" width="360" />
   <figcaption><a href="https://www.youtube.com/watch?v=jqgEaUjl23I">Monday recording</a> (click on text, not image). <a href="https://drive.google.com/drive/folders/0B4gNfWainf-5aGNiZ1IyUk9ZN2s?resourcekey=0-LX-8wh16a496FRy1BRYjpw&amp;usp=sharing">Lecture material</a></figcaption>
   </figure>
 
 - <figure>
-  <img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/2017_North_American_Einstein_Toolkit_School_-_Day_2.mp4.jpg" title="Tuesday recording (click on text, not image) Lecture material" width="360" />
+  <img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/2017_North_American_Einstein_Toolkit_School_-_Day_2.mp4.jpg" title="Tuesday recording (click on text, not image) Lecture material" width="360" />
   <figcaption><a href="https://www.youtube.com/watch?v=S3-QkujgSuM">Tuesday recording</a> (click on text, not image) <a href="https://drive.google.com/drive/folders/0B4gNfWainf-5aGNiZ1IyUk9ZN2s?resourcekey=0-LX-8wh16a496FRy1BRYjpw&amp;usp=sharing">Lecture material</a></figcaption>
   </figure>
 
 - <figure>
-  <img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/2017_North_American_Einstein_Toolkit_School_-_Day_3.mp4.jpg" title="Wednesday recording (click on text, not image) Lecture material" width="360" />
+  <img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/2017_North_American_Einstein_Toolkit_School_-_Day_3.mp4.jpg" title="Wednesday recording (click on text, not image) Lecture material" width="360" />
   <figcaption><a href="https://www.youtube.com/watch?v=PzB7ZN0w2sw">Wednesday recording</a> (click on text, not image) <a href="https://drive.google.com/drive/folders/0B4gNfWainf-5aGNiZ1IyUk9ZN2s?resourcekey=0-LX-8wh16a496FRy1BRYjpw&amp;usp=sharing">Lecture material</a></figcaption>
   </figure>
 
@@ -30,7 +30,7 @@ The school lectures (**July 31** to **August 2**) will be webcast live via Youtu
 <li style="display: inline-block;">
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/2017_North_American_Einstein_Toolkit_Workshop_-_Day_1.mp4.jpg" title="Thursday recording (click on text, not image) Shared Google docs" width="360" />
+<img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/2017_North_American_Einstein_Toolkit_Workshop_-_Day_1.mp4.jpg" title="Thursday recording (click on text, not image) Shared Google docs" width="360" />
 <figcaption><a href="https://www.youtube.com/watch?v=9xUWzB6hM-Y">Thursday recording</a> (click on text, not image) <a href="https://drive.google.com/drive/folders/0B4gNfWainf-5VlJVLWx6MFR2Vjg?resourcekey=0-lmlDUSTIZW75LNdHgVje6w&amp;usp=share_link">Shared Google docs</a></figcaption>
 </figure>
 
@@ -38,7 +38,7 @@ The school lectures (**July 31** to **August 2**) will be webcast live via Youtu
 <li style="display: inline-block;">
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/2017_North_American_Einstein_Toolkit_Workshop_-_Day_2.mp4.jpg" title="Friday recording (click on text, not image) Shared Google docs" width="360" />
+<img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/2017_North_American_Einstein_Toolkit_Workshop_-_Day_2.mp4.jpg" title="Friday recording (click on text, not image) Shared Google docs" width="360" />
 <figcaption><a href="https://www.youtube.com/watch?v=yLmPN_kcXkU">Friday recording</a> (click on text, not image) <a href="https://drive.google.com/drive/folders/0B4gNfWainf-5VlJVLWx6MFR2Vjg?resourcekey=0-lmlDUSTIZW75LNdHgVje6w&amp;usp=share_link">Shared Google docs</a></figcaption>
 </figure>
 
@@ -72,14 +72,14 @@ Please [sign up](http://lists.einsteintoolkit.org/mailman/listinfo/workshop-all)
 ### Handouts
 
 Please familiarize yourself with the information in the handouts before the school starts so that you can begin participating right away.
-[This](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Handout-bw.pdf) handout provides details on how to log into **Blue Waters**. [This](https://drive.google.com/file/d/0Bxd8DtQy1EODMVBKZXNYUjZqbEk/view?usp=sharing&resourcekey=0-oIebsdYV3VvFGK5K36JWRA) handout describes how to log into the **jupyter** servers we will use.
+[This](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Handout-bw.pdf) handout provides details on how to log into **Blue Waters**. [This](https://drive.google.com/file/d/0Bxd8DtQy1EODMVBKZXNYUjZqbEk/view?usp=sharing&resourcekey=0-oIebsdYV3VvFGK5K36JWRA) handout describes how to log into the **jupyter** servers we will use.
 
 ### Required Software
 
 - a web broswer with JavaScript support to run jupyter notebooks. Try it [here](https://try.jupyter.org/).
 
 <figure>
-<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/BW-VisIt-gateway.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/BW-VisIt-gateway.png" title="VisIt setup. Click to enlarge." alt="VisIt setup. Click to enlarge." width="300" /></a>
+<a href="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/BW-VisIt-gateway.png"><img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/BW-VisIt-gateway.png" title="VisIt setup. Click to enlarge." alt="VisIt setup. Click to enlarge." width="300" /></a>
 <figcaption>VisIt setup. Click to enlarge.</figcaption>
 </figure>
 
@@ -112,7 +112,7 @@ To use `sshfs` with BlueWaters you need to do the following:
     sshfs -o ssh_command="ssh traXXX@bwbay.ncsa.illinois.edu ssh" h2ologin:/ ~/bw
 
 <figure>
-<a href="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/winscp2.png"><img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/winscp2.png" title="WinSCP setup. Click to enlarge." alt="WinSCP setup. Click to enlarge." width="300" /></a>
+<a href="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/winscp2.png"><img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/winscp2.png" title="WinSCP setup. Click to enlarge." alt="WinSCP setup. Click to enlarge." width="300" /></a>
 <figcaption>WinSCP setup. Click to enlarge.</figcaption>
 </figure>
 
@@ -198,7 +198,7 @@ Leave basedir and sourcebasedir as they are.
 
 - submit a simulation:
 
-Before you submit a simulation, follow the [instructions](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Handout-bw.pdf) on how to get an interactive job on a compute node in the BW handout.  
+Before you submit a simulation, follow the [instructions](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Handout-bw.pdf) on how to get an interactive job on a compute node in the BW handout.  
 Then, submit the simulation with:
 
      $ simfactory/bin/sim submit poisson_test --procs 8 --num-threads 4 --machine=bluewaters-training --walltime 0:10:0

@@ -29,7 +29,7 @@ This combines the three components into a single vector (the precise names of th
 - set the streamline options as shown below
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/streamlineoptions.png" title="streamlineoptions.png" width="1024" />
+<img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/streamlineoptions.png" title="streamlineoptions.png" width="1024" />
 <figcaption>streamlineoptions.png</figcaption>
 </figure>
 
@@ -37,7 +37,7 @@ This combines the three components into a single vector (the precise names of th
 - the final plot should look like this:
 
 <figure>
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/fieldlines.png" title="fieldlines.png" width="640" />
+<img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/fieldlines.png" title="fieldlines.png" width="640" />
 <figcaption>fieldlines.png</figcaption>
 </figure>
 

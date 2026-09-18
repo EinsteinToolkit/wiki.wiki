@@ -2,7 +2,7 @@
 
 <div style="border: 2px solid black; padding: 4px">
 
-<img src="https://raw.githubusercontent.com/EinsteinToolkit/wiki/main/assets/warning.png" title="warning.png" width="24" alt="warning.png" />
+<img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/warning.png" title="warning.png" width="24" alt="warning.png" />
 <span style="color:red">**This tutorial is obsolete.**</span>
 Please use: the [jupyter based one instead](http://einsteintoolkit.org/documentation/new-user-tutorial)
 

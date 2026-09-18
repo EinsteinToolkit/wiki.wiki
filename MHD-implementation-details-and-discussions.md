@@ -73,7 +73,7 @@ During the Cactus workshop, some progress was made on implementing MHD within GR
 Most of these \*M.F90 files have generated and are part of ET already.
 
 Notes on the derivation of the GR divergence cleaning equations:  
-[Rel_cleaning_new.pdf](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Rel_cleaning_new.pdf)  
-[Rel_cleaning_new.tex](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Rel_cleaning_new.tex)
+[Rel_cleaning_new.pdf](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Rel_cleaning_new.pdf)  
+[Rel_cleaning_new.tex](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Rel_cleaning_new.tex)
 
 <sub>Imported from the [Einstein Toolkit wiki](https://docs.einsteintoolkit.org/et-docs/MHD_implementation_details_and_discussions).</sub>

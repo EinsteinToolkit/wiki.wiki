@@ -28,7 +28,7 @@ This should allow us to have 4th order accurate prolongation without buffer zone
 
 - Read through the relevant section of the paper.
 - Discussed whole method and brainstormed how we might implement it.
-- [ Whiteboard](https://github.com/EinsteinToolkit/wiki/blob/main/assets/2017-08-07-whiteboard.pdf)
+- [ Whiteboard](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/2017-08-07-whiteboard.pdf)
 
 ### Tasks for next meeting
 
@@ -61,7 +61,7 @@ Tomorrow we resync, to make sure we all understand all the parts.
 
 Ian:
 
-- [ RK4 expressions](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Prolongation-expressions.pdf) we will use to prolongate.
+- [ RK4 expressions](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Prolongation-expressions.pdf) we will use to prolongate.
 - [ Algorithm notes](Prolongation-Notes)
 
 Eloisa:

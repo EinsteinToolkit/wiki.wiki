@@ -32,8 +32,8 @@ Christian:
 
 To perform Conservative to Primitive variable conversion in MHD for a generic EOS, we need to use code that is not dependent on the adiabatic index, since it will not be constant. Some notes describing a possible way to implement a more generic Newton-Raphson routine have been uploaded, along with some code to perform this task.
 
-Notes: [Con2prim_eosomni.pdf](https://github.com/EinsteinToolkit/wiki/blob/main/assets/Con2prim_eosomni.pdf)
+Notes: [Con2prim_eosomni.pdf](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Con2prim_eosomni.pdf)
 
-Code: [GRHydro_Con2PrimM_pt.c](https://github.com/EinsteinToolkit/wiki/blob/main/assets/GRHydro_Con2PrimM_pt.c)
+Code: [GRHydro_Con2PrimM_pt.c](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/GRHydro_Con2PrimM_pt.c)
 
 <sub>Imported from the [Einstein Toolkit wiki](https://docs.einsteintoolkit.org/et-docs/ET_Workshop_Fall_2011_EOS).</sub>

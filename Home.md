@@ -94,7 +94,7 @@ story voiced proposals, please use the wiki page [Einstein Toolkit Seminar Propo
 
 ## Documentation
 
-- [Choosing a driver; Carpet Vs. CarpetX](https://docs.einsteintoolkit.org/et-docs/index.php?title=Choosing_a_Driver)
+- [Choosing a driver; Carpet Vs. CarpetX](Choosing-a-Driver)
 - Getting Started with the Einstein Toolkit
   - [Obtaining the Einstein Toolkit](https://einsteintoolkit.org/download.html)
   - [Compiling the Einstein Toolkit](https://github.com/einsteintoolkit/jupyter-et/blob/master/tutorial-server/notebooks/CactusTutorial.ipynb)

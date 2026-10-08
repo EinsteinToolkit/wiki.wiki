@@ -6,6 +6,23 @@ This pages lists email threads that should be considered as "answered" for the p
 - Email links are identified using a regular expression `http://lists\.einsteintoolkit\.org/pipermail/users/\d\d\d\d-\w+/\d+\.html` so that you can freely add other text in between
 - all html formatting is ignored
 
+## 2026-09-24
+
+<div style="white-space: pre">
+
+<http://lists.einsteintoolkit.org/pipermail/users/2026-September/010038.html> -- postdoc add
+
+</div>
+
+## 2026-09-17
+
+<div style="white-space: pre">
+
+<http://lists.einsteintoolkit.org/pipermail/users/2026-September/010032.html> -- NR community call
+<http://lists.einsteintoolkit.org/pipermail/users/2026-September/010031.html> -- NR community call
+
+</div>
+
 ## 2026-09-10
 
 <div style="white-space: pre">

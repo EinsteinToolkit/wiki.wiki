@@ -1,9 +1,10 @@
 # Meeting agenda
 
 <details>
-<summary><b>Contents</b> (237 sections)</summary>
+<summary><b>Contents</b> (238 sections)</summary>
 
 - [Chair and Minutes Rotation](#chair-and-minutes-rotation)
+- [2026-10-01](#2026-10-01)
 - [2026-09-24](#2026-09-24)
 - [2026-09-17](#2026-09-17)
 - [2026-09-10](#2026-09-10)
@@ -267,11 +268,11 @@ Chair: Peter, Roland, Deborah, Steve, Zach, Lucas
 
 Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
-## 2026-09-24
+## 2026-10-01
 
 | call chair | minute taker | Working Group Update |
 |------------|--------------|----------------------|
-| Deborah    | Lucas        | (spontaneous)        |
+| Zach       | Roland       | (spontaneous)        |
 
 - ET summer school recordings
 - Transition wiki to GitHub [ticket](https://github.com/EinsteinToolkit/tickets/issues/2256)
@@ -279,6 +280,23 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
   - McLachlan updates
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
+
+[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-October/010046.html)
+
+## 2026-09-24
+
+| call chair | minute taker | Working Group Update |
+|------------|--------------|----------------------|
+| Steve      | Roland       | (spontaneous)        |
+
+- ET summer school recordings
+- Transition wiki to GitHub [ticket](https://github.com/EinsteinToolkit/tickets/issues/2256)
+- Accumulated updates after the release
+  - McLachlan updates
+
+[unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
+
+[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-September/010042.html)
 
 ## 2026-09-17
 

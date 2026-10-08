@@ -1,10 +1,7 @@
-<p align="left">
-  <a href="https://einsteintoolkit.org/">
-    <img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/et-logo.png" alt="Einstein Toolkit" width="180" />
-  </a>
-</p>
-
-# Einstein Toolkit Wiki
+<h1>
+  <a href="https://einsteintoolkit.org/"><img src="https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/et-logo.png" alt="Einstein Toolkit" width=10%></a>
+  Einstein Toolkit Wiki
+</h1>
 
 ## Instructions
 

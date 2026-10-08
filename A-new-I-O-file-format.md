@@ -3,7 +3,7 @@
 ## Thoughts on a rather generic AMR I/O file format and library
 
 (That would be useful for the Einstein Toolkit and related projects)
-This is related to the motivation for [ticket 1033](https://trac.einsteintoolkit.org/ticket/1033) and the discussion on the [mailing list](http://lists.einsteintoolkit.org/pipermail/users/2015-August/004427.html).
+This is related to the motivation for [ticket 1033](https://trac.einsteintoolkit.org/ticket/1033) and the discussion on the [mailing list](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZP4CYA6JTVMAJLDL6ADU4DSUF6VRY5LN).
 
 ## General Thoughts
 

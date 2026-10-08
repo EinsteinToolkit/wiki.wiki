@@ -6,7 +6,7 @@
 
 **Leads:** Eloisa Bentivegna, Helvi Witek
 
-**Approval date:** ET call on [2017-11-27](http://lists.einsteintoolkit.org/pipermail/users/2017-November/005927.html)
+**Approval date:** ET call on [2017-11-27](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/B24WLHDZ77HN7QP7Q2XV3HNEKZ2JP3QL)
 
 **Background:** The study of relativistic effects and strong-field dynamics is playing an increasingly important role in many disciplines related to, but not necessarily overlapping with, gravitational-wave astronomy. The full numerical integration of Einstein’s equation has now been adopted to describe structure formation in the late Universe, high-energy processes near black holes, gravitational-wave emission by exotic objects, and many other phenomena. However, numerical implementations of extensions to GR -- be it in the form of additional fields serving as dark matter candidates, more involved extensions motivated by quantum gravity paradigms or novel initial conditions for inflation -- are still scarce. Many of these effects are expected to be testable with advanced LIGO/Virgo or the space-based LISA mission. In order to match theory with observations it is crucial to prepare the necessary waveform models, which is one of the goals of this working group.
 

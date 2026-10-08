@@ -259,7 +259,7 @@ We are using Zoom to host the Einstein Toolkit meetings. The meeting is sponsore
 
 When adding a topic, please add your **name** next to the item you are proposing.
 
-Minutes should be plain text email, have subject "Meeting minutes for YYYY-MM-DD", and list the call participants. Here is an [example](http://lists.einsteintoolkit.org/pipermail/users/2019-October/007085.html). Please keep the line length to 72 characters or less to avoid broken lines due to reformatting by clients. After the call please send your minutes to <users@einsteintoolkit.org>, find the minutes email in the [archives](http://lists.einsteintoolkit.org/pipermail/users/) and link to it on this page.
+Minutes should be plain text email, have subject "Meeting minutes for YYYY-MM-DD", and list the call participants. Here is an [example](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/H7XOWC2AK3Q44ICMAOXI2LQBS6VQF7X5). Please keep the line length to 72 characters or less to avoid broken lines due to reformatting by clients. After the call please send your minutes to <users@einsteintoolkit.org>, find the minutes email in the [archives](http://lists.einsteintoolkit.org/pipermail/users/) and link to it on this page.
 
 Older meeting agendas and minutes are archived on the page [Archived Meeting Agendas](Archived-Meeting-Agendas) back to August 2017. Links to the minutes before August 2017 are compiled on the page [Phone Call Minutes](Phone-Call-Minutes).
 
@@ -295,7 +295,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-October/010046.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XTEXMTH7PDULQZ4PCQOUYUTPURE7XRH6)
 
 ## 2026-09-24
 
@@ -310,7 +310,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-September/010042.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TBQSNHIZ5BHXGVPP75FKVXAHKZUV6IB5)
 
 ## 2026-09-17
 
@@ -325,7 +325,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-September/010037.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/V6OSKGYRDG55RAAIEG7LVGGSRCFONV4R)
 
 ## 2026-09-10
 
@@ -340,7 +340,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-September/010029.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KMAMYRBWM3VWHP5SM7343WBF5NYMVBUV)
 
 ## 2026-09-03
 
@@ -368,7 +368,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-August/010020.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MX43X63BVSAMUH5BUTCP73ZG6E7AYFTD)
 
 ## 2026-08-20
 
@@ -391,7 +391,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-August/010015.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/S2UEAYKA4AM7KM3OHCSPRCOEBBFVW2XO)
 
 ## 2026-08-13
 
@@ -415,7 +415,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-August/010012.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VKZ3SGWQ6PRJ6267M64QMXBJP6NCOQFI)
 
 ## 2026-08-06
 
@@ -439,7 +439,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-August/010011.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/I5RZPYIOROFALS56OQEPWWXFPNHXHWFL)
 
 ## 2026-07-30
 
@@ -484,7 +484,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-July/009999.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/H5HSYVCV7S4OOZHRGXI466B6ORWC4PTT)
 
 ## 2026-07-16
 
@@ -508,7 +508,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-July/009991.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TRVADGWAH2IJPHNARSB3L4N2QDEOVZQU)
 
 ## 2026-07-09
 
@@ -535,7 +535,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-July/009986.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZQJUGC24FT65OTB4TUV365RXLKY6KX2Q)
 
 ## 2026-07-02
 
@@ -562,7 +562,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-July/009977.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RX5PI6MXKJ5J5V36OPY2COU5MS64V2YK)
 
 ## 2026-06-25
 
@@ -592,7 +592,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-June/009971.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/E3V7QXXEWT2S3O6RIW26NK6ZDNCJJJGI)
 
 ## 2026-06-18
 
@@ -629,7 +629,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-June/009960.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TKYNC7RZ3KRYFTE3224JNL6BCZ6KAUKF)
 
 ## 2026-06-04
 
@@ -662,7 +662,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-June/009946.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CLKFM6BXQLYGERB3I4BWTW3XFGFOHKGA)
 
 ## 2026-05-28
 
@@ -694,7 +694,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-May/009940.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VBPUQDCOYJMJX4LUJDTQF7KG2BKC7I5O)
 
 ## 2026-05-21
 
@@ -726,7 +726,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-May/009937.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JLQMFOYISIK6EITCSXTWTEYGBLWIJYTC)
 
 ## 2026-05-14
 
@@ -758,7 +758,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-May/009935.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/M5AKLU2D7Y7IDUKEXU4UFJ4EL3T52QS5)
 
 ## 2026-05-07
 
@@ -803,7 +803,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-May/009930.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GQTNBJRSDGZNI3R4SRMIHXDGYQJKUY3K)
 
 ## 2026-04-30
 
@@ -848,7 +848,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-April/009927.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CQOYU6WGNPHFLP2ZSLVFAUUDWZINQRFP)
 
 ## 2026-04-23
 
@@ -893,7 +893,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-April/009924.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/76OQ6S5B43W2OI6MMH2IPTO7W4NQJBLQ)
 
 ## 2026-04-16
 
@@ -938,7 +938,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-April/009921.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BZUUGFL3EYERZK4OSWXAIZFL7PZPMGKB)
 
 ## 2026-04-09
 
@@ -983,7 +983,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-April/009917.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OUV57ZJ2X55ZV5ML56LM2WHCAWMKUO3D)
 
 ## 2026-04-02
 
@@ -1028,7 +1028,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-April/009911.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SIBVM5WOAT2OW2WRTRB4BL2UZ6UVUFSO)
 
 ## 2026-03-26
 
@@ -1072,7 +1072,7 @@ No ET call due to [North American Einstein Toolkit Workshop and School](https://
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-April/009912.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VZZKFEJF37ZSJM62F57Q33YQ6IQOAFII)
 
 ## 2026-03-19
 
@@ -1107,7 +1107,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-March/009898.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GU5IE3VXBG2SADFSZHTO6G2RVWIERUJP)
 
 ## 2026-03-05
 
@@ -1132,7 +1132,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-March/009891.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NS4MJHLWBOUSSQ3B3SL22W5UMABWPJ7Y)
 
 ## 2026-02-26
 
@@ -1156,7 +1156,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-February/009885.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MNLKDK4NBDWASRIJGBVJZ46HKOWYOUB5)
 
 ## 2026-02-19
 
@@ -1181,7 +1181,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-February/009881.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/WCUB76MC34LHH6IU5RHB5PJXF7UDJWHX)
 
 ## 2026-02-12
 
@@ -1206,7 +1206,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-February/009876.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GFXZC2T7LU4ZAU4GE5G7MU7J4SP3G5MR)
 
 ## 2026-02-05
 
@@ -1231,7 +1231,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-February/009874.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/6A5OAZMDYADGA2JPEC4GYMURM5XGRZAA)
 
 ## 2026-01-29
 
@@ -1262,7 +1262,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-January/009866.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/WH4C4KX4DAQF3SMU4NOT2VGK6LWPWOCW)
 
 ## 2026-01-22
 
@@ -1292,7 +1292,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-January/009858.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZRJD7ZM2EUT23TEU2VN6SZVANAMFXMEM)
 
 ## 2026-01-15
 
@@ -1309,7 +1309,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-January/009850.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CXEJ25QCA3F2FALFGHT2F2BFNJQQHCHI)
 
 ## 2026-01-08
 
@@ -1326,7 +1326,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2026-January/009849.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FOVJBU46FVMRC4KDHRHSRSWFIGFFC36H)
 
 ## 2025-12-18
 
@@ -1343,7 +1343,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-December/009839.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/WFTSUUS4NOIVRTZRNSEJL224XSQGEBUD)
 
 ## 2025-12-11
 
@@ -1356,7 +1356,7 @@ Not ET call due to APS meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-December/009834.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2BSQJUMCCNNJHFCE2ZUACT4PKOFE3DJW)
 
 ## 2025-12-04
 
@@ -1376,7 +1376,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-December/009830.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZCCTLYVI5YQZNF6WQSX3NBMOYWWS5YEF)
 
 ## 2025-11-13
 
@@ -1388,7 +1388,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-November/009818.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DIPSPRZ6NGITZ2ZBPVSGT4DZRIGJQOQF)
 
 ## 2025-11-06
 
@@ -1401,7 +1401,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-November/009802.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KBN2NEZA2FTC4UEXFF35W5ECOE6FHQTG)
 
 ## 2025-10-30
 
@@ -1415,7 +1415,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-October/009798.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CZLX77ANM56EYPWW3ASOSPO6THSOOOGR)
 
 ## 2025-10-23
 
@@ -1429,7 +1429,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-October/009786.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NELCMUG2OMFN64KLLAHWWKZHGHNMQRIA)
 
 ## 2025-10-16
 
@@ -1443,7 +1443,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-October/009776.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MG6MUOVP67PIVJMEUHZF52LORQKKJ7VL)
 
 ## 2025-10-09
 
@@ -1455,7 +1455,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-October/009772.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EREIRPWSY44LBDIRRCIVRSOEQV6LRBLT)
 
 ## 2025-10-02
 
@@ -1468,7 +1468,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-October/009767.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YFLL3QHJ5EJELWM6RESBNJNGWZWXA75N)
 
 ## 2025-09-25
 
@@ -1481,7 +1481,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-October/009771.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ML34GKQ5OAIUETUEDW25PI3ADDFUX2DQ)
 
 ## 2025-09-18
 
@@ -1494,7 +1494,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-September/009755.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/WJYUBN2PLZDVHBLWP6EDFL37FIRP72SH)
 
 ## 2025-09-11
 
@@ -1506,7 +1506,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-October/009768.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YOPBRFD4BGTTJZUIPRC62CLLX3JPGVPW)
 
 ## 2025-09-04
 
@@ -1518,7 +1518,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-September/009730.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NLMW75PL76XQO7QYCR5OPTRWCBM4WWEM)
 
 ## 2025-08-28
 
@@ -1530,7 +1530,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-August/009716.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ITKB23FECL4Z754MB2ZSCC6LGGQDLD5W)
 
 ## 2025-08-21
 
@@ -1545,7 +1545,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-August/009713.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RKUE7H3OWJBMRNF6UEFCRIFM5XXVADAP)
 
 ## 2025-08-14
 
@@ -1558,7 +1558,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-August/009709.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2A3HHZWPI6IGGYOAXWAW7W7IY3MCXIRP)
 
 ## 2025-08-07
 
@@ -1570,7 +1570,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-August/009710.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2AVKJSHLTV622P6S2HWEQFE3W4L4DOMG)
 
 ## 2025-07-31
 
@@ -1582,7 +1582,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-July/009699.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QV2W7FTZXENN4MKBBMLOCORVFNTBKFYN)
 
 ## 2025-07-24
 
@@ -1594,7 +1594,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-July/009691.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NSXIITDGE3HJ3ZM7IAKXFIQXNZET2C27)
 
 ## 2025-07-17
 
@@ -1606,7 +1606,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-July/009687.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/S2BMD6M5OR4A5PFFOUPO2T7WZQU7BPSJ)
 
 ## 2025-07-10
 
@@ -1618,7 +1618,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-July/009686.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XET5KW4YROEB3DH3QXSHC7TW2HHHS72J)
 
 ## 2025-07-03
 
@@ -1631,7 +1631,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-July/009680.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DKEJBSMW4BTAMV5MUPOCPI5PAJIRBRRZ)
 
 ## 2025-06-26
 
@@ -1644,7 +1644,7 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-June/009666.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FH53ZCQ7FU5AFJEBY256IY5TCYT76XAK)
 
 ## 2025-06-19
 
@@ -1656,11 +1656,11 @@ No ET call on 2025-11-27 due to US Thanksgiving holiday.
   - milestone: "2025-05-29 (0d): Update <https://docs.einsteintoolkit.org/et-docs/Release_Process> with lessons learned "
   - [BBH](https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example) gallery example (Zach) -- not yet done (2024-11 also missing)
   - [Poisson Equation](https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example) gallery example (Steve) -- not yet done
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-June/009663.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7IFP5VUDT57TKARTTO4Q6WG7K4W36OUY)
 
 ## 2025-06-12
 
@@ -1682,11 +1682,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
   - [Axi-dilaton](https://bitbucket.org/einsteintoolkit/tickets/issues/2870/test-black-hole-hair-in-axi-dilaton) gallery example (Deborah) -- not yet done
   - \[<https://github.com/EinsteinToolkit/ExternalLibraries-HDF5/compare/master>...rhaas/systemdirs HDF5\] build failures due to incorrect handling of system include and library directories
   - [2873](https://bitbucket.org/einsteintoolkit/tickets/issues/2873/disable-hard-coded-compiler-options-in) build failures with Silo
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-June/009658.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7JYSWHMEY2I4REDMXXU2GOQRDR2GMZMD)
 
 ## 2025-05-29
 
@@ -1704,11 +1704,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-May/009653.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7XPHD3ZSZCE5KS4NXICM3ZHERVSMA77H)
 
 ## 2025-05-22
 
@@ -1726,11 +1726,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-May/009649.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JDKGRMMEZ4D7VCKHLWUWSBHLG6PM66AX)
 
 ## 2025-05-15
 
@@ -1748,11 +1748,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-May/009643.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IOI5OV4IBNPHCJUZXZLKC4SKHKLVW2DO)
 
 ## 2025-05-08
 
@@ -1770,11 +1770,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-May/009637.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GFTHIQBJX77WDWXFXSUBJAFGYLJLRPHK)
 
 ## 2025-05-01
 
@@ -1792,11 +1792,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-May/009636.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/C6TAPZDD5LTU5RDN43TJBJPJ7DQBZV74)
 
 ## 2025-04-24
 
@@ -1814,11 +1814,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-April/009630.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KETMOBVZD3TORHRKV2FGWR2IGFLJ7ASP)
 
 ## 2025-04-17
 
@@ -1836,11 +1836,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-April/009626.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BPGRLIXGEKZGKEAJTA5KTCZSH24YXFFS)
 
 ## 2025-04-10
 
@@ -1857,11 +1857,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-April/009623.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ISIVP3V2YUJBR36UATJDRUGOGVWIBGQB)
 
 ## 2025-04-03
 
@@ -1878,11 +1878,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-April/009620.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PL3VWESEFUUI45UM3WRQ2FCKII2KFRDG)
 
 ## 2025-03-27
 
@@ -1899,11 +1899,11 @@ No ET call due to [ET Summer school](https://indico.global/event/14071/).
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009592.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MGWGIPOP4JQVQJMAJWI3PXXB6J3VTRLB)
 
 ## 2025-03-20
 
@@ -1928,7 +1928,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009598.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GQ7TS24RXXKRGNQH6UTFJQSKFQJ5TEZX)
 
 ## 2025-03-06
 
@@ -1945,11 +1945,11 @@ No ET call (APS April meeting)
 
 <!-- -->
 
-- [ET US Summer school](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009589.html) Austin, TX June 9-13th \[RH\]
+- [ET US Summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LJSSEYTZPWGC46TSFEXTZ6FQYP6MCRH6) Austin, TX June 9-13th \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009592.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MGWGIPOP4JQVQJMAJWI3PXXB6J3VTRLB)
 
 ## 2025-02-27
 
@@ -1966,7 +1966,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-March/009591.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VIAV6JDFRVU4Q53RVBZ47UHNA6BP2WE2)
 
 ## 2025-02-20
 
@@ -1983,7 +1983,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-February/009583.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/6U7ZBLSNMRDHTSPPZGESPZK7SMMSQ5CA)
 
 ## 2025-02-13
 
@@ -2002,7 +2002,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-February/009574.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FEZA3W4SYM6LYHJKJEANMTJ3MBG5GF3M)
 
 ## 2025-02-06
 
@@ -2021,7 +2021,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-February/009565.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/327RWMNHIZBPEA545XM43SOOTU7MNV5O)
 
 ## 2025-01-30
 
@@ -2041,7 +2041,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-January/009549.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5HUVRJ7W3SIMKIXZWBSPACOR4UT6CHXA)
 
 ## 2025-01-23
 
@@ -2061,7 +2061,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-January/009545.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/T3R2NRORGZURKP3VHCHVIALYEZE6CONY)
 
 ## 2025-01-16
 
@@ -2070,7 +2070,7 @@ No ET call (APS April meeting)
 | Zach       | Lucas        | (spontaneous)        |
 
 - reproducibility issues of data in BNS simulation \[RH\]
-- change in ET release frequency [1](http://lists.einsteintoolkit.org/pipermail/users/2025-January/009536.html) \[RH\]
+- change in ET release frequency [1](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UBBPLAG4CSCIK6XRYURTODCHPLLVV7HE) \[RH\]
 - upcoming ET possible inclusions
   - NewRadX boudcary \[CHC\]
   - Z4c, high priority needs champion and reviewers \[RH\]
@@ -2081,7 +2081,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-January/009539.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/23UOWP3IROHZZ2BA33ET6WM3RZA65DGX)
 
 ## 2025-01-09
 
@@ -2101,7 +2101,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2025-January/009535.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/Y7UOJ3YNRKTDQD7FVLLOV4KZXDKDKHCR)
 
 ## 2024-12-19
 
@@ -2123,7 +2123,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-December/009532.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IUA6HSOQ2GFZLZA7MCKPF3RFTZG5JZ7R)
 
 ## 2024-12-12
 
@@ -2146,7 +2146,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-December/009522.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IFFNKNF2LRE4R2OMTSSXDJQDIRM4TR6D)
 
 ## 2024-12-05
 
@@ -2159,7 +2159,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-December/009522.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IFFNKNF2LRE4R2OMTSSXDJQDIRM4TR6D)
 
 ## 2024-11-28
 
@@ -2184,7 +2184,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-December/009518.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UZSGTY4QUJZZEV6L25DELGXURPWMHQEL)
 
 ## 2024-11-14
 
@@ -2199,7 +2199,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-November/009514.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TWLUBDTRKSK3HEERUMYL3DSDATP75LQO)
 
 ## 2024-11-07
 
@@ -2215,7 +2215,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-November/009509.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/42SITDYBDUK3HHWSF4NCDDSX6GESEJVC)
 
 ## 2024-10-31
 
@@ -2228,7 +2228,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-October/009500.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UGXXMX744TVDVRRYIS5WVL2CLBZ5UVYO)
 
 ## 2024-10-24
 
@@ -2240,7 +2240,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-October/009495.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BEATLJMD7UYVM32S4TYCYFHVB4LS7LM4)
 
 ## 2024-10-17
 
@@ -2252,7 +2252,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-October/009492.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KW76QV3Q2II4VCV4BOIMEP3ZJICCJM6L)
 
 ## 2024-10-10
 
@@ -2264,7 +2264,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-October/009489.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/E4CVJQSFLAFX4NGWLB4BUBTQX3ZSDZQ2)
 
 ## 2024-10-03
 
@@ -2276,7 +2276,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-October/009473.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IYZODLBV5PF4MFA76E6EHO2PVFPGWSNT)
 
 ## 2024-09-26
 
@@ -2288,7 +2288,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-September/009464.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KEX55AGU24GYFPEIL7YZMC2KDTC5BPNA)
 
 ## 2024-09-19
 
@@ -2300,7 +2300,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-September/009455.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MUBJLWZ7BTXKV22C6SL2USZRDKUOUVGQ)
 
 ## 2024-09-12
 
@@ -2312,7 +2312,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-September/009450.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TZBOX2IFF7OPA4N3BAKYAUHZ4BLGTVQ6)
 
 ## 2024-09-05
 
@@ -2324,7 +2324,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-September/009445.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/L4UN4FT6O2W36UBNTLPS3KSWOFR5T7TH)
 
 ## 2024-08-29
 
@@ -2336,7 +2336,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-August/009439.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/I5OFAMM7OB75H3WU6TFMGMSR2YVLC73G)
 
 ## 2024-08-22
 
@@ -2348,7 +2348,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-August/009429.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/WUIVIL5IWH4T7ZS43OAEF4NUO3W32HQP)
 
 ## 2024-08-15
 
@@ -2360,7 +2360,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-August/009424.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IBWJXKI22ZUQMEKDE6FSOQ3PQVMAUUSG)
 
 ## 2024-08-08
 
@@ -2376,7 +2376,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-August/009412.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/72RCU7DORRP5GGWYHP33TYMME7FKRP7V)
 
 ## 2024-08-01
 
@@ -2388,7 +2388,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-August/009403.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/C6HMQ2DCZMRRGD7FEHNDLAAABA3AVULD)
 
 ## 2024-07-25
 
@@ -2400,7 +2400,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-July/009394.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UOF2D7BUUNA54AYQIZGPXYZEXJ53NJRQ)
 
 ## 2024-07-18
 
@@ -2416,7 +2416,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-July/009381.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PUDRXDDWG3HBOFXEHARDHKWW725KYU6Q)
 
 ## 2024-07-11
 
@@ -2432,7 +2432,7 @@ No ET call (APS April meeting)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-July/009378.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/X5TSY2Y6NOKDLJCRCJQWGDQSPRGSS6KR)
 
 ## 2024-07-04
 
@@ -2460,7 +2460,7 @@ No ET call due to US June 4th holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-June/009374.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PEFPLPQPCRJHPU3NSRQBDB7AACR5K4V3)
 
 ## 2024-06-20
 
@@ -2469,7 +2469,7 @@ No ET call due to US June 4th holiday.
 | Lucas      | Roland       | (spontaneous)        |
 
 - ET release [timeline](Release-Details#schedule) \[SB\]
-- Kuibit 1.5 [relased](https://lists.einsteintoolkit.org/pipermail/users/2024-June/009367.html) \[RH\]
+- Kuibit 1.5 [relased](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MIXCSXDDVHXFUZSPA3CTMH26BAWK7AHE) \[RH\]
 - ET CI [tests failing](https://github.com/EinsteinToolkit/tests/actions/runs/9589428001): software issue \[RH\]
 - [gcc14 compatibility](https://bitbucket.org/einsteintoolkit/tickets/issues/2802/compilation-faiulres-in-twopunctures_bbhsf), need to poke Proca&Scalar authors about merging pull requests [Proca](https://bitbucket.org/canuda/proca/pull-requests/6) [Scalar](https://bitbucket.org/canuda/scalar/commits/branch/Fix_TwoPunctures_BBHSF_Incompatible_Pointer_Types) \[RH\]
 - contributions (champion, reviewer):
@@ -2480,7 +2480,7 @@ No ET call due to US June 4th holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-June/009369.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7U5KG3Z36H4BAMZAQO5MHWMSM5V5Z2BZ)
 
 ## 2024-06-13
 
@@ -2500,7 +2500,7 @@ No ET call due to US June 4th holiday.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-June/009357.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/AV7PDTAUQDJYQKVYNOMVP3UQCG66RL4V)
 
 ## 2024-06-06
 
@@ -2524,7 +2524,7 @@ No ET call due to [US ET summer school at LSU](https://www.cct.lsu.edu/Einsteint
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-May/009346.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2QRW273L5YCJCYMCW7YEDSF4REOHX26V)
 
 ## 2024-05-23
 
@@ -2544,7 +2544,7 @@ No ET call due to [US ET summer school at LSU](https://www.cct.lsu.edu/Einsteint
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-May/009343.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/WQUZ7YB2OY7B2V6VFFBRAED25GGBCU7E)
 
 ## 2024-05-16
 
@@ -2564,7 +2564,7 @@ No ET call due to [US ET summer school at LSU](https://www.cct.lsu.edu/Einsteint
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-May/009335.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CWA4UJKVICWPSNHQR7JNOCNFZKEK6F3D)
 
 ## 2024-05-09
 
@@ -2584,7 +2584,7 @@ No ET call due to [US ET summer school at LSU](https://www.cct.lsu.edu/Einsteint
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-May/009320.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EAH34PT3EIJFYNPWZKVWFZBNUQ46NZE7)
 
 ## 2024-05-02
 
@@ -2604,7 +2604,7 @@ No ET call due to [US ET summer school at LSU](https://www.cct.lsu.edu/Einsteint
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-May/009308.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LXBX7EZ63RSA2CFVICM5RQLSGPI525NB)
 
 ## 2024-04-25
 
@@ -2624,7 +2624,7 @@ No ET call due to [US ET summer school at LSU](https://www.cct.lsu.edu/Einsteint
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-April/009298.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GZEUTI56IUUQLH6C2TZHYBZK434K2ZAL)
 
 ## 2024-04-18
 
@@ -2645,7 +2645,7 @@ No ET call due to [US ET summer school at LSU](https://www.cct.lsu.edu/Einsteint
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-April/009289.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/L7NGPX4VI6KQ3BJDO5QYAGPMO7WJKSSF)
 
 ## 2024-04-11
 
@@ -2666,7 +2666,7 @@ No ET call due to [US ET summer school at LSU](https://www.cct.lsu.edu/Einsteint
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-April/009275.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UDCKAHSDWGDY6HKEJIRSPCOWL4I24S7L)
 
 ## 2024-04-04
 
@@ -2696,7 +2696,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-March/009261.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/Y6DQTRODORSHSV56UPYR5TFVH6I3AKER)
 
 ## 2024-03-21
 
@@ -2718,7 +2718,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-March/009256.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/T4R3RNNS7T2Y25EVLS6T4NXNS5JJTFGI)
 
 ## 2024-03-14
 
@@ -2741,7 +2741,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-March/009250.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VUT4QKJMSMQUFC2WFTYPWJUJQR6XVDFX)
 
 ## 2024-03-07
 
@@ -2764,7 +2764,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-March/009242.html)
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XMPJ7NZNQSTOS3TR7S4QWJD7GEUFGVCU)
 
 ## 2024-02-29
 
@@ -2784,7 +2784,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-February/009233.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/D5GUZ4QHO2QNABNFB4CBK6KKB7BCUPYG).
 
 ## 2024-02-22
 
@@ -2804,7 +2804,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-February/009225.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YOLL3KKQQ6UZHUWLVYJMZZFXLEVYDG4B).
 
 ## 2024-02-15
 
@@ -2824,7 +2824,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-February/009215.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BVEM6VAKXVALF7F5DFLIAVWQUSBFG6YB).
 
 ## 2024-02-08
 
@@ -2837,7 +2837,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-February/009210.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PEAW2APOXFOAMZK5QGJZHOQIDC5GKSHF).
 
 ## 2024-02-01
 
@@ -2850,7 +2850,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-February/009199.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XO7UNL3AHGUTDZWP6JXRNFSOCVCVH6OB).
 
 ## 2024-01-25
 
@@ -2862,7 +2862,7 @@ No meeting due to APS April meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-January/009195.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7D7FEFLYIA4FFYNQ6I3PDBFOMDQUKP6W).
 
 ## 2024-01-18
 
@@ -2874,7 +2874,7 @@ TBD
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-January/009186.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZEFHGNXMN7MTGRV5ZIODEC3NRRFDDCCM).
 
 ## 2024-01-11
 
@@ -2888,7 +2888,7 @@ TBD
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2024-January/009169.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SOMSHEAVGAVYOVJDD3ZPRUB3VHAHHRRV).
 
 ## 2023-12-14
 
@@ -2913,7 +2913,7 @@ TBD
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-December/009158.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3E26CGI2JHM43ZDPXQPU3U3I6OU4YBJM).
 
 ## 2023-12-07
 
@@ -2941,7 +2941,7 @@ TBD
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-December/009156.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7SJ22YXJGRRJQICORMIMH2W5AYACO6PJ).
 
 ## 2023-11-30
 
@@ -2978,7 +2978,7 @@ TBD
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-November/009150.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5BYW353ZX4PKLRN3HOHG6B3CEOKBANUH).
 
 ## 2023-11-16
 
@@ -3012,7 +3012,7 @@ TBD
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-November/009135.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/I5L66J2VDG5AWVIEXWJPSVLFWHHG43QM).
 
 ## 2023-11-09
 
@@ -3050,7 +3050,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-November/009131.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EPX3L3ZIZE5DMAXZNZUQMZKB24QBRNNK).
 
 ## 2023-11-02
 
@@ -3069,7 +3069,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-November/009119.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3SKLEUWBAXTZDQZKRUGFPS6B77ONFML6).
 
 ## 2023-10-26
 
@@ -3088,7 +3088,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-October/009112.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CVI4NYSZPBYAZBGYTDXHTI5SSG75NYK2).
 
 ## 2023-10-19
 
@@ -3106,7 +3106,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-October/009103.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/6WT7OM5UAZL5KW7YCXOSHXJD5A2PCYJO).
 
 ## 2023-10-12
 
@@ -3124,7 +3124,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-October/009097.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IB5CO5B6ZJ5YLRJUGB4DT3Z5T6TPPSUG).
 
 ## 2023-10-05
 
@@ -3141,7 +3141,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-October/009082.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RGVZVTWSS7ZECIYGPGXCCUILZNVXPSMU).
 
 ## 2023-09-28
 
@@ -3158,7 +3158,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-September/009078.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DMOQY7VBS2AOPEF43RQJXQZMEJKKSNMJ).
 
 ## 2023-09-21
 
@@ -3174,7 +3174,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-September/009070.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RSQJ4QWP3X3GYGUZIPXHP42JKYYKHSWR).
 
 ## 2023-09-14
 
@@ -3193,7 +3193,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-September/009067.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FGDCVDOUBIJS7ZD57553AQJQIKQWJJFM).
 
 ## 2023-09-07
 
@@ -3209,7 +3209,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-September/009064.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YJXTDLHJVA2M5HRH4CDJIOB5T4TR3LGV).
 
 ## 2023-08-31
 
@@ -3227,7 +3227,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-August/009058.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HGN5I4WGNDVAIMG3UEIAVUGD7ODTPPDG).
 
 ## 2023-08-24
 
@@ -3245,7 +3245,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-August/009047.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HYNTAIDMSFBO4OJW2MH5JLHWAULAMW6R).
 
 ## 2023-08-17
 
@@ -3263,7 +3263,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-August/009038.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KQ3D6ADBHQXE4W3Z7XM7SZR2Z3YG63L7).
 
 ## 2023-08-10
 
@@ -3281,7 +3281,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-August/009024.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PTOH2NEKHMLCFX5AUUKEJEJRYH4WHFWX).
 
 ## 2023-08-03
 
@@ -3314,7 +3314,7 @@ Could of course also be a bitbucket bug (like them suddenly letting spam tickets
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-August/009010.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/4434IKVBFP5HJPW5R272LGPYVAIBQ4B3).
 
 ## 2023-07-20
 
@@ -3353,7 +3353,7 @@ No Einstein Toolkit meeting due to summer school
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-July/008983.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5DBB3EDUIVFYRGV5YB2YMRPQHEHPZ4M7).
 
 ## 2023-07-06
 
@@ -3384,7 +3384,7 @@ No Einstein Toolkit meeting due to summer school
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-July/008957.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/V3R2KFVEAAN6U3BK75CBWJTEINSR5YTW).
 
 ## 2023-06-29
 
@@ -3396,7 +3396,7 @@ No Einstein Toolkit meeting due to summer school
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-June/008954.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/557V6INQTJ4XIFYNJSL7OEHQO7BGPNUD).
 
 ## 2023-06-22
 
@@ -3423,7 +3423,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-June/008946.html).
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EX7EYSB5WKFHTFW6X6JXZK2GTHRILJVS).
 
 ## 2023-06-08
 
@@ -3433,7 +3433,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-June/008945.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/R7K7IMMXEA62WAMXTMB3H2F2SHISD4JQ) are here.
 
 ## 2023-06-01
 
@@ -3446,7 +3446,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-June/008936.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/4JUI72CJJEWNQZUHGL5QKLCZ3IHKYLOJ) are here.
 
 ## 2023-05-25
 
@@ -3459,7 +3459,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-May/008933.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LNQPOACHRUBFHXFY2CHBCJYCH6E7VLOD) are here.
 
 ## 2023-05-18
 
@@ -3481,7 +3481,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-May/008926.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7ZX4C7LQDGJ355FRWISUERRCMCCEG3IS) are here.
 
 ## 2023-05-11
 
@@ -3501,7 +3501,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-May/008918.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EYAJ4IXWBF7SRF5ZE62KF5UNMICCIFR3) are here
 
 ## 2023-05-04
 
@@ -3521,7 +3521,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-May/008917.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GY4C6NWOTNDDSFEKWOVQOQ63MNRMICPY) are here.
 
 ## 2023-04-27
 
@@ -3531,7 +3531,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 - ET_2023_05
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- gave (final) final deadline for tests: 4/12; thorns are already in manifest to stay on track, but may be removed depending on final status
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- review complete, thorns in manifest
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- review complete, thorns in manifest
   - particle_tracerET [Ticket \#2691](https://bitbucket.org/einsteintoolkit/tickets/issues/2691/new-features-to-particle_traceret) -- review complete, merged into master
   - Baikal/BaikalVacuum [Ticket \#2693](https://bitbucket.org/einsteintoolkit/tickets/issues/2693/adding-read-write-support-to-baikal-and) -- review complete, merged into master
   - TwoPunctures_BBHSF [Ticket \#2697](https://bitbucket.org/einsteintoolkit/tickets/issues/2697/include-bbh-scalar-field-initial-data-code) -- review complete, thorn in manifest
@@ -3546,7 +3546,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](https://lists.einsteintoolkit.org/pipermail/users/2023-April/008911.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HAUSAUBX6JFTOSWB5LVJ2IUIOVL5RLVW) are here
 
 ## 2023-04-20
 
@@ -3556,7 +3556,7 @@ No ET call due to ongoing [EU ET meeting](https://euet2023.web.ua.pt/).
 
 - ET_2023_05
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- gave (final) final deadline for tests: 4/12; thorns are already in manifest to stay on track, but may be removed depending on final status
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- review complete, thorns in manifest
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- review complete, thorns in manifest
   - particle_tracerET [Ticket \#2691](https://bitbucket.org/einsteintoolkit/tickets/issues/2691/new-features-to-particle_traceret) -- review complete, merged into master
   - Baikal/BaikalVacuum [Ticket \#2693](https://bitbucket.org/einsteintoolkit/tickets/issues/2693/adding-read-write-support-to-baikal-and) -- review complete, merged into master
   - TwoPunctures_BBHSF [Ticket \#2697](https://bitbucket.org/einsteintoolkit/tickets/issues/2697/include-bbh-scalar-field-initial-data-code) -- review complete, thorn in manifest
@@ -3585,7 +3585,7 @@ No ET call, due to APS April meeting 2023.
 
 - ET_2023_05
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- gave (final) final deadline for tests: 4/12; thorns are already in manifest to stay on track, but may be removed depending on final status
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- review complete, thorns in manifest
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- review complete, thorns in manifest
   - particle_tracerET [Ticket \#2691](https://bitbucket.org/einsteintoolkit/tickets/issues/2691/new-features-to-particle_traceret) -- review complete, merged into master
   - Baikal/BaikalVacuum [Ticket \#2693](https://bitbucket.org/einsteintoolkit/tickets/issues/2693/adding-read-write-support-to-baikal-and) -- review complete, merged into master
   - TwoPunctures_BBHSF [Ticket \#2697](https://bitbucket.org/einsteintoolkit/tickets/issues/2697/include-bbh-scalar-field-initial-data-code) -- review complete, thorn in manifest
@@ -3595,7 +3595,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-April/008908.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2AD4ESLNIH77GXWOHZLLOP6TP3OJPQ5C) are here
 
 ## 2023-03-30
 
@@ -3605,7 +3605,7 @@ No ET call, due to APS April meeting 2023.
 
 - ET_2023_05
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- Beyhan Karakaş reviewer, Alireza Rashti champion
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
   - [CarpetX pre-release](CarpetX-Transition) code review -- reviewers Steve, Zach; one more?
   - particle_tracerET new features [Ticket \#2691](https://bitbucket.org/einsteintoolkit/tickets/issues/2691/new-features-to-particle_traceret) -- Terrence Pierre Jacques reviewer, Leo Werneck champion
   - TwoPunctures_BBHSF in Canuda/Scalar for binary black holes + scalar fields [Ticket \#2697](https://bitbucket.org/einsteintoolkit/tickets/issues/2697/include-bbh-scalar-field-initial-data-code) -- Thiago Assumpção reviewer, Cheng-Hsin Cheng champion
@@ -3615,7 +3615,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-March/008897.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YEC6ZDNCA7PRNYWZYO2A52LWWMOAWDFH) are here
 
 ## 2023-03-23
 
@@ -3625,7 +3625,7 @@ No ET call, due to APS April meeting 2023.
 
 - ET_2023_05
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- Beyhan Karakaş reviewer, Alireza Rashti champion
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
   - [CarpetX pre-release](CarpetX-Transition) code review -- reviewers Steve, Zach; one more?
   - particle_tracerET new features [Ticket \#2691](https://bitbucket.org/einsteintoolkit/tickets/issues/2691/new-features-to-particle_traceret) -- Terrence Pierre Jacques reviewer, Leo Werneck champion
   - TwoPunctures_BBHSF in Canuda/Scalar for binary black holes + scalar fields [Ticket \#2697](https://bitbucket.org/einsteintoolkit/tickets/issues/2697/include-bbh-scalar-field-initial-data-code) -- Thiago Assumpção reviewer, Cheng-Hsin Cheng champion
@@ -3635,7 +3635,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-March/008889.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MNZJ5AJI5FTNPJOINQGJY4KWYIXUC4GS) are here
 
 ## 2023-03-16
 
@@ -3645,7 +3645,7 @@ No ET call, due to APS April meeting 2023.
 
 - ET_2023_05
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- Beyhan Karakaş reviewer, Alireza Rashti champion
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
   - [CarpetX pre-release](CarpetX-Transition) code review -- reviewers Steve, Zach; one more?
   - particle_tracerET new features [Ticket \#2691](https://bitbucket.org/einsteintoolkit/tickets/issues/2691/new-features-to-particle_traceret) -- Terrence Pierre Jacques reviewer, Leo Werneck champion
   - TwoPunctures_BBHSF in Canuda/Scalar for binary black holes + scalar fields [Ticket \#2697](https://bitbucket.org/einsteintoolkit/tickets/issues/2697/include-bbh-scalar-field-initial-data-code) -- Thiago Assumpção reviewer, Cheng-Hsin Cheng champion
@@ -3657,7 +3657,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-March/008879.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/POEHEMXKRCAARA4U7ZXJWY2AAZQSM5I7) are here
 
 ## 2023-03-09
 
@@ -3676,7 +3676,7 @@ No ET call, due to APS April meeting 2023.
 - seminar March 9th: Adam J. Peterson, "Code generation for AMReX with applications to numerical relativity", [2301.08354](https://arxiv.org/abs/2301.08354), which uses AMReX for Z4c evolution \[RH\]
 - ET_2023_05
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- Beyhan Karakaş reviewer, Alireza Rashti champion
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
   - [CarpetX pre-release](CarpetX-Transition) code review -- reviewers Steve, Zach; one more?
   - particle_tracerET new features [Ticket \#2691](https://bitbucket.org/einsteintoolkit/tickets/issues/2691/new-features-to-particle_traceret) -- Terrence Pierre Jacques reviewer, Leo Werneck champion
   - TwoPunctures_BBHSF in Canuda/Scalar for binary black holes + scalar fields [Ticket \#2697](https://bitbucket.org/einsteintoolkit/tickets/issues/2697/include-bbh-scalar-field-initial-data-code) -- Thiago Assumpção reviewer, Cheng-Hsin Cheng champion
@@ -3686,7 +3686,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-March/008862.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SBHBUI2CM6HB4ZXZO3HT57Y4ZJAUTVQF) are here
 
 ## 2023-02-23
 
@@ -3697,7 +3697,7 @@ No ET call, due to APS April meeting 2023.
 - seminar March 9th: Adam J. Peterson, "Code generation for AMReX with applications to numerical relativity", [2301.08354](https://arxiv.org/abs/2301.08354), which uses AMReX for Z4c evolution \[RH\]
 - ET_2023_05
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- Beyhan Karakaş reviewer, Alireza Rashti champion
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
   - [CarpetX pre-release](CarpetX-Transition) code review -- reviewers Steve, Zach; one more?
   - particle_tracerET new features [Ticket \#2691](https://bitbucket.org/einsteintoolkit/tickets/issues/2691/new-features-to-particle_traceret) -- Terrence Pierre Jacques reviewer, Leo Werneck champion
   - TwoPunctures_BBHSF in Canuda/Scalar for binary black holes + scalar fields [Ticket \#2697](https://bitbucket.org/einsteintoolkit/tickets/issues/2697/include-bbh-scalar-field-initial-data-code) -- Thiago Assumpção reviewer, Cheng-Hsin Cheng champion
@@ -3707,7 +3707,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-February/008853.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/K7STYFG6INQXRG26ME4PPAIE4MYSCBB7) are here
 
 ## 2023-02-16
 
@@ -3722,7 +3722,7 @@ No ET call, due to APS April meeting 2023.
 - ET_2023_05
   - ~~Fishbone-Moncrief gallery example [Ticket \#2687](https://bitbucket.org/einsteintoolkit/tickets/issues/2687/add-fishbone-moncrief-disk-gallery-example) -- needs reviewer~~ depends on FB-M code. \[RH\]
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- Beyhan Karakaş reviewer, Alireza Rashti champion
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- Konrad Topolski reviewer, Samuel Tootle champion
   - [CarpetX pre-release](CarpetX-Transition) code review -- reviewers Steve, Zach; one more?
   - NRPyEOS [Ticket \#2688](https://bitbucket.org/einsteintoolkit/tickets/issues/2688/include-nrpyeos-in-next-et-release) -- needs reviewer
   - NRPyLeakage [Ticket \#2689](https://bitbucket.org/einsteintoolkit/tickets/issues/2689/include-nrpyleakage-in-next-et-release) -- Terrence Pierre Jacques reviewer, Leonardo Werneck champion (?)
@@ -3737,7 +3737,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-February/008839.html) are here
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/54G3YFFZYEIZTYKRTGTBJ3RVPUBJRLKO) are here
 
 ## 2023-02-09
 
@@ -3753,7 +3753,7 @@ No ET call, due to APS April meeting 2023.
   - decide on a list of release-critical compute systems
   - Fishbone-Moncrief gallery example [Ticket \#2687](https://bitbucket.org/einsteintoolkit/tickets/issues/2687/add-fishbone-moncrief-disk-gallery-example) -- needs reviewer
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- Beyhan as possible reviewer
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- needs reviewer
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns) -- needs reviewer
   - [CarpetX pre-release](CarpetX-Transition) code review -- reviewers Steve, Zach; one more?
   - NRPyEOS [Ticket \#2688](https://bitbucket.org/einsteintoolkit/tickets/issues/2688/include-nrpyeos-in-next-et-release) -- needs reviewer
   - NRPyLeakage [Ticket \#2689](https://bitbucket.org/einsteintoolkit/tickets/issues/2689/include-nrpyleakage-in-next-et-release) -- needs reviewer
@@ -3767,7 +3767,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-February/008836.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EQ7H7E73O267VJQHS3PMXFTCWUQWEJGJ) are here.
 
 ## 2023-02-02
 
@@ -3779,7 +3779,7 @@ No ET call, due to APS April meeting 2023.
   - Fishbone-Moncrief gallery example [Ticket \#2687](https://bitbucket.org/einsteintoolkit/tickets/issues/2687/add-fishbone-moncrief-disk-gallery-example)
   - Baikal read/writes support [Ticket \#2693](https://bitbucket.org/einsteintoolkit/tickets/issues/2693/adding-read-write-support-to-baikal-and)
   - Elliptica reader (and solver timeline) [Ticket \#2619](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns)
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ) and [Ticket \#2692](https://bitbucket.org/einsteintoolkit/tickets/issues/2692/inclusion-of-fuka-importer-thorns)
   - ~~[CarpetX pre-release](CarpetX-Transition) and [Ticket \#2694](https://bitbucket.org/einsteintoolkit/tickets/issues/2694/include-carpetx-prerelease-in-einstein)~~
   - ~~[AsterX pre-release](https://docs.einsteintoolkit.org/et-docs/AsterX) and [Ticket \#2695](https://bitbucket.org/einsteintoolkit/tickets/issues/2695/inclusion-of-asterx-pre-release-in-the)~~
   - IllinoisGRMHD major update and feature enhancement [Ticket \#2690](https://bitbucket.org/einsteintoolkit/tickets/issues/2690/include-new-illinoisgrmhd-with-tabulated)
@@ -3796,7 +3796,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-February/008831.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZZ7K4BROFRGQEZEYIUPQK6HRUJJ6PBHR) are here.
 
 ## 2023-01-26
 
@@ -3808,13 +3808,13 @@ No ET call, due to APS April meeting 2023.
   - Fishbone-Moncrief gallery example
   - Baikal read/writes support
   - Elliptica reader (and solver timeline) [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html)
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ)
   - [CarpetX pre-release](CarpetX-Transition)
   - AsterX pre-release
   - IllinoisGRMHD major update and feature enhancement (tab EOS + neutrino leakage)
   - Minor feature improvement to particle_tracerET
   - TwoPunctures_BBHSF in Canuda arrangement for binary black holes + scalar fields initial data
-- [ET EU meeting announcement](http://lists.einsteintoolkit.org/pipermail/users/2023-January/008821.html) \[RH\]
+- [ET EU meeting announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/AVLUAB64DW357SKLY37HXZTFXTV6PIVE) \[RH\]
 
 <!-- -->
 
@@ -3822,7 +3822,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-January/008823.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QJWU2BORYQNG5SJXI2ZFDX3NGPGECGAH) are here.
 
 ## 2023-01-19
 
@@ -3834,7 +3834,7 @@ No ET call, due to APS April meeting 2023.
   - Fishbone-Moncrief gallery example
   - Baikal read/writes support
   - Elliptica reader (and solver timeline) [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html)
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ)
   - [CarpetX pre-release](CarpetX-Transition)
   - AsterX pre-release
   - IllinoisGRMHD major update and feature enhancement (tab EOS + neutrino leakage)
@@ -3843,7 +3843,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-January/008819.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QQSRNRX6E3AZ7KCYKKV32XT5QODKC3UE) are here.
 
 ## 2023-01-12
 
@@ -3855,7 +3855,7 @@ No ET call, due to APS April meeting 2023.
   - Fishbone-Moncrief gallery example
   - Baikal read/writes support
   - Elliptica reader (and solver timeline) [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html)
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ)
   - [CarpetX pre-release](CarpetX-Transition)
   - AsterX pre-release
   - IllinoisGRMHD major update and feature enhancement (tab EOS + neutrino leakage)
@@ -3863,7 +3863,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-January/008811.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3LBPJXH6W57NJG5VQMHH6XCSQNUB73QF) are here.
 
 ## 2023-01-05
 
@@ -3874,14 +3874,14 @@ No ET call, due to APS April meeting 2023.
 - Call for new contribution proposals
   - Fishbone-Moncrief gallery example \[RH\]
   - Elliptica reader (and solver timeline) [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html)
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ)
   - [CarpetX pre-release](CarpetX-Transition)
   - AsterX pre-release
 - ET mailing list archives <https://lists.einsteintoolkit.org> not using good SSL certificate \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2023-January/008807.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QHT4VHT372AZMCWPAVLNGXCVKA2PKWWD) are here.
 
 ## 2022-12-15
 
@@ -3892,7 +3892,7 @@ No ET call, due to APS April meeting 2023.
 - Call for new contribution proposals
   - Fishbone-Moncrief gallery example \[RH\]
   - Elliptica reader (and solver timeline) [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html)
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ)
   - [CarpetX pre-release](CarpetX-Transition)
   - AsterX pre-release
 - ET GitHub organization possible compromise \[RH\]
@@ -3901,7 +3901,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-December/008787.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2HZCLQMI3PND2OFZUD63UX5FGF7WUU4E) are here.
 
 ## 2022-12-08
 
@@ -3913,7 +3913,7 @@ No ET call, due to APS April meeting 2023.
 - Call for new contribution proposals
   - Fishbone-Moncrief gallery example \[RH\]
   - Elliptica reader (and solver timeline) [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html)
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ)
   - [CarpetX pre-release](CarpetX-Transition)
   - AsterX pre-release
 - ET GitHub organization possible compromise \[RH\]
@@ -3921,7 +3921,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-December/008783.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2IRTLUOG6ALZODBY2CIR5Q7GMQ3K2KO4) are here.
 
 ## 2022-12-01
 
@@ -3936,7 +3936,7 @@ No ET call, due to APS April meeting 2023.
 - Call for new contribution proposals
   - Fishbone-Moncrief gallery example \[RH\]
   - Elliptica reader (and solver timeline) [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
-  - FUKA reader [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html)
+  - FUKA reader [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ)
 - simfactory website repo server migration \[RH\] \[SB\]
 - ET Jenkins replacement status update \[RH\]
 - ET seminar and hackathon search \[RH\]
@@ -3946,7 +3946,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-December/008770.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/E76WH66S63SEVEM6CLVX4FJDFNCHCHCC) are here.
 
 ## 2022-11-24
 
@@ -3965,7 +3965,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-November/008763.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VS4IZJIMN2GVNOROJK27WFZF3PTXAANT) are here.
 
 ## 2022-11-10
 
@@ -3982,7 +3982,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-November/008753.html) are here.
+[minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GZMMJ4LNLGJXFHDZYRC7CA6XU5DTU7FD) are here.
 
 ## 2022-11-03
 
@@ -3994,7 +3994,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-November/008748.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UT44JWEXEVQ7JSYF6BWIWYYZHYGZJBAD) are here.
 
 ## 2022-10-27
 
@@ -4021,7 +4021,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-October/008736.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NBNZC3WSFB2JOG7LLCQ4GYBDTSC3DVS2) are here.
 
 ## 2022-10-20
 
@@ -4057,7 +4057,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-October/008730.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ELOXEOD4U66JWRUHRL2PORH6PRCRT34E) are here.
 
 ## 2022-10-13
 
@@ -4089,7 +4089,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-October/008725.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NG3VWCKK6D4HDJJCIJVCXAMCHLUOWEOE) are here.
 
 ## 2022-10-06
 
@@ -4102,7 +4102,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-October/008710.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/363KELBODTP2LMR2KHTEJTOTWRCNISWT) are here.
 
 ## 2022-09-29
 
@@ -4122,7 +4122,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-September/008701.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LSVAW2VHT5UG3IXWGSQXPXPLBW6WBRCN) are here.
 
 ## 2022-09-22
 
@@ -4140,7 +4140,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-September/008692.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OGSXUB3QGZKZI2E3K6VOWPMB6QMWN6XR) are here.
 
 ## 2022-09-15
 
@@ -4160,7 +4160,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-September/008682.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/R5TC3P5M3FSZEXUYMRHSVE24ISKU3BQA) are here.
 
 ## 2022-09-08
 
@@ -4180,7 +4180,7 @@ No ET call, due to APS April meeting 2023.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-September/008676.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JLXWYCK7OPIGZLCHHTYGJ33QBVK55KGY) are here.
 
 ## 2022-09-01
 
@@ -4204,7 +4204,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-August/008670.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2QCAQQNZPNAKRRGVNBMXFZVCKQYTZJVG) are here.
 
 ## 2022-08-18
 
@@ -4227,7 +4227,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-August/008660.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RDD37EYWXJ7PDFK63GBWPEZKLPG5WBYG) are here.
 
 ## 2022-08-11
 
@@ -4249,7 +4249,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-August/008648.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QQJYKTQH47HOZRLXL2IGXKSWHKLRWQVJ) are here.
 
 ## 2022-08-04
 
@@ -4283,7 +4283,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-August/008635.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/227JGHQJRJKTIH754HJ6FAH7RWHGRKR5) are here.
 
 ## 2022-07-28
 
@@ -4296,7 +4296,7 @@ No ET call due to EU ET meeting.
   - FLRW solver [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2549/inlcude-flrwsolver-in-et) -- proposed by Hayley Macpherson, needs review helper
   - SelfForce-1D [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2602/include-regge-wheeler-zerilli-gauge-self) -- proposed by Samuel Cupp, has reveiwer
   - NRPyEllipticET [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2616/add-nrpyellipticet-to-the-einstein-toolkit) -- proposed by Leo Werneck, Thiago Assumpcao, Zach Etienne, needs reviewer
-  - ~~FUKA v2 (maybe, see [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html))~~ -- not before 2023
+  - ~~FUKA v2 (maybe, see [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ))~~ -- not before 2023
   - ID readers for ~~[SGRID](https://einsteintoolkit.github.io/et2022uidaho/lectures/09-Talk2/index.html)~~ (not before 2023) and Elliptica [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti, needs reviewer
 - [timeline](https://docs.einsteintoolkit.org/et-docs/Release_Details) for upcoming release \[RH\]
 - missing updates for gallery examples \[RH\]
@@ -4305,7 +4305,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-July/008625.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PX3BJ4GHH4JYG6F7Y3FKY4TBJJZ4IPYX) are here.
 
 ## 2022-07-21
 
@@ -4318,7 +4318,7 @@ No ET call due to EU ET meeting.
   - FLRW solver [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2549/inlcude-flrwsolver-in-et) -- proposed by Hayley Macpherson, needs review helper
   - SelfForce-1D [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2602/include-regge-wheeler-zerilli-gauge-self) -- proposed by Samuel Cupp, has reveiwer
   - NRPyEllipticET [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2616/add-nrpyellipticet-to-the-einstein-toolkit) -- proposed by Leo Werneck, Thiago Assumpcao, Zach Etienne, needs reviewer
-  - ~~FUKA v2 (maybe, see [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html))~~ -- not before 2023
+  - ~~FUKA v2 (maybe, see [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ))~~ -- not before 2023
   - ID readers for ~~[SGRID](https://einsteintoolkit.github.io/et2022uidaho/lectures/09-Talk2/index.html)~~ (not before 2023) and Elliptica [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti, needs reviewer
 - [timeline](https://docs.einsteintoolkit.org/et-docs/Release_Details) for upcoming release \[RH\]
 - missing updates for gallery examples \[RH\]
@@ -4328,7 +4328,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-July/008619.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PVA25BTXEN6JF6WLZ74D46I6Z3QOTMC7) are here.
 
 ## 2022-07-14
 
@@ -4342,7 +4342,7 @@ No ET call due to EU ET meeting.
   - FLRW solver [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2549/inlcude-flrwsolver-in-et) -- proposed by Hayley Macpherson
   - SelfForce-1D [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2602/include-regge-wheeler-zerilli-gauge-self) -- proposed by Samuel Cupp
   - NRPyEllipticET [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2616/add-nrpyellipticet-to-the-einstein-toolkit) -- proposed by Leo Werneck, Thiago Assumpcao, Zach Etienne
-  - ~~FUKA v2 (maybe, see [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html))~~ -- not before 2023
+  - ~~FUKA v2 (maybe, see [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ))~~ -- not before 2023
   - ID readers for ~~[SGRID](https://einsteintoolkit.github.io/et2022uidaho/lectures/09-Talk2/index.html)~~ (not before 2023) and Elliptica [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2619/include-ellipitca-reader-in-einstein) -- proposed by Alireza Rashti
 - [timeline](https://docs.einsteintoolkit.org/et-docs/Release_Details) for upcoming release \[RH\]
 - missing updates for gallery examples \[RH\]
@@ -4352,7 +4352,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-July/008615.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TTQ7Y4UANABGFOAFFZCGXTFBMPQFSYQA) are here.
 
 ## 2022-07-07
 
@@ -4365,7 +4365,7 @@ No ET call due to EU ET meeting.
   - FLRW solver [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2549/inlcude-flrwsolver-in-et)
   - SelfForce-1D [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2602/include-regge-wheeler-zerilli-gauge-self)
   - NRPyEllipticET [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2616/add-nrpyellipticet-to-the-einstein-toolkit)
-  - FUKA v2 (maybe, see [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html))
+  - FUKA v2 (maybe, see [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ))
   - ID readers for [SGRID](https://einsteintoolkit.github.io/et2022uidaho/lectures/09-Talk2/index.html) and [Elliptica](https://einsteintoolkit.github.io/et2022uidaho/lectures/20-Talk4/index.html)
 - [timeline](https://docs.einsteintoolkit.org/et-docs/Release_Details) for upcoming release \[RH\]
 - missing updates for gallery examples \[RH\]
@@ -4375,7 +4375,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-July/008610.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YLPSEYANDGGRX2JRBMP6YWL4IOWQDYFR) are here.
 
 ## 2022-06-30
 
@@ -4388,7 +4388,7 @@ No ET call due to EU ET meeting.
   - FLRW solver [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2549/inlcude-flrwsolver-in-et)
   - SelfForce-1D [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2602/include-regge-wheeler-zerilli-gauge-self)
   - NRPyEllipticET ([ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2616/add-nrpyellipticet-to-the-einstein-toolkit), [talk](https://einsteintoolkit.github.io/et2022uidaho/lectures/10-Lecture3/index.html) [2021 talk video recording](https://www.youtube.com/watch?v=tKqiSj02yAE))
-  - FUKA v2 (maybe, see [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html))
+  - FUKA v2 (maybe, see [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ))
   - ID readers for [SGRID](https://einsteintoolkit.github.io/et2022uidaho/lectures/09-Talk2/index.html) and [Elliptica](https://einsteintoolkit.github.io/et2022uidaho/lectures/20-Talk4/index.html)
 - [ET summer school](https://einsteintoolkit.github.io/et2022uidaho) at Idaho recap \[ZE\]
 - missing updates for gallery examples \[RH\]
@@ -4398,7 +4398,7 @@ No ET call due to EU ET meeting.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008604.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BOQOCTB22J47AGZI6U62H2JL5ZJKLVQV) are here.
 
 ## 2022-06-23
 
@@ -4411,13 +4411,13 @@ No ET call due to EU ET meeting.
   - FLRW solver [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2549/inlcude-flrwsolver-in-et)
   - SelfForce-1D [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2602/include-regge-wheeler-zerilli-gauge-self)
   - NRPyElliptic (no ticket yet, [talk](https://einsteintoolkit.github.io/et2022uidaho/lectures/10-Lecture3/index.html))
-  - FUKA v2 (maybe, see [announcement](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008586.html))
+  - FUKA v2 (maybe, see [announcement](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/333KB4F4GBZXYFD5XBKWDZTRKLFG2TEQ))
   - ID reasders for [SGRID](https://einsteintoolkit.github.io/et2022uidaho/lectures/09-Talk2/index.html) and [Elliptica](https://einsteintoolkit.github.io/et2022uidaho/lectures/20-Talk4/index.html)
 - [ET summer school](https://einsteintoolkit.github.io/et2022uidaho) at Idaho recap \[ZE\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-[Minutes](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008594.html) are here.
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BP4HZRDDDI6QCRJIRRBOLFWR4BG4XHA2) are here.
 
 ## 2022-06-16
 
@@ -4433,11 +4433,11 @@ No ET call due to [ET summer school and workshop](https://einsteintoolkit.github
   - modules suggested for inclusion for next release
 - [ET summer school](https://einsteintoolkit.github.io/et2022uidaho) at Idaho \[RH\]
   - [hackathon](ET-hackathon) topics
-- [NR community summer school](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008504.html) \[RH\]
+- [NR community summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UPOU2TQXCQEWM5WPDG2U5OESUYV4Q2LF) \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008584.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/AYCHDJJMYWAMSS36VNXATO3X5NZIDQP6).
 
 ## 2022-06-02
 
@@ -4453,14 +4453,14 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-June/00
 - ET [CI server](https://rhaas80.github.io/einsteintoolkit) imrovements \[RH\]
 - [ET summer school](https://einsteintoolkit.github.io/et2022uidaho) at Idaho \[RH\]
   - [hackathon](ET-hackathon) topics
-- [NR community summer school](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008504.html) \[RH\]
+- [NR community summer school](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UPOU2TQXCQEWM5WPDG2U5OESUYV4Q2LF) \[RH\]
 - move ET call to different [timeslot](https://ekohaes8.ncsa.illinois.edu/~rhaas/doodle.html) due to scheduling conflicts \[RH\]
   - best options are Mon 9am, 10am, Thu 8am, 9am, 10am
   - best to keep current slot Thu 9am
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-June/008570.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LSB5UZR246LYSA55ER2ZDJHEEFWDSUPQ).
 
 ## 2022-05-26
 
@@ -4475,7 +4475,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-June/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008548.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2FU44XGH6HGRHOJMGSH2D4LWEK2ESTTD).
 
 ## 2022-05-19
 
@@ -4485,7 +4485,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008
 
 Erik Schnetter presented on [Spack](http://einsteintoolkit.org/seminars/2022_05_19/index.html).
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008521.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YMOCOEZKD2DLQNBGWWKUVBC4AFFZSHAK).
 
 ## 2022-05-12
 
@@ -4496,11 +4496,11 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008
 - next [ET release](https://docs.einsteintoolkit.org/et-docs/Release_Process), [Details](https://docs.einsteintoolkit.org/et-docs/Release_Details).
 - [testsuite status](http://einsteintoolkit.org/testsuite_results/index.php) \[RH\]
 - [ET summer school](https://einsteintoolkit.github.io/et2022uidaho) at Idaho \[RH\]
-- [Kuibit updates](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008518.html) \[RH, GB\]
+- [Kuibit updates](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QOQJWQDBNLDFZWFAXC7ASHTOLURTVN2B) \[RH, GB\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008521.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YMOCOEZKD2DLQNBGWWKUVBC4AFFZSHAK).
 
 ## 2022-05-05
 
@@ -4514,7 +4514,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008507.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/J2ZHH7NKANQQSTRYZXQP4UOQMAX5TI7K).
 
 ## 2022-04-28
 
@@ -4529,7 +4529,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-May/008
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-April/008483.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZVXSKI7K2K3OQGLTB5MEAIADBLDGJD4C).
 
 ## 2022-04-21
 
@@ -4544,7 +4544,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-April/008483.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZVXSKI7K2K3OQGLTB5MEAIADBLDGJD4C).
 
 ## 2022-04-14
 
@@ -4568,7 +4568,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-April/008471.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PMLJ3G6CJOKFUAPQRWOXSXWSQIZ3GB7P).
 
 ## 2022-04-07
 
@@ -4580,7 +4580,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-April/008465.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/I5SWEBZYP2UJJH4DGMLXIOBRB4PPKBZU).
 
 ## 2022-03-31
 
@@ -4592,7 +4592,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/008455.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/C6QC4U5O5SBCWMKFFSKCAPI5DWQMGMSF).
 
 ## 2022-03-24
 
@@ -4604,7 +4604,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/008437.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YKDYOZZXFY4UGSGEAO4PTAPZUSOGZTO7).
 
 ## 2022-03-17
 
@@ -4616,7 +4616,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/008431.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7BM6HGHJHUAUQGUZJM2IU5KZI3YDBYFU).
 
 ## 2022-03-10
 
@@ -4626,7 +4626,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/008422.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EHY7657S6SZNKQEUZPKJIGIFBTIERYVP).
 
 ## 2022-03-03
 
@@ -4638,7 +4638,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-March/008418.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YOFJKHVBQ3EMXXMSBVE4KJTEHCZB7BLV).
 
 ## 2022-02-24
 
@@ -4664,7 +4664,7 @@ Minutes: Roland
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-February/008405.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EN4ZRSMKBOHFG7ABINIDRXM6W2X4MOAD).
 
 ## 2022-02-10
 
@@ -4678,7 +4678,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-February/008401.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VU52R72S36UFXH4DIZPSTM6SA4SVF4YU).
 
 ## 2022-02-03
 
@@ -4691,7 +4691,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-February/008393.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/G3DNVYWDE33HFFV4TW7TAJ72KNOOSXFM).
 
 ## 2022-01-27
 
@@ -4705,7 +4705,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-January/008385.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZNDR2RW6TF367OUHY5SAS2VFZBFFX47W).
 
 ## 2022-01-20
 
@@ -4713,7 +4713,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-January
 |------------|--------------|----------------------|
 | Peter D    | Bill G       | (spontaneous)        |
 
-- search for next ET release manager \[RH\]. From minutes from [2021-08-26](http://lists.einsteintoolkit.org/pipermail/users/2021-August/008178.html)
+- search for next ET release manager \[RH\]. From minutes from [2021-08-26](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MN2E3F2EOIIBL3WCLLHKCPZ3NNZ43UIN)
 
 > Steve agreed to be the manager with help from Yosef. Helvi, it is
 > useful to have
@@ -4732,7 +4732,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-January/008352.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/6WIIA2E6LFRXSAFQVORMYEGWJITN7JIJ).
 
 ## 2022-01-13
 
@@ -4744,7 +4744,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-January/008348.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7MXALT7ZMMI5SWGTYQ4IOVOS4FSUJIBI).
 
 ## 2022-01-06
 
@@ -4762,6 +4762,6 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2022-January/008344.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VES3QGUDNR5NPLGMAUEBYYWIJAFNB3GW).
 
 <sub>Imported from the [Einstein Toolkit wiki](https://docs.einsteintoolkit.org/et-docs/Meeting_agenda).</sub>

@@ -10,7 +10,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-September/010038.html> -- postdoc add
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VMRVZVO6PJB2WLGOSJPOQLWBIMYJ2CMC> -- postdoc add
 
 </div>
 
@@ -18,8 +18,8 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-September/010032.html> -- NR community call
-<http://lists.einsteintoolkit.org/pipermail/users/2026-September/010031.html> -- NR community call
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZB47BVRDOVWS7ROH3FYIECUTG7TEJ6HO> -- NR community call
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OIDG2C5KUPCC4LJIQFL3S4OOTGMX4SWV> -- NR community call
 
 </div>
 
@@ -27,7 +27,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-August/010018.html> -- time poll
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/POIBHKREYLO3KLXT2V4ZBSD4UPMW5N6P> -- time poll
 
 </div>
 
@@ -35,8 +35,8 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<https://lists.einsteintoolkit.org/pipermail/users/2026-July/010003.html> -- thank you
-<http://lists.einsteintoolkit.org/pipermail/users/2026-July/009984.html> -- ticket [\#2960](https://bitbucket.org/einsteintoolkit/tickets/issues/2960/carpetregrid2-failure-to-regrid-on)
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MRU446LY643AO2JNWT6GVA3744LRBDRG> -- thank you
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HOT2Q2OHLJRG4HRV4OJRUGTFLRAO462X> -- ticket [\#2960](https://bitbucket.org/einsteintoolkit/tickets/issues/2960/carpetregrid2-failure-to-regrid-on)
 
 </div>
 
@@ -44,8 +44,8 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<https://lists.einsteintoolkit.org/pipermail/users/2026-July/009987.html> - ET release
-<https://lists.einsteintoolkit.org/pipermail/users/2026-July/009978.html> - call for thesis
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2PIR5FOTMCP3S36AJM4BIW2HCHMTVKHO> - ET release
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IYBUZKPE37J3G2DX6DO2SR7SUI4QCQUJ> - call for thesis
 
 </div>
 
@@ -53,7 +53,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-July/009982.html> -- NR community call
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TBZSHOBSULXIPMH4EY22GZ27KMP3C3DE> -- NR community call
 
 </div>
 
@@ -61,8 +61,8 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-June/009950.html> -- code announcement
-<http://lists.einsteintoolkit.org/pipermail/users/2026-June/009972.html> -- collaboration request
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/L3VOK6WGMH7JME3WN6LFWTGQ7JJQC6MW> -- code announcement
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/E5D3IT4XEAVCWMQ35ZDLOWKX2RIQ76ZF> -- collaboration request
 
 </div>
 
@@ -70,8 +70,8 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-June/009963.html> -- no meeting reminder
-<http://lists.einsteintoolkit.org/pipermail/users/2026-June/009964.html> -- slides for ET meeting
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RCHYTTU75ZJO56FKDX3ARC7HNR3RVQ7S> -- no meeting reminder
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ORDNYP7AUI4MI4DLH32CRXNSQWNFDZPX> -- slides for ET meeting
 
 </div>
 
@@ -79,8 +79,8 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-June/009958.html> - resolved itself
-<http://lists.einsteintoolkit.org/pipermail/users/2026-June/009953.html> - thank you
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OXNEFC6NMSLNP3HKTTR2XABN5GO4KV4N> - resolved itself
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RDG4VWIF75UEPLU5VAOJUFGVO2POA6SI> - thank you
 
 </div>
 
@@ -88,7 +88,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-April/009927.html>
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CQOYU6WGNPHFLP2ZSLVFAUUDWZINQRFP>
 
 </div>
 
@@ -96,7 +96,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-April/009909.html>
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2YPREAD7OMIC7SOCEP2AT5MW7AVFHPJ4>
 
 </div>
 
@@ -104,7 +104,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-April/009914.html>
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/B2MHAIP5KMLLXQBVYZKNPZY2J2YMN6IT>
 
 </div>
 
@@ -112,7 +112,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-April/009913.html> -- minutes
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/K4I66QQAWFN3EAIKMDE2G3QU7QMA74NX> -- minutes
 
 </div>
 
@@ -120,9 +120,9 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-March/009906.html> -- ET school
-<http://lists.einsteintoolkit.org/pipermail/users/2026-March/009904.html> -- New Frontier workshops
-<http://lists.einsteintoolkit.org/pipermail/users/2026-March/009902.html> -- no meeting reminder
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CVZKUA6AQUE27U2HNN7LRVOAJTOHIJIG> -- ET school
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZNS6CXXXQZQT4CYLIGFO5XERL67BNSZB> -- New Frontier workshops
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FCJ5CCBILOWCHRUBULP6V25RNUEGU2A4> -- no meeting reminder
 
 </div>
 
@@ -130,7 +130,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<https://lists.einsteintoolkit.org/pipermail/users/2026-February/009885.html> -- minutes
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MNLKDK4NBDWASRIJGBVJZ46HKOWYOUB5> -- minutes
 
 </div>
 
@@ -138,7 +138,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<https://lists.einsteintoolkit.org/pipermail/users/2026-February/009879.html> -- Miguel created a bug report ticket
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/AL7RTJHMCXQKMMQU3UTI3Z2WINWBCKXJ> -- Miguel created a bug report ticket
 
 </div>
 
@@ -146,8 +146,8 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<https://lists.einsteintoolkit.org/pipermail/users/2026-January/009860.html> -- worksthop ad
-<https://lists.einsteintoolkit.org/pipermail/users/2026-January/009856.html> -- moved to a ticket
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3LLHOQGYU6SYV5RYQYKGPOW5RAAYFYJL> -- worksthop ad
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PSPARQQ7PXNKFOWXKJMQ7FBQMDOKPGEP> -- moved to a ticket
 
 </div>
 
@@ -155,8 +155,8 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-January/009845.html> -- DCOMP presentation
-<http://lists.einsteintoolkit.org/pipermail/users/2026-January/009844.html> -- postdoc ad
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YZ3BXQ4WX7IO7MCFEHDS5I2IK24EGFCW> -- DCOMP presentation
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OGREB3Y7II2JPBDBLHWNOHHW7YWGQD7X> -- postdoc ad
 
 </div>
 
@@ -164,7 +164,7 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2026-January/009842.html> -- thorn announcement
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/T7WSE5J3XFIPIZ6VCDTWT3DP5Y6UVI7G> -- thorn announcement
 
 </div>
 
@@ -172,11 +172,11 @@ This pages lists email threads that should be considered as "answered" for the p
 
 <div style="white-space: pre">
 
-<http://lists.einsteintoolkit.org/pipermail/users/2025-December/009829.html> - no et meeting announce
-<http://lists.einsteintoolkit.org/pipermail/users/2025-November/009826.html> - postdoc add
-<http://lists.einsteintoolkit.org/pipermail/users/2025-November/009824.html> - postdoc add
-<http://lists.einsteintoolkit.org/pipermail/users/2025-November/009828.html> - postdoc add
-<http://lists.einsteintoolkit.org/pipermail/users/2025-November/009820.html> - postdoc add
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/L5IBFDU627DPVODCTTUNMRTATZOAPV3S> - no et meeting announce
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IOEGL6J6XSCTRSUVNPRO5VTYRYWFUH7W> - postdoc add
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HFSI3MZFYUF4XYJWL4T3NVU2TQWNDKCH> - postdoc add
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HUQQXNI7Q2DOV543QPMBMQFICG3PEY66> - postdoc add
+<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BKEOGY4DLGQT3ECGPINE7JKSXHANV7DJ> - postdoc add
 
 </div>
 

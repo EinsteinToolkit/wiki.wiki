@@ -230,7 +230,7 @@ This page lists the agendas and links to the minutes for all older meetings back
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-December/008327.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MDWWIAC4BFIBJKYEE62P2ZBK4UIPP3ZK).
 
 ## 2021-12-09
 
@@ -242,7 +242,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Decembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-December/008320.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RXKUGMMYS7OI4BSBBSK236HIV2GTAXJH).
 
 ## 2021-12-02
 
@@ -254,7 +254,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Decembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-December/008316.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5CLPDUN4ZH3DYDUWDSRIZ2IEC5R6QRNX).
 
 ## 2021-11-18
 
@@ -282,7 +282,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Decembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-November/008309.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/M6ZNGA453TUX3BBHKWEV2SJ7HYJ2RG4J)
 
 ## 2021-11-11
 
@@ -311,7 +311,7 @@ Code freeze for ET_2021_11 (Johnson) on 2021-11-12.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-November/008302.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KFEH5QCSZJOQUM4CJILF2GRZJ523QPCC)
 
 ## 2021-10-28
 
@@ -330,7 +330,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Novembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-October/008299.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/EIK6KL67JTDDFPPACA4FULWLLS7IDNSD).
 
 ## 2021-10-21
 
@@ -349,7 +349,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](https://lists.einsteintoolkit.org/pipermail/users/2021-October/008279.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/D3NSFJG6VCZKJKRIG7ZQJWPCJKMQX6YK)
 
 ## 2021-10-14
 
@@ -370,11 +370,11 @@ Minutes are [here](https://lists.einsteintoolkit.org/pipermail/users/2021-Octobe
     - [scalar wave](https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation) \[BG\]
 - SPEC benchmark contribution \[SB, RH\]
 - LORENE2 as default LORENE thorn in ET \[RH\]
-- student discussion group about ET [email to list](http://lists.einsteintoolkit.org/pipermail/users/2021-October/008220.html) \[RH\]
+- student discussion group about ET [email to list](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CG6ZE3VJZLTBBZDEFJCOOOMZIZWXPAQJ) \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-October/008263.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/57AREK6GM2QPGA7PQCW656CXZQPBOOHU).
 
 ## 2021-10-07
 
@@ -395,11 +395,11 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-October
     - [scalar wave](https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation) \[BG\]
 - SPEC benchmark contribution \[SB, RH\]
 - LORENE2 as default LORENE thorn in ET \[RH\]
-- student discussion group about ET {<http://lists.einsteintoolkit.org/pipermail/users/2021-October/008220.html> email to list\] \[RH\]
+- student discussion group about ET {<https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CG6ZE3VJZLTBBZDEFJCOOOMZIZWXPAQJ> email to list\] \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-October/008233.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FRISRGN2BFB6LUXYCKYT7E6O5BD3HMKV).
 
 ## 2021-09-30
 
@@ -412,7 +412,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-September/008219.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZOKD3KUOX4GRXN47ZQI3EQUJKNRY6TCD).
 
 ## 2021-09-23
 
@@ -422,7 +422,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-September/008213.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BRXKPKEMUD7MV23G34W6CWGCSOFLN3WA).
 
 ## 2021-09-16
 
@@ -435,7 +435,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-September/008209.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XPHA7BZ7STCC6F552PBBEEOA2AWTYBRQ).
 
 ## 2021-09-09
 
@@ -449,7 +449,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-September/008198.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PBAQ7VGOC5FYXLT3GW52WZNEMD4V3RVQ)
 
 ## 2021-09-02
 
@@ -462,7 +462,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-September/008189.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/W6B7ARYIOWBGDELP32HCEANZRWPPLLGC)
 
 ## 2021-08-26
 
@@ -475,7 +475,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-August/008178.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MN2E3F2EOIIBL3WCLLHKCPZ3NNZ43UIN).
 
 ## 2021-08-19
 
@@ -490,7 +490,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-August/
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-August/008167.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OHAA7UANB6Y64ZK5TU34JP4DAESP43K4)
 
 ## 2021-08-12
 
@@ -505,7 +505,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-August/
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here.](http://lists.einsteintoolkit.org/pipermail/users/2021-August/008145.html)
+Minutes are [here.](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/27LMJSAGHPLTV5XJW43EZSZBZFEIUC45)
 
 ## 2021-08-05
 
@@ -541,7 +541,7 @@ No minutes are available.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here.](http://lists.einsteintoolkit.org/pipermail/users/2021-July/008082.html)
+Minutes are [here.](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BBMLVSSHIKEDJLVWX5Y5JZYVI3AUNNV5)
 
 ## 2021-07-15
 
@@ -565,7 +565,7 @@ No minutes available
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](https://lists.einsteintoolkit.org/pipermail/users/2021-July/008065.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZMX4N66ZYTP5GZD7VESQC3F7M2FXF6JU)
 
 ## 2021-07-01
 
@@ -582,7 +582,7 @@ Minutes are [here](https://lists.einsteintoolkit.org/pipermail/users/2021-July/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-July/008047.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MPPET4PMG3W7FWCW2LZBS76UWCV2ML63)
 
 ## 2021-06-24
 
@@ -596,7 +596,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-July/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-June/008044.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZKKLRRV4QJWFVM5HJ6N6HUZIJPHJ7RYF).
 
 ## 2021-06-17
 
@@ -608,7 +608,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-June/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-June/008034.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CN3IMO2PAB775G4PDU5CTCXHWV7YSFUZ).
 
 ## 2021-06-10
 
@@ -618,7 +618,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-June/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-June/008013.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KNRVSY3JCO67PI4MOOO3EOKDP64VU3BK).
 
 ## 2021-06-3
 
@@ -626,7 +626,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-June/00
 |------------|--------------|----------------------|
 | Steve      | Miguel       | (spontaneous)        |
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-June/007997.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KIZXDKQFDA2ADVVYAHCESW65MMQU7A2E).
 
 ## 2021-05-27
 
@@ -648,7 +648,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-June/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-May/007980.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/A7FZWMFLPXKWVG76B3S22PVJ3DQ7VFGV).
 
 ## 2021-05-20
 
@@ -671,7 +671,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-May/007
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-May/007969.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LAWCMBSHDOYHO2OLMWPXYQRQIUGQSG4O).
 
 ## 2021-05-13
 
@@ -694,7 +694,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-May/007
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-May/007956.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JHT23FS3YS5LCU4PSXNTXV5Z77OHMA4I).
 
 ## 2021-05-06
 
@@ -717,7 +717,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-May/007
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-May/007945.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NYWGQPXGVID6YXS642K3OCQQBX7UUQ2I).
 
 ## 2021-04-29
 
@@ -745,7 +745,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-May/007
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](https://lists.einsteintoolkit.org/pipermail/users/2021-April/007935.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HB6OAX6UDRPMWSKUFT2B4VH22QGE4NS5)
 
 ## 2021-04-22
 
@@ -766,12 +766,12 @@ Minutes are [here](https://lists.einsteintoolkit.org/pipermail/users/2021-April/
   - [bugs of severity major or worse](https://bitbucket.org/einsteintoolkit/tickets/issues?kind=bug&priority=major&priority=blocker&priority=critical&status=new&status=open)
   - all [open tickets](https://bitbucket.org/einsteintoolkit/tickets/issues?milestone=ET_2021_05&status=open&status=new) flagged for the next release
 - ET Jenkins replacement [demo](https://mojamil.github.io/einsteintoolkit) \[RH\]
-- ET 2021 US summer school date selection [email](http://lists.einsteintoolkit.org/pipermail/users/2021-April/007920.html) \[RH\]
+- ET 2021 US summer school date selection [email](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KV7GEC6OH3YNSUTJQ7SDZG4VM4LBRLMM) \[RH\]
   - binary neutron star lectures / tutorials at summer school (ID theory, ID generation, ID usage) \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-April/007928.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GI5YSL6O36FHXVSME6AZIPODPJM6PQI6).
 
 ## 2021-04-15
 
@@ -787,7 +787,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-April/007904.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RIQXJDQRU3US6RFEUXS37SRYU77H7EXV).
 
 ## 2021-04-08
 
@@ -802,7 +802,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-April/007882.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SD5DZYTOVQKSKJA4ELVY2SDSV6TTVJFS).
 
 ## 2021-04-01
 
@@ -817,7 +817,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-April/007875.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YXXBBQ6DIRAUY2OSYSPBYL5VRIJQKAA6).
 
 ## 2021-03-25
 
@@ -847,12 +847,12 @@ No minutes
 |------------|--------------|----------------------|
 | Steven     | Miguel G     | (spontaneous)        |
 
-- updating LORENE version in ET [ticket 2206](https://bitbucket.org/einsteintoolkit/tickets/issues/2206/make-lorene2-the-default-lorene-in-the-et) [email](http://lists.einsteintoolkit.org/pipermail/users/2021-March/007836.html) \[Bruno Giacomazzo\]
+- updating LORENE version in ET [ticket 2206](https://bitbucket.org/einsteintoolkit/tickets/issues/2206/make-lorene2-the-default-lorene-in-the-et) [email](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/N6EFNARVTKTMFONBWO3O5BRWN3VLDLA6) \[Bruno Giacomazzo\]
 - SPEC benchmark contribution [task](https://bitbucket.org/einsteintoolkit/tickets/issues/2470) \[RH, SB\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-March/007844.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CH642LAG6SVR5JXYWBX63GNRESIWHEDP).
 
 ## 2021-03-04
 
@@ -864,7 +864,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-March/007818.html) .
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/755HKDPGUM3NUSJRJ23YU6PCCKBHU7CD) .
 
 ## 2021-02-25
 
@@ -877,7 +877,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-February/007805.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SW6JQAXQDC7J4GMYL7JO6LDLOIXAJMJY)
 
 ## 2021-02-18
 
@@ -889,7 +889,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-February/007790.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DFMTBMY3XT335B6U5ROLIRUBBGHS2MDH).
 
 ## 2021-02-11
 
@@ -903,7 +903,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-February/007785.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/KLEE3NWSJ6GYDNO7J4BJNQ7OKQ3D54UH).
 
 ## 2021-02-04
 
@@ -911,7 +911,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Februar
 |------------|--------------|----------------------|
 | Roland     | N/A          | (spontaneous)        |
 
-- Gabriele Bozzola will present [Kuibit: a community-friendly tool to analyze Cactus simulations](http://lists.einsteintoolkit.org/pipermail/users/2021-January/007755.html)
+- Gabriele Bozzola will present [Kuibit: a community-friendly tool to analyze Cactus simulations](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GDZRZ54IDXBD4Y4QG2W4SU7PV5YU5HSW)
 
 [Kuibit on github.io](https://sbozzolo.github.io/kuibit/)
 [... on Pypi](https://pypi.org/project/kuibit/)
@@ -926,11 +926,11 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-Februar
 | Zach       | Miguel       | (spontaneous)        |
 
 - SPEC benchmark contribution [task](https://bitbucket.org/einsteintoolkit/tickets/issues/2470) \[RH, SB\]
-- Simfactory [survey](http://lists.einsteintoolkit.org/pipermail/users/2021-January/007754.html) \[RH\]
+- Simfactory [survey](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JTD6YRMQBQSWSEGIFTAJRKMAI7YCWVWW) \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-January/007760.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DALEER6ZI4OK47ZQCTF4YEFSJOUC6KZ4)
 
 ## 2021-01-21
 
@@ -943,7 +943,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-January/007752.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2WDLF4FC7DLT6RRKZGBTFJYEQG2NV5WQ)
 
 ## 2021-01-14
 
@@ -952,12 +952,12 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-January
 | Peter      | Maria        | (spontaneous)        |
 
 - Obtaining old releases via GetComponents: [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2488/old-release-thornlists-do-not-work-anymore) \[FL\]
-- Kuibit toolkit [announce email](http://lists.einsteintoolkit.org/pipermail/users/2021-January/007721.html) \[RH\]
+- Kuibit toolkit [announce email](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/4557T7IBP4XB3GDX2Z2Z2DMSZ4ALHAIU) \[RH\]
 - SPEC benchmark contribution [task](https://bitbucket.org/einsteintoolkit/tickets/issues/2470) \[RH, SB\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-January/007737.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/4R62O5WIBSYCVWNQHZXB4XYCCPEQMT6J).
 
 ## 2021-01-07
 
@@ -968,7 +968,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-January
 - SPEC benchmark contribution [task](https://bitbucket.org/einsteintoolkit/tickets/issues/2470) \[RH, SB\]
 - search for ET release team \[RH\]
 - simfactory usage survey, [draft](https://docs.google.com/forms/d/e/1FAIpQLSf3RzB_o8Y8fIdwZOPoWJyKp9jvV2tIvoml7z2bO0lyOPfvUA/viewform?usp=sf_link) \[RH\]
-- BBH gallery inclusion of LIGO data \[RH\], see [Minutes for 2020-09-03](http://lists.einsteintoolkit.org/pipermail/users/2020-September/007590.html), the proposed [figure](https://docs.einsteintoolkit.org/et-docs/images/d/d8/ET_2020_05_strain-NR-HA.pdf)
+- BBH gallery inclusion of LIGO data \[RH\], see [Minutes for 2020-09-03](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HLFZNZIIRB7VUYHR6F2ONEXJHLDDT6NV), the proposed [figure](https://docs.einsteintoolkit.org/et-docs/images/d/d8/ET_2020_05_strain-NR-HA.pdf)
 - call for projects to be included in the next release \[RH\]
   - Simfactory Python3 support \[SB, RH\]
   - POWER [\#2413](https://bitbucket.org/einsteintoolkit/tickets/issues/2413/include-power-code-to-extrapolate) \[RH, MH\]
@@ -978,7 +978,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2021-January/007715.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ORQDRUFEVNN7T5RIPQDMRFIBQXRUXDKL).
 
 # **2020**
 
@@ -1000,7 +1000,7 @@ No ET meeting, due to winter break.
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-December/007702.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/RRVPUKBUHWGMTUXKQJ3BF64MDIYYD6JX).
 
 ## 2020-12-10
 
@@ -1018,7 +1018,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Decembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-December/007700.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JXP52TWMBQBKCSTWMNYOE6MGMIP5YJJF).
 
 ## 2020-12-03
 
@@ -1028,7 +1028,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Decembe
 
 - SPEC benchmark contribution [task](https://bitbucket.org/einsteintoolkit/tickets/issues/2470) \[RH, SB\]
 - <https://www.cactuscode.org> now hosted on GitHub \[RH\]
-- proposed ET tutorial by Nick Choustikov: [email thread](http://lists.einsteintoolkit.org/pipermail/users/2020-November/007678.html) [arXiv](https://arxiv.org/abs/2011.13314) \[RH\]
+- proposed ET tutorial by Nick Choustikov: [email thread](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/B45OSLXV6X64SKPDOWCUTQUG4GUTYBD6) [arXiv](https://arxiv.org/abs/2011.13314) \[RH\]
 - post release report \[RH\]
   - leftover issues
   - things to improve next time
@@ -1040,7 +1040,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Decembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-December/007693.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TX3PA5NTBLWJYSRAYLNMDWEUCKD42PRR).
 
 ## 2020-11-26
 
@@ -1068,7 +1068,7 @@ No meeting due to US Thanksgiving
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-November/007676.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NEFYHM2BDHQLEX6Z3DIF2ET375DHFS5F).
 
 ## 2020-11-12
 
@@ -1091,7 +1091,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Novembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-November/007670.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DOINKEFAC7UA7YMZJVXNOPKT5HWR3ZFI)
 
 ## 2020-11-05
 
@@ -1114,7 +1114,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Novembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-November/007661.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/44HDSOXHPF6VQUPNANSXFD7STUSNAKHQ).
 
 ## 2020-10-29
 
@@ -1137,7 +1137,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-October/007653.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BTCASFHRQGU22AUEDQPVDFB2EA7HPNS5).
 
 ## 2020-10-22
 
@@ -1161,7 +1161,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-October/007645.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BYIYKYVFJH36RQONGXWKJGNYL6FCQ3LT).
 
 ## 2020-10-15
 
@@ -1182,7 +1182,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-October/007634.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GU4UFO6LRZSR4NHNYMLNXQQGPBJCWL4N)
 
 ## 2020-10-08
 
@@ -1198,7 +1198,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-October/007626.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GGON42HW6ETSR4IZKKRCRXD54QDSTRQD)
 
 ## 2020-10-01
 
@@ -1233,7 +1233,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-October/007620.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FO3HK5OZPTHEWIXVGLWVZSWQWNKBVZ3N).
 
 ## 2020-09-24
 
@@ -1246,7 +1246,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-September/007611.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DD7GASSIZTZMYVRMIIUMHMXVILPIEFCL).
 
 ## 2020-09-17
 
@@ -1254,7 +1254,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020
 |-------------|--------------|----------------------|
 | Roland Haas | Steve Brandt | (spontaneous)        |
 
-- BBH gallery example <http://lists.einsteintoolkit.org/pipermail/users/2020-September/007603.html> \[PS\]
+- BBH gallery example <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TQZAWAFAKCOWEUB26NILCKJSQWD3ABVR> \[PS\]
 - final vote about ReadInterpolate code inclusion <https://bitbucket.org/einsteintoolkit/tickets/issues/2416> \[RH\]
 - SPEC benchmark contribution \[RH, SB\]
 - hosting cactuscode.org on GitHub. Demo page: <https://test.cactuscode.org> tasks: <https://github.com/EinsteinToolkit/cactuscode.org/issues> \[SB\]
@@ -1262,7 +1262,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-September/007608.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UGR5OCMEM3KVGNVPZMJVP7LLGC2PNUHI).
 
 ## 2020-09-10
 
@@ -1280,7 +1280,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-September/007601.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5EQZZJO3WKWSSHB747RPZH6QIKBQ3ORE).
 
 ## 2020-09-03
 
@@ -1290,7 +1290,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-September/007590.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HLFZNZIIRB7VUYHR6F2ONEXJHLDDT6NV).
 
 ## 2020-08-27
 
@@ -1305,7 +1305,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-August/007572.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5PQBHFR2PSEOIPB63XO2CG4LZ4UQ72PZ).
 
 ## 2020-08-20
 
@@ -1323,7 +1323,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-August/
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-August/007547.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NBUIRUR4VIJIRIOBIPCIQEJPA4BOFJVM).
 
 ## 2020-08-13
 
@@ -1338,7 +1338,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-August/
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-August/007561.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NSEGPHOJJ63SN5FB3LNNSGRNQLASRYJL).
 
 ## 2020-08-06
 
@@ -1358,7 +1358,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-August/
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-July/007525.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HQXWPPZWRB2CNRWLGXKEQJ2K4PQXGDD7)
 
 ## 2020-07-23
 
@@ -1377,7 +1377,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-July/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](https://lists.einsteintoolkit.org/pipermail/users/2020-July/007521.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HZDFGBSADNPRVSNRXLLAXYZJLIUPTQWX)
 
 ## 2020-07-16
 
@@ -1404,7 +1404,7 @@ Minutes are [here](https://lists.einsteintoolkit.org/pipermail/users/2020-July/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-July/007511.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5H64CN7T5LOLEOF7HFJUJEL55ULEKSXN).
 
 ## 2020-07-09
 
@@ -1427,7 +1427,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-July/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-July/007504.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CSXIMQACSBQBUPNV4CS4VFC3CCQO6K5Y)
 
 ## 2020-07-02
 
@@ -1453,7 +1453,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-July/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-June/007488.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FWEYDVOZPPX5UOHM42RD6GEZNSNLAJLR)
 
 ## 2020-06-18
 
@@ -1482,7 +1482,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-June/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-The minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-June/007479.html)
+The minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/4F3HZJKUDCTVI736S3AKFJXZJ2GOXO4F)
 
 ## 2020-06-11
 
@@ -1505,7 +1505,7 @@ The minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Jun
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-The minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-June/007467.html)
+The minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/W2YXASAP7LJXUTWDOXNPGNFIN52PKZ7B)
 
 ## 2020-06-04
 
@@ -1524,12 +1524,12 @@ The minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Jun
   - [2406](https://bitbucket.org/einsteintoolkit/tickets/issues/2406)
   - [2403](https://bitbucket.org/einsteintoolkit/tickets/issues/2403)
   - [2402](https://bitbucket.org/einsteintoolkit/tickets/issues/2402)
-  - [mailing list](http://lists.einsteintoolkit.org/pipermail/users/2020-June/007451.html)
+  - [mailing list](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5DQMTNUZD2EOMUFMEZOJ4E2J6EQTRZ5W)
   - [gcc 10 porting docs](https://gcc.gnu.org/gcc-10/porting_to.html) [MPICH discussion](https://lists.mpich.org/pipermail/discuss/2020-January/005863.html)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-June/007456.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BG5EPJ2Y7WJB5RAONVS5RFFQLWPUF4C7)
 
 ## 2020-05-28
 
@@ -1551,7 +1551,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-June/00
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-May/007448.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/P32CB32PFGYSGVKM74U4OCMG6NUJW5ZD)
 
 ## 2020-05-21
 
@@ -1594,7 +1594,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-May/007
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-May/007435.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LXHPCA5YHRQSVSSHF6SVO5DMEEI2PSYD)
 
 ## 2020-05-14
 
@@ -1624,7 +1624,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-May/007
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-May/007431.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QUUUJVZS2LJ6IZJBIBC766WWQJYPOCLB)
 
 ## 2020-05-07
 
@@ -1678,7 +1678,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-May/007
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-May/007418.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/6KZ55MBBDHTX36JMPLLGWPCLQ76JIOLO)
 
 ## 2020-04-30
 
@@ -1709,7 +1709,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-May/007
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/007409.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DEFLLLUUSFETN77KOG2AQWLY7WEBIU3O)
 
 ## 2020-04-23
 
@@ -1734,7 +1734,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/007399.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/X4OUUDTOK2W3UVSDLQBAZ6EFKPKYAUVU)
 
 ## 2020-04-16
 
@@ -1766,7 +1766,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/007381.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2CVUUBIKXLTFVPYOETAPUFWR53RXL5TA)
 
 ## 2020-04-09
 
@@ -1792,7 +1792,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/007374.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2EGXVPEVK7A3XDPMNPS6VHMMWQI72YSI).
 
 ## 2020-04-02
 
@@ -1818,7 +1818,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/007366.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ARFKZBBAJPCOFTTQKMSBVF6BSH675GOG)
 
 ## 2020-03-26
 
@@ -1846,7 +1846,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-April/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-March/007357.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/E2KVSYFE27CRVAG6E5KDVRUIH7FJTFDC)
 
 ## 2020-03-19
 
@@ -1871,7 +1871,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-March/007349.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YRCWLIZHCS7PX7A66VK7HZD4BOCO7V6Y).
 
 ## 2020-03-12
 
@@ -1910,7 +1910,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-March/007346.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/M6RHRNYJGJAE5EQBVSQLZCEL4VSX774X)
 
 ## 2020-03-05
 
@@ -1933,7 +1933,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-March/007334.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/52QARXBNQUUGKSOOCR34DJSLWKWOMCJ3)
 
 ## 2020-02-27
 
@@ -1963,7 +1963,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-March/0
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-February/007313.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JBY2DRIRPS4ITROQRYGHRDWOC4FUIEJQ)
 
 ## 2020-02-20
 
@@ -1980,7 +1980,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-February/007286.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5XNWJWRDALL2SD3KHXG4RW27CSQBI657).
 
 ## 2020-02-13
 
@@ -1996,7 +1996,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-February/007273.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YOERU7SED6LNS2QD2W2QGPLEQOSA2TVJ).
 
 ## 2020-02-06
 
@@ -2008,7 +2008,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-February/007255.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CHZEFFWYXQPFTDH5S5IVTMV3CJDS3OMJ).
 
 ## 2020-01-30
 
@@ -2028,7 +2028,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-Februar
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January/007244.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/U677U6VXFDTZZJ2JNVTYM24TYTRUBT73)
 
 ## 2020-01-23
 
@@ -2078,7 +2078,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January/007233.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JG47QAKE7XRBQE6HDGZ6VXIPBWLSPSQX).
 
 ## 2020-1-16
 
@@ -2087,7 +2087,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January
 | Helvi      | Steve        | IllinoisGRMHD: [Slides](https://docs.google.com/presentation/d/1oGfijsztDHCn7eFxD8ihCZ-U02QrBjGNox_RBCbOGdc/edit?usp=sharing) |
 
 - formally requiring C++11 in all of Cactus [ticket](https://bitbucket.org/einsteintoolkit/tickets/issues/2207/support-all-of-c-11-in-cactus-or-the) \[RH\]
-- update on potential codes to be included in next release, from [minutes](http://lists.einsteintoolkit.org/pipermail/users/2019-November/007168.html) \[RH\]
+- update on potential codes to be included in next release, from [minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GZTHQIZFVGGB4RK2FXKWK4I4SBZBUCET) \[RH\]
   - Baikal ETK code from Zach
     - Helvi volunteered to review
     - Zach thinks it's ready to review now, he's been working on documentation
@@ -2106,7 +2106,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January/007221.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GVZQCWW6FERMHBQEAPNYYATQJAZSQDQE).
 
 ## 2020-1-9
 
@@ -2119,7 +2119,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January/007214.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZV3DGAN62JDRB7VUTCN5IN5Q4N2W4CUG).
 
 **There were no calls on Dec 19, 26, and January 2 (2020) due to the holidays.**
 
@@ -2137,7 +2137,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2020-January
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-December/007203.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SN6W3KD4FNPLXBTVX2NXCRJY42OO42AE).
 
 ## 2019-12-05
 
@@ -2179,7 +2179,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Decembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-December/007199.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QZY5MLSHDSNYFW5ORW6OLNP5NRRCELFL)
 
 ## 2019-11-28
 
@@ -2193,12 +2193,12 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Decembe
 
 - ICERM workshop at Brown University <https://icerm.brown.edu/programs/> \[ES\] \[RH\] \[SB\] \[ZE\]
 - CT_MultiLevel tests on macOS \[RH\]
-  - tests run fine on macOS Mojave (and likely Catalina) using HomeBrew on a laptop but hang in a VM: <http://lists.einsteintoolkit.org/pipermail/users/2019-November/007171.html>
-  - tests hang on both a VM and a laptop on macOS Mojave (and likely Catalina) using MacPorts: <http://lists.einsteintoolkit.org/pipermail/users/2019-November/007173.html>
+  - tests run fine on macOS Mojave (and likely Catalina) using HomeBrew on a laptop but hang in a VM: <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/AW3XMKDHVBOACXLJYYOZSXYIWTM7D5PW>
+  - tests hang on both a VM and a laptop on macOS Mojave (and likely Catalina) using MacPorts: <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/J7XPDSHZOJZPHUP7ZEA5MBBR6PEHNYQ2>
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-November/007180.html) (incorrect date in subject)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GDIYB2YKXPOPF7JPSBGHOMZQ3IHPWNTA) (incorrect date in subject)
 
 ## 2019-11-14
 
@@ -2230,7 +2230,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Novembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&q=Please%20review)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-November/007168.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GZTHQIZFVGGB4RK2FXKWK4I4SBZBUCET)
 
 ## 2019-11-07
 
@@ -2245,13 +2245,13 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Novembe
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-November/007164.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MIKEWTDG4WAZLOOE4PI3CQPGH7WLZ7QK)
 
 ## 2019-10-31
 
 - no pre-call agenda
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October/007151.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/37VAGFMZGMIFIWALYI4DTBBQ7OKEVR3N)
 
 ## 2019-10-24
 
@@ -2269,7 +2269,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October/007141.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OULSD7XDRZ7QO5X55U2YWWPSIAAVRGWY)
 
 ## 2019-10-17
 
@@ -2286,7 +2286,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October/007129.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/C5P6XRGAEOLK33LN37237ICQECPXELXL)
 
 ## 2019-10-10
 
@@ -2307,7 +2307,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October/007116.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GWHLHDWT342WDFVSF4NXZ4YQKJWF2U6Y)
 
 ## 2019-10-03
 
@@ -2315,7 +2315,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October/007085.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/H7XOWC2AK3Q44ICMAOXI2LQBS6VQF7X5)
 
 ## 2019-09-26
 
@@ -2328,7 +2328,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-October
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-September/007065.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/W4OLS3D2GNYTBIDA7VNSHN4HII6SAS3S)
 
 ## 2019-09-19
 
@@ -2347,7 +2347,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-September/007041.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/4M4CHFCJ4FYWCQFS7AOJ3EOEEDFWXQ3I)
 
 ## 2019-09-12
 
@@ -2366,11 +2366,11 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Septemb
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-September/007021.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DSNFI55FQGCOT2ACQJ6TVRR6OZDKQSRA)
 
 ## 2019-08-29
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-August/006998.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/A5NJ5OTCW6CFPPBYV7N6SNMJYQTHZTUE)
 
 ## 2019-08-22
 
@@ -2379,15 +2379,15 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-August/
 - London Workshop (Steve)
 - Adding the Self-Force code to the ETK (Steve)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-August/006987.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YLXIPXSOFHJ6WDMQ6QLLI4RLWOJRMY2Z)
 
 ## 2019-08-15
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-August/006984.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XBQ6J55FJQVFA233B6U7CADYJPZYFFAX)
 
 ## 2019-08-08
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-August/006979.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GEANVAQ7GRRVJQZOPSYC47L4SSESI45W)
 
 ## 2019-08-01
 
@@ -2397,7 +2397,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-August/
 - London Workshop (Steve)
 - Adding the Self-Force code to the ETK (Steve)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-August/006975.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5V6R5JO5AZAMOQU2N7G4MLIF2RNYXMPF)
 
 ## 2019-07-25
 
@@ -2409,7 +2409,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-August/
 - Need to switch to recommending citation by DOI
 - A couple of Jupyter notebook tutorials for new users, ready to share. (E West)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-July/006966.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CLW6OJJ5BHG6ZDJLYSSTTVF2NGNDWRN7).
 
 ## 2019-07-11
 
@@ -2419,7 +2419,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019
 
 - Neutron star evolutions: Can Cactus get in this game? Currently, it lacks spherical coordinate support, which is needed to preserve angular momentum. Is the correct solution to use Thomas Baumgarte's recent work which he presented at the 2019 ETK workshop, or follow the solution used by Octotiger?
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-June/006951.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GUQBOSWBFKCDRG2ARZXTF6EM26IRTSVK)
 
 ## 2019-06-13
 
@@ -2478,7 +2478,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-June/00
   - possibly included in the next ET release
   - currently in different repositories; possible restructuring to make inclusion more straight-forward;
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-June/006909.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MALGQEKTRJ2DKQBWS4TNX26FLA3QIG3Q)
 
 ## 2019-05-30
 
@@ -2489,7 +2489,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-June/00
   - [BBH](https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example): in progress
 - update tov example parfile in tutorial: [note](https://bitbucket.org/einsteintoolkit/tickets/issues/2175/test-single-stable-neutron-star-example#comment-52277669)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-May/006900.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QXZR4UCFZCHF34B6GTCFS4UJOGOHACC4).
 
 ## 2019-05-23
 
@@ -2518,7 +2518,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-May/006
   - Program available: <https://ccrg.rit.edu/content/events/2019-06-17/north-american-einstein-toolkit-workshop-2019/>
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-May/006894.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/4ER5MRYQ3G4RTXCG72Q3DAFD2AKSTYKP).
 
 ## 2019-05-16
 
@@ -2542,7 +2542,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-May/006
   - Program available: <https://ccrg.rit.edu/content/events/2019-06-17/north-american-einstein-toolkit-workshop-2019/>
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-May/006887.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PEUYSNXMLSTHJPPA5UXV5FJZNYKMTJLC).
 
 ## 2019-05-09
 
@@ -2559,7 +2559,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-May/006
   - announced on ET website: <https://www.einsteintoolkit.org/>
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-May/006879.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/AG762T3E2N6CSWSZP2J6CPXKPWIC55TQ)
 
 ## 2019-05-02
 
@@ -2569,7 +2569,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-May/006
 
 - no explicit agenda due to server issues
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-April/006850.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/37J6KLPNJHNTZCYVJ66UUQYFBYBCEI6E)
 
 ## 2019-04-18
 
@@ -2581,7 +2581,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-April/0
 - BNS gallery example \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-April/006842.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XNGSWWDGEGBEO6OZNWSF3GJ7FYVM5DLT)
 
 ## 2019-04-04
 
@@ -2596,7 +2596,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019
 - ET meeting at KCL in September
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-April/006828.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5VLMF2WWMHI26WDWWKESAW62EBNQMC2X)
 
 ## 2019-03-28
 
@@ -2604,7 +2604,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019
   - due to be released before April
   - BNS gallery example
   - WVU_Diagnostics status - oked by [reviewer](https://bitbucket.org/einsteintoolkit/tickets/issues/1974/add-wvuthorns_diagnostics-to-the-et#comment-51261644)
-  - Proca status - oked by reviewer in [minutes](http://lists.einsteintoolkit.org/pipermail/users/2019-March/006810.html)
+  - Proca status - oked by reviewer in [minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3YL4WBCNHHR3VZSMGCHLBIG4ZKB3TE6I)
   - Lean status - oked by [reviewer](https://bitbucket.org/einsteintoolkit/tickets/issues/2101/add-lean_public-and-proca-thorns-to-the-et#comment-51276744)
   - ET testsuite status \[RH\]: <http://einsteintoolkit.org/testsuite_results/index.php>
     - there are no new failing test on BlueWaters compared to the last release
@@ -2621,7 +2621,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019
   - release relevant [tickets](https://bitbucket.org/einsteintoolkit/tickets/issues?milestone=ET_2019_02&milestone=ET_2018_08&status=new&status=open)
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-March/006817.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3DMVMEZICFUNRWZIR7KQHMJ3JXWY646U)
 
 ## 2019-03-21
 
@@ -2644,7 +2644,7 @@ Please keep in mind that the US switched to daylight saving time on March-10-201
 - Python 2.7 end of life coming soon. What do we do about Simfactory? \[SB\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-March/006810.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3YL4WBCNHHR3VZSMGCHLBIG4ZKB3TE6I)
 
 ## 2019-03-14
 
@@ -2660,7 +2660,7 @@ Please keep in mind that the US switched to daylight saving time on March-10-201
 - ET tickets on bitbucket email notification [\#2225](https://bitbucket.org/einsteintoolkit/tickets/issues/2225/) \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-March/006799.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3IIT42SY26M57I3ZPIMFIXCOU5INC5UV)
 
 ## 2019-03-07
 
@@ -2677,7 +2677,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-March/0
 - ET tickets on bitbucket email notification [\#2225](https://bitbucket.org/einsteintoolkit/tickets/issues/2225/) \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-February/006779.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/R3BYWLM4BDXC37SJFZPCCYWP7DZUJMBU)
 
 ## 2019-02-28
 
@@ -2688,7 +2688,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Februar
   - release relevant [tickets](https://bitbucket.org/einsteintoolkit/tickets/issues?milestone=ET_2019_02&milestone=ET_2018_08&status=new&status=open)
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-February/006779.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/R3BYWLM4BDXC37SJFZPCCYWP7DZUJMBU)
 
 ## 2019-02-21
 
@@ -2702,7 +2702,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Februar
   - release relevant [tickets](https://bitbucket.org/einsteintoolkit/tickets/issues?milestone=ET_2019_02&milestone=ET_2018_08&status=new&status=open)
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-February/006771.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7CX3R4R3QAPQ63GH3KERNEYLSQKFPUWQ)
 
 ## 2019-02-14
 
@@ -2714,7 +2714,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Februar
 - ET tutorial server volunteers needed \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-February/006759.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/45FUCKVZDJIHKSBS33L3EROI5MW5NFYL)
 
 ## 2019-02-07
 
@@ -2726,9 +2726,9 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Februar
   - release relevant [tickets](https://bitbucket.org/einsteintoolkit/tickets/issues?milestone=ET_2019_02&milestone=ET_2018_08&status=new&status=open)
 - update on moving ExternalLibraries from <https://svn.cactuscode.org> to <https://github.com> \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on)
-  - [006703](http://lists.einsteintoolkit.org/pipermail/users/2019-January/006703.html)
+  - [006703](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/K7AHQZOI5TQYH6OMDIBPLDSVUOKGB45F)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-February/006752.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/E6FAXVLBCHFB72DMTJMX2LOWGBI7BU4G)
 
 ## 2019-01-31
 
@@ -2737,16 +2737,16 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-Februar
 - moving ExternalLibraries from <https://svn.cactuscode.org> to <https://github.com> \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-January/006744.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FECPIAM32E42JYLCIJHC2LQ23M5VMA6R)
 
 ## 2019-01-24
 
 - SSL certificates for svn.cactuscode.org expired. See <https://www.cct.lsu.edu/~knarf/cgi-bin/monitor.cgi> \[RH\]
 - trac to bitbucket transition [slides](https://docs.google.com/presentation/d/1mb6_1dRinhXLLKFRQYbPOQ7JLeFtMmMYXa3ZR_sjj1k/edit?usp=sharing) \[RH\]
-- moving ExternalLibraries from <https://svn.cactuscode.org> to <https://github.com> ([using svn on github](https://help.github.com/articles/support-for-subversion-clients/), [minutes from 2017-09-11](http://lists.einsteintoolkit.org/pipermail/users/2017-September/005769.html)) after next release \[RH\]
+- moving ExternalLibraries from <https://svn.cactuscode.org> to <https://github.com> ([using svn on github](https://help.github.com/articles/support-for-subversion-clients/), [minutes from 2017-09-11](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/J6YI2O6YZV726V2MGBLCUACC22VLGH37)) after next release \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-January/006721.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZWVIERYOF3OJCJWTBIBASNDMMNYXEZEY)
 
 ## 2019-01-17
 
@@ -2757,7 +2757,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-January
 - Pull requests up for review, [trac search](https://trac.einsteintoolkit.org/query?status=review&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&order=priority) \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-January/006721.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZWVIERYOF3OJCJWTBIBASNDMMNYXEZEY)
 
 ## 2019-01-10
 
@@ -2769,7 +2769,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-January
 - Pull requests up for review, [trac search](https://trac.einsteintoolkit.org/query?status=review&col=id&col=summary&col=status&col=type&col=priority&col=milestone&col=component&order=priority) \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-January/006715.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7PZGHYXPELRGTYECODAYCC2CBYE73QCI)
 
 # **2018**
 
@@ -2777,7 +2777,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2019-January
 
 No advance agenda.
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-December/006699.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PZMMY5FBEJTSXHHPS427GWKUBZGOYL26)
 
 ## 2018-12-10
 
@@ -2790,19 +2790,19 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-Decembe
 - Tutorial server \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-December/006691.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/GUGLXNNWAS4XBYSR457OCCSQXX4NNPWH)
 
 ## 2018-12-03
 
 There was no advance agenda.
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-December/006679.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/57MRKBPFBDCSXFN6I7TRTP5UDIAVLMDF)
 
 ## 2018-11-26
 
 There was no advance agenda.
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-November/006667.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/WJPLWJIY5JSNFKOQYO3UOAZE2QJMMYMG)
 
 ## 2018-11-19
 
@@ -2816,7 +2816,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-Novembe
 - Date for ET infrastructure presentation \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-November/006661.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MJBH32ZIZ3UPBMAHGUCRBCRJW2I5BS2T)
 
 ## 2018-11-12
 
@@ -2832,13 +2832,13 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-Novembe
 - Trac migration
 - Tutorial server
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-November/006634.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XJ4RA7L7FE6NQGFOOJBXOXBLOFNIQMV6)
 
 ## 2018-10-29
 
 - no formal agenda
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-October/006627.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7AI7DNBLYZXYKKQQD2Z7ZRKJHEZZTFBS)
 
 ## 2018-10-22
 
@@ -2852,19 +2852,19 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-October
 - Cactus infrastructure and single points of failure \[RH\]
 - using C+11 in Cactus [ticket 2207](https://trac.einsteintoolkit.org/ticket/2207) \[RH\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-October/006610.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7NIWELLVKKC4DQY3ZKCLERPSXPORIYCJ)
 
 ## 2018-10-15
 
 - no formal agenda
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-October/006604.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MK4ZFA4TJS4YZHURPA5QNL7RL4IPCOXG)
 
 ## 2018-10-08
 
 - no formal agenda
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-October/006587.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/56USGBBGPAB5BHCKE4XTN2FFHZNDEOF2)
 
 ## 2018-10-01
 
@@ -2872,7 +2872,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-October
 - memory issues in Carpet reqrid that were discussed on the mailing list, in tickets and in person in Lisbon
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-October/006547.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/6UFHAD2VJDSU24VNZUR23MILQZ6HCQ63)
 
 ## 2018-09-24
 
@@ -2886,7 +2886,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-October
   - Lean
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-September/006514.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5YOO624XPLRAR7CEOTSTYMFQH654IK5C)
 
 ## 2018-09-03
 
@@ -2902,7 +2902,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-Septemb
   - milestones: [from trac](https://trac.einsteintoolkit.org/query?status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&milestone=ET_2018_08&or&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&priority=critical&component=!Mojave&or&priority=blocker&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&component=!Mojave&col=id&col=summary&col=status&col=priority&col=milestone&col=component&col=owner&col=type&col=reporter&order=priority) \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-September/006485.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BAKRUU7G3FTCHGWLOU4NL3PCAYPBKDEC)
 
 ## 2018-08-27
 
@@ -2929,7 +2929,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-Septemb
   - trac system, needs [xmlrpc](https://trac-hacks.org/wiki/XmlRpcPlugin) plugin on trac page
   - wiki
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/006472.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/LPV3IMYCCOHJYFSYPJSAFRBDOLG5ZZVE)
 
 ## 2018-08-20
 
@@ -2946,7 +2946,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/
   - milestones: [from trac](https://trac.einsteintoolkit.org/query?status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&milestone=ET_2018_08&or&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&priority=critical&component=!Mojave&or&priority=blocker&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&component=!Mojave&col=id&col=summary&col=status&col=priority&col=milestone&col=component&col=owner&col=type&col=reporter&order=priority) \[RH\]
 - [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / \[<https://trac.einsteintoolkit.org/query?status=!closed&changetime=1+month+ago>..now&col=id&col=summary&col=status&col=owner&col=type&col=priority&col=reporter&col=time&col=changetime&col=component&desc=1&order=changetime open tickets without responses\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/006459.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5FXPY77NG2PM62ETSDG3WZNTYCZEJA6I)
 
 ## 2018-08-13
 
@@ -2964,7 +2964,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/
 - education working group ([Media:EinsteinToolkit_EducationAndOutreach.pdf](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/EinsteinToolkit_EducationAndOutreach.pdf)) \[RH\]
 - unanswered question on mailing list / open tickets without responses
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/006460.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IH7DONK6FQQLG4G2YYUDDVML2SRNUDUO)
 
 ## 2018-08-06
 
@@ -2983,11 +2983,11 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/
   - milestones: [from trac](https://trac.einsteintoolkit.org/query?status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&milestone=ET_2018_08&or&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&priority=critical&component=!Mojave&or&priority=blocker&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&component=!Mojave&col=id&col=summary&col=status&col=priority&col=milestone&col=component&col=owner&col=type&col=reporter&order=priority) \[RH\]
 - education working group ([Media:EinsteinToolkit_EducationAndOutreach.pdf](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/EinsteinToolkit_EducationAndOutreach.pdf)) \[RH\]
 - unanswered question on mailing list / open tickets without responses
-  - <http://lists.einsteintoolkit.org/pipermail/users/2018-July/006421.html>
-  - <http://lists.einsteintoolkit.org/pipermail/users/2018-July/006392.html>
-  - <http://lists.einsteintoolkit.org/pipermail/users/2018-July/006419.html>
+  - <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/CIRWUYMDGL2ESCACTAEIJDVK3XIIUKNC>
+  - <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/E2ZBLNKCU657EATMCSXSW3UTPAGTVCIY>
+  - <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/7EBUB6UW6RXKIRZO4FVICK3WCRLZY4MG>
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/006437.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OIQPOYV4DDXGMUMJBGSUJHZETVFFQFZU)
 
 ## 2018-07-30
 
@@ -3008,7 +3008,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-August/
   - milestones: [from trac](https://trac.einsteintoolkit.org/query?status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&milestone=ET_2018_08&or&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&priority=critical&component=!Mojave&or&priority=blocker&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&component=!Mojave&col=id&col=summary&col=status&col=priority&col=milestone&col=component&col=owner&col=type&col=reporter&order=priority) \[RH\]
 - unanswered question on mailing list / open tickets without responses
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/006416.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FTUI5CNDXVKFSOO63HTV2RF4CUTACGWO).
 
 ## 2018-07-23
 
@@ -3039,7 +3039,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/00
   - milestones: [from trac](https://trac.einsteintoolkit.org/query?status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&milestone=ET_2018_08&or&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&priority=critical&component=!Mojave&or&priority=blocker&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&component=!Mojave&col=id&col=summary&col=status&col=priority&col=milestone&col=component&col=owner&col=type&col=reporter&order=priority) \[RH\]
 - unanswered question on mailing list / open tickets without responses
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/006411.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IBJ2GBP6SV5IDFTMSPZALVM5FJ6HO6MQ)
 
 ## 2018-07-16
 
@@ -3053,7 +3053,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/00
   - milestones: [from trac](https://trac.einsteintoolkit.org/query?status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&milestone=ET_2018_08&or&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&priority=critical&component=!Mojave&or&priority=blocker&status=accepted&status=assigned&status=confirmed&status=new&status=reopened&status=review&status=reviewed_ok&component=!Mojave&col=id&col=summary&col=status&col=priority&col=milestone&col=component&col=owner&col=type&col=reporter&order=priority) \[RH\]
 - unanswered question on mailing list / open tickets without responses
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/006383.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IQBZ3DGLKEM44FQSFGI22LXINLLDO3D2)
 
 ## 2018-07-09
 
@@ -3062,7 +3062,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/00
   - thorns to include \[RH\]
 - unanswered question on mailing list / open tickets without responses
 
-Minutes are [4](http://lists.einsteintoolkit.org/pipermail/users/2018-July/006373.html)
+Minutes are [4](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/TPQTRWXNLBZJRSHECDRPXJZ4QZ3RC2CK)
 
 ## 2018-07-02
 
@@ -3075,7 +3075,7 @@ Minutes are [4](http://lists.einsteintoolkit.org/pipermail/users/2018-July/00637
 - possible issue with QLM: [2160](https://trac.einsteintoolkit.org/ticket/2160) \[RH\]
 - Backward compatibility in PreSync \[SC\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/006364.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HDJN7A24D2PPU7UELLLZUW25SIVGLXX4)
 
 ## 2018-06-25
 
@@ -3087,7 +3087,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-July/00
   - QLM question above
   - apparently on OSX we can generate a command line too long for the OS to handle
 
-Minutes are here: [here](http://lists.einsteintoolkit.org/pipermail/users/2018-June/006350.html)
+Minutes are here: [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NZUM5PMHUETGSBI2RDRJMNPNY4ZLDSN2)
 
 ## 2018-06-18
 
@@ -3095,11 +3095,11 @@ No meeting on 2018-06-18 due to ET meeting at GT. ET meeting [summary slides](ht
 
 ## 2018-06-11
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-June/006327.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SIGFT24S4IA7O4JRTIEI4VSW2KJ4KW6Z)
 
 ## 2018-06-04
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-June/006309.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MK5WWRBBIXME2ZV7DSOLNFYMQGEV4UVE)
 
 ## 2018-05-28
 
@@ -3107,7 +3107,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018
   - \[ZE\] [IllinoisGRMHD](https://docs.google.com/presentation/d/1NPv2I6MZqgrhMIfLbxYenMmW-ReqYBKd5OudLam69i8/edit?usp=sharing)
   - \[RH\] [Performance Optimization](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/PF-WG-20180527.pdf)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-May/006295.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FK5QK7QGTHJZ5XRPCKL522GRZMYNGJAR)
 
 ## 2018-05-21
 
@@ -3117,7 +3117,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018
   - captchas on wiki sites
 - standing item: unanswered / ongoing questions on mailing list
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-May/006279.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/473S34EDV7HCT4OHFQWFEMAKO7TL5N34)
 
 ## 2018-05-14
 
@@ -3129,7 +3129,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-May/006
   - captchas on trac and wiki sites
 - standing item: unanswered / ongoing questions on mailing list
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-May/006257.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/27ARP64JSH22O75KRRYOD25F72GKPMJR)
 
 ## 2018-05-07
 
@@ -3144,7 +3144,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-May/006
   - captchas on trac and wiki sites
 - standing item: unanswered / ongoing questions on mailing list
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-May/006244.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/UZ27NXNPLRHDTOCQBCYGMXBWMB5RUZKT)
 
 ## 2018-04-30
 
@@ -3162,7 +3162,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-May/006
 - \[RH\] working group updates
   - \[RH\] [Working Group on Performance optimization](https://docs.einsteintoolkit.org/et-docs/images/b/b0/PF-WG-20180423.pdf)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-April/006210.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PHSXI25OTXBT3CRY5MKRI6UUHW7GCEPP)
 
 ## 2018-04-16
 
@@ -3175,7 +3175,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-April/0
 - missing material on ET website on <http://einsteintoolkit.org/mp.html> \[RH\]
 - issues ([ticket](https://trac.einsteintoolkit.org/ticket/2144)) signing up a member fails due to page not found for <http://einsteintoolkit.org/send-registration>
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-April/006186.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XCB5H76P2I4I3IQUUGAZD63QERMMFZWB).
 
 ## 2018-04-02
 
@@ -3183,7 +3183,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-April/0
 - Update on thorns waiting to be added \[SB\]
 - Working group document for performanceoptimization-wg [Working Group on Performance Optimization](Working-Group-on-Performance-Optimization) \[RH\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-April/006174.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VBJX3BT7FVMHG576NPUPWABDNOE6I7A6)
 
 ## 2018-03-26
 
@@ -3192,7 +3192,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-April/0
 - ReCAPTCHA will cease service on <https://docs.einsteintoolkit.org> on 2018-03-31. See ticket [2135](https://trac.einsteintoolkit.org/ticket/2135) \[RH\]
 - move <https://www.einsteintoolkit.org> to be hosted by bitbucket (test is: <https://einsteintoolkit.bitbucket.io/>). Can we point the DNS entry to it? \[RH\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-March/006162.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/N5HBMTHIO5PC76JKEV737SAIUTAAYQ2Q)
 
 ## 2018-03-19
 
@@ -3200,19 +3200,19 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-March/0
 - Update on the working groups? \[SB\]
 - reviews of code to be included \[RH\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-March/006133.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/H3DP3AYOSNKOQCIA5WUXZTAYQY4ROZ3E)
 
 ## 2018-03-12
 
 - Status on updating Trac
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-March/006122.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DLCMLNAX3YWPUSHQ73K7QJTAHUQ7PTJT)
 
 ## 2018-03-05
 
 - upcoming workshops \[RH\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-March/006116.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/6AYINSFUDDHHG4TQNO532PDAEUJYCCNG)
 
 ## 2018-02-26
 
@@ -3220,7 +3220,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-March/0
 - tickets for the next release \[SB\]
 - discussions on the mailing list \[SB\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-February/006110.html)/
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/BV5PKDNY6WLYT4A7HVJXJSWM2SKSQRQG)/
 
 ## 2018-02-19
 
@@ -3229,13 +3229,13 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-Februar
 - upcoming workshops \[BK,SB\]
 - update on openmp scaling on stampede2 \[JH\]
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-February/006095.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/J5THPHNPRTBOJHZ4SOUEOCABCVXFZZ6O)
 
 ## 2018-02-12
 
 - no agenda
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-February/006073.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/JZXBPHK6YOMQT6RATOLOEBYTKGDXHSRV).
 
 ## 2018-02-05
 
@@ -3244,7 +3244,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-Februar
 - \[RH} offline tutorial: [<https://nbviewer.jupyter.org/github/nds-org/jupyter-et/blob/master/CactusTutorial.ipynb>](https://nbviewer.jupyter.org/github/nds-org/jupyter-et/blob/master/CactusTutorial.ipynb)
 - standing item: unanswered emails on the list
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-February/006054.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/INOSTYXDW6NQUB4KANTHQKXG5BHDBNW4).
 
 ## 2018-01-29
 
@@ -3254,7 +3254,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-Februar
 - \[RH} Hydro_RNSID review results
 - \[JH\] OpenMP Scalability
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-January/006039.html).
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QFDG2IENIZSW7TW3NHNH44M2WJPCIGVU).
 
 ## 2018-01-22
 
@@ -3262,7 +3262,7 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-January
 - \[MZ & HW\] Adding [Lean public](https://bitbucket.org/canuda/lean_public) and [Proca](https://bitbucket.org/canuda/proca) thorns to the Toolkit
 - Tickets to be looked at for the upcoming ET_2018_02 release: [ET_2018_02 tickets](https://trac.einsteintoolkit.org/query?status=%21closed&milestone=ET_2018_02&or&status=%21closed&priority=critical&component=%21Mojave&or&status=%21closed&priority=blocker&component=%21Mojave&col=id&col=summary&col=milestone&col=priority&col=status&col=owner&col=type&col=component&col=reporter&order=priority)
 
-Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-January/006013.html)
+Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/I45TGTGJIUZX5PBUDM3I4WKS6E5Y76WS)
 
 ## 2018-01-15
 
@@ -3281,13 +3281,13 @@ Minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-January
   - program
   - committees
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-January/005998.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/W6UTIVPPRBCQB7TFROYRHWJBEIJBMUJR)
 
 ## 2018-01-08
 
 - standing item: unanswered emails on list
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018-January/005990.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/35YHGHMJ25ERR6MMRKPJGMQEDMBNC7NV)
 
 # **2017**
 
@@ -3297,7 +3297,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2018
 - \[RH\] ET tutorial machine moved to JetStream at TACC but still through NDS
 - standing item: unanswered emails on list
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-December/005951.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ZNSROYNDMIDEO3FIDOLQ3L7KNJC5C5ES)
 
 ## 2017-11-27
 
@@ -3306,7 +3306,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017
 - \[MZ\] \[BG\] European ET workshop 2018
 - \[SB\] Tutorial for new users <https://www.einsteintoolkit.nationaldataservice.org>
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-November/005927.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/B24WLHDZ77HN7QP7Q2XV3HNEKZ2JP3QL)
 
 ## 2017-11-20
 
@@ -3318,30 +3318,30 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017
 - \[GDA/ZE\] First review of new WG: <https://docs.google.com/document/d/1qiNeVgPlleg6Mjq9WI3iS--IA5o1FbpywAcq1Do_9xI/edit>
 - \[GDA\] Review of working groups
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-November/005905.html)
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/QNWONYP7BFKPQNDRAA3P3Z5HCUG67TG6)
 
 ## 2017-11-06
 
-- \[RH\] status update on the ET tutorial machine [8](http://lists.einsteintoolkit.org/pipermail/users/2017-November/005861.html)
+- \[RH\] status update on the ET tutorial machine [8](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YIWKW2CCA4YFR7RWEEYVIDWKCTBKVSJB)
 - \[RH\] status update on the ET Jenkins server and failing tests
 - \[RH\] working groups [9](https://docs.einsteintoolkit.org/et-docs/Working_List_of_ET_Groups)
 - \[RH\] rework tutorials using methods of software carpentry [10](https://software-carpentry.org/)
 - standing item: unanswered emails on list
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-November/005869.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PHK3XW5UXFV3BONZ4OPGVXTC7KMGZJB3).
 
 ## 2017-10-30
 
 - \[GA\] Discussion of the EU ET Workshop -- what worked? what could be improved? where do we archive the google doc and photos etc? planning for next meeting?
 - \[GA\] Working groups: proposed template and groups discussed at the workshop: look at first two pages of <https://docs.google.com/document/d/1j12IEY8kH6R33qfXpD5BaDDXLEYdNceEqf9crLupsPs/edit>
 - \[IH\] Volunteers to answer unanswered questions on the ET list:
-  - [Is there any document of TwoPuncture's code?](http://lists.einsteintoolkit.org/pipermail/users/2017-October/005829.html)
-  - [About the thorn Einstein exact](http://lists.einsteintoolkit.org/pipermail/users/2017-October/005792.html)
+  - [Is there any document of TwoPuncture's code?](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/3OEXOPP4VKWQCTDREDJSN3AFXPP3DAON)
+  - [About the thorn Einstein exact](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/55VMC4LU4YA7QKGJNEAP2CV23AAXQRY6)
 - \[HW\] code optimization using pop-coe services (https://pop-coe.eu/services)
 - \[GA\] Potential NSF funding opportunity: <https://www.nsf.gov/pubs/2018/nsf18505/nsf18505.htm?WT.mc_id=USNSF_25&WT.mc_ev=click>
-- \[MZ\] [Change the behaviour of "copy" in CarpetLib/src/operators.hh?](http://lists.einsteintoolkit.org/pipermail/users/2017-October/005835.html)
+- \[MZ\] [Change the behaviour of "copy" in CarpetLib/src/operators.hh?](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/4PNBK5JYJBU4WNL4PMWRNZ3KQ6NQAOHD)
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-October/005842.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SBGYN7GCUPIIIZVL3MCL5WYZ4M3WWPPR).
 
 ## 2017-10-23
 
@@ -3353,7 +3353,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017
 - \[GA\] Working groups: proposed template and groups discussed at the workshop: look at first two pages of <https://docs.google.com/document/d/1j12IEY8kH6R33qfXpD5BaDDXLEYdNceEqf9crLupsPs/edit>
 - \[GA\] Trailer from EdFest: <https://www.dropbox.com/s/qiyebml11nqr3r0/EdFest%20Trailer%202017.mp4?dl=0>
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-October/005830.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/X3YNQ27U36AZIB2OSG2ZPESSWFBQKQ7G).
 
 ## 2017-10-16
 
@@ -3371,7 +3371,7 @@ no meeting
 - \[RH\] Comet lustre data corruption update
 - \[RH\] Next ET release date
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-October/005787.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/WZXNUV4NAG2BCSWENP734AG634TRO5KO).
 
 ## 25-Sep 2017
 
@@ -3379,13 +3379,13 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017
 - Please send to Gabrielle Allen any pictures or movies that can be used for Edfest. A first version of the movie is here: <https://www.dropbox.com/s/mpmcwmw6ewdklkf/EdFest.mp4?dl=0>
 - First working group added to wiki, along with policies, procedures -- suggest that the first meeting of each month includes a review of milestones. I didn't get to work on the others from the SI2 proposal this week :(.
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-September/005780.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/FY4KJ6EP2CR2PAMWDPCIYK5BAAXDOOGA).
 
 ## 18-Sep 2017
 
 - Progress on new tutorial machine setup
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-September/005772.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HUDSSFUDKYEPB2FXGTZDX3J7XM6LX5NI).
 
 ## 11-Sep-2017
 
@@ -3394,7 +3394,7 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017
 - Creation of a popular book about the science done by the Einstein Toolkit (Steven) -- I was thinking about ways to improve the visibility of the platform and attract new users and/or funding. Coincidentally, I've recently had some experience figuring out how to publish books on various platforms. These days it's fairly straightforward to publish books with no cost as paperback and ebook, or even hardcover. I was thinking that many of the people working on the ET could write a chapter, and I could handle the publishing. One can configure any level of profit for such endeavors, and I would like to suggest zero, since there are probably legal issues with the toolkit actually making money from such a thing. Does this sound like something people would be interested in?
 - switch ExternalLibraries over to github: svn checkout <https://github.com/rhaas80/GSL>
 
-Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017-September/005769.html).
+Meeting minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/J6YI2O6YZV726V2MGBLCUACC22VLGH37).
 
 ## 28-Aug-2017
 
@@ -3404,14 +3404,14 @@ Meeting minutes are [here](http://lists.einsteintoolkit.org/pipermail/users/2017
   - continued use of svn
   - switch ExternalLibraries over to github: svn checkout <https://github.com/rhaas80/GSL>
 
-Minutes: <http://lists.einsteintoolkit.org/pipermail/users/2017-August/005739.html>
+Minutes: <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5H3436GWCG4UEKLLX6XOBUWVUQ3PZ4DF>
 
 ## 21-Aug-2017
 
 - Progress on tutorial machine at NCSA
 - Comments/discussion on updates to the Working Group Document (including procedures) (Gabrielle) <https://docs.google.com/document/d/1j12IEY8kH6R33qfXpD5BaDDXLEYdNceEqf9crLupsPs>
 
-Minutes: <http://lists.einsteintoolkit.org/pipermail/users/2017-August/005739.html>
+Minutes: <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5H3436GWCG4UEKLLX6XOBUWVUQ3PZ4DF>
 
 ## 14-Aug-2017
 
@@ -3431,6 +3431,6 @@ Minutes: <http://lists.einsteintoolkit.org/pipermail/users/2017-August/005739.ht
   - RNSID
 - DataVault updates
 
-Minutes: <http://lists.einsteintoolkit.org/pipermail/users/2017-August/005706.html>
+Minutes: <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DICR5UD6YAJIMFLPO7UGX6T3ZTX6QHJJ>
 
 <sub>Imported from the [Einstein Toolkit wiki](https://docs.einsteintoolkit.org/et-docs/Archived_Meeting_Agendas).</sub>

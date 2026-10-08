@@ -24,7 +24,7 @@ Type: Working group
 
 ### Approval
 
-Approved by ET call on [2018-04-02](http://lists.einsteintoolkit.org/pipermail/users/2018-April/006174.html)
+Approved by ET call on [2018-04-02](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/VBJX3BT7FVMHG576NPUPWABDNOE6I7A6)
 
 ## Background
 

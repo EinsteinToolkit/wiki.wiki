@@ -15,7 +15,7 @@ Chairs coordinate the discussion and are responsible for checking the agenda. Re
 
 ## Call Minute Takers
 
-Minutes should be plain text email, have subject "Meeting minutes for YYYY-MM-DD", and list the call participants. Here is an [example](http://lists.einsteintoolkit.org/pipermail/users/2019-October/007085.html). Please keep the line length to 72 characters or less to avoid broken lines due to reformatting by clients. After the call please find the minutes email in the [archives](http://lists.einsteintoolkit.org/pipermail/users/) and link to it on the [meeting agenda](Meeting-agenda) page.
+Minutes should be plain text email, have subject "Meeting minutes for YYYY-MM-DD", and list the call participants. Here is an [example](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/H7XOWC2AK3Q44ICMAOXI2LQBS6VQF7X5). Please keep the line length to 72 characters or less to avoid broken lines due to reformatting by clients. After the call please find the minutes email in the [archives](http://lists.einsteintoolkit.org/pipermail/users/) and link to it on the [meeting agenda](Meeting-agenda) page.
 
 - Steve 2019-11-14; 2020-01-16; 2020-02-27; 2020-03-26; 2020-04-30
 - Maria 2019-11-21; 2020-01-30; 2020-02-13; 2020-03-12; 2020-05-14

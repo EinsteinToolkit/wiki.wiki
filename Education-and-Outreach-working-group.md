@@ -3,7 +3,7 @@
 **Type**: ​ Working Group  
 **Title**: ​ Education and Outreach  
 **Lead(s)**:​ Matt Corne \<cornem@uwstout.edu\>  
-**Approval date**: ET call on [2018-08-13](http://lists.einsteintoolkit.org/pipermail/users/2018-August/006460.html)
+**Approval date**: ET call on [2018-08-13](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/IH7DONK6FQQLG4G2YYUDDVML2SRNUDUO)
 
 ## Working Group Members
 

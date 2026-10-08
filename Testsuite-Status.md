@@ -14,7 +14,7 @@ These test suites are currently not run with the einsteintoolkit.th thornlist si
 
 ## Partial fixes
 
-Adding all possible thorns to the executable (see [1](http://lists.einsteintoolkit.org/pipermail/users/2010-April/000023.html)) one can make all but the following tests **run**:
+Adding all possible thorns to the executable (see [1](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/34OBIDJNUMYRT6XWVNNW7DLOKHPUZZOJ)) one can make all but the following tests **run**:
 
 - GaugeWave-type0.01-rho1 in BSSN_MoL
 

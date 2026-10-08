@@ -27,7 +27,7 @@ Lead: [Zach Etienne](http://astro.phys.wvu.edu/zetienne/) (Please contact if int
 
 ## Approval date
 
-Approved in ET call on [2017-11-27](http://lists.einsteintoolkit.org/pipermail/users/2017-November/005927.html).
+Approved in ET call on [2017-11-27](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/B24WLHDZ77HN7QP7Q2XV3HNEKZ2JP3QL).
 
 ## Background
 

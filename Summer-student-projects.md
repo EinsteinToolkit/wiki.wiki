@@ -38,7 +38,7 @@ This page lists some projects for summer students, suitable e.g. for an REU stud
   - this project is done, unfortunately no speedup.
 - Cactus: support running tests in parallel (done by Steve and Roland, needs debugging though. [Steve's version](https://bitbucket.org/cactuscode/cactus/src/parallel_testsuite/) and [Roland's version](https://bitbucket.org/cactuscode/cactus/src/e91ef0772b9f6b41f75eb5098689e1a3b7e74278/?at=rhaas%2Fparallel_tests)) \[Perl -- Roland\]
 - Cactus: Provide generic output routines (https://trac.einsteintoolkit.org/ticket/822) ([Zeran Zhu's code](https://git.ncsa.illinois.edu/rhaas/myio/)) \[C, C++ -- Roland\]
-- Website: move cactuscode.org into GitHub pages repository (almost done: <http://lists.einsteintoolkit.org/pipermail/users/2020-February/007264.html>) \[none -- Steve, Ian\]
+- Website: move cactuscode.org into GitHub pages repository (almost done: <https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/YLNY3KNAZHSFMHCYMRGKK5CLDT3QTXSA>) \[none -- Steve, Ian\]
 - Website: investigate using GitHub Actions instead of running our own Jenkins (demo here: <https://github.com/EinsteinToolkit/BuildAndTest/>) \[some scripting -- Ian, Roland, Steve\] -- taken: Mohammed Jamial (UIUC, 2020/2021 SPIN term)
 
 <sub>Imported from the [Einstein Toolkit wiki](https://docs.einsteintoolkit.org/et-docs/Summer_student_projects).</sub>

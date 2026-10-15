@@ -11,6 +11,7 @@ This pages lists email threads that should be considered as "answered" for the p
 <div style="white-space: pre">
 
 * https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OJISCB2SJZJKSBXWIWF72A2PFIEQH5W2/ -- code announcement
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OUSYRHXX34PTPA2UXO2TWUBOAEC23LBX/ -- status update
 
 </div>
 

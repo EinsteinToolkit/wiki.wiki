@@ -1,6 +1,6 @@
 # Answered emails
 
-This pages lists email threads that should be considered as "answered" for the purpose of * https://www.einsteintoolkit.org/tools/unanswered.php .
+This pages lists email threads that should be considered as "answered" for the purpose of https://www.einsteintoolkit.org/tools/unanswered.php .
 
 - Please list the "tail" of each email thread you would like to mark as answered eg by dragging over the "current" link
 - Email links are identified using a regular expression `http://lists\.einsteintoolkit\.org/pipermail/users/\d\d\d\d-\w+/\d+\.html` so that you can freely add other text in between

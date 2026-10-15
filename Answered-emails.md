@@ -9,7 +9,9 @@ This pages lists email threads that should be considered as "answered" for the p
 ## 2026-10-15
 
 <div style="white-space: pre">
+
 * https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/OJISCB2SJZJKSBXWIWF72A2PFIEQH5W2/ -- code announcement
+
 </div>
 
 ## 2026-09-24

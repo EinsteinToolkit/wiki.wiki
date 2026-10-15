@@ -269,6 +269,19 @@ Chair: Peter, Roland, Deborah, Steve, Zach, Lucas
 
 Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
+## 2026-10-15
+
+| call chair | minute taker | Working Group Update |
+|------------|--------------|----------------------|
+| Roland     | Deborah      | (spontaneous)        |
+
+- ET summer school recordings
+- ET list server software update (to mailman3)
+- Accumulated updates after the release
+  - McLachlan updates
+
+[unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
+
 ## 2026-10-08
 
 | call chair | minute taker | Working Group Update |

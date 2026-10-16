@@ -18,7 +18,7 @@ Thanks for your contributions!
 
 - Each week Thursday 9:00am US central time
 - The link for the call is: <https://lsu.zoom.us/j/631356683>
-- The next call's [meeting agenda](Meeting-agenda) is on this wiki too.
+- The next call's [meeting agenda](meeting_agenda) is on this wiki too.
 
 ## Einstein Toolkit Working Groups and Development Teams
 

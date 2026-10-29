@@ -5,10 +5,7 @@
 
 ## Instructions
 
-Documentation for the [Einstein Toolkit](http://www.einsteintoolkit.org) is a community effort and everyone is encouraged to contribute towards these pages. You need to login to the wiki to edit the documentation, to do this either
-
-- if you already have a personal LDAP login with the CCT use this
-- create you own login/password for the wiki (select local domain)
+Documentation for the [Einstein Toolkit](http://www.einsteintoolkit.org) is a community effort and everyone is encouraged to contribute towards these pages. 
 
 If you would like to make major changes to these pages please discuss first on the users@einsteintoolkit.org mail list.
 

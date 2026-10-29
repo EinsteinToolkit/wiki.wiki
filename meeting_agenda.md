@@ -29,7 +29,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 | call chair | minute taker | Working Group Update |
 |------------|--------------|----------------------|
-| Zach       | Roland       | (spontaneous)        |
+| Peter      | Roland       | (spontaneous)        |
 
 - ET release planning
 - Accumulated updates after the release

@@ -24,6 +24,22 @@ Chair: Peter, Roland, Deborah, Steve, Zach, Lucas
 
 Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
+## 2026-10-29
+
+| call chair | minute taker | Working Group Update |
+|------------|--------------|----------------------|
+| Roland     | Nikolai      | (spontaneous)        |
+
+- ET release planning
+  - release chair: maybe Roland?
+- Accumulated updates after the release
+  - McLachlan updates
+
+[unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
+
+<!--
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/thread/KXRFICRAMMGEAFURELZZUNHQE6NINLQY/)
+-->
 
 ## 2026-10-29
 

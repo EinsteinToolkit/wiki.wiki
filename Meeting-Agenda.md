@@ -24,7 +24,7 @@ Chair: Peter, Roland, Deborah, Steve, Zach, Lucas
 
 Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
-## 2026-10-29
+## 2026-11-05
 
 | call chair | minute taker | Working Group Update |
 |------------|--------------|----------------------|

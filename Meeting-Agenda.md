@@ -32,6 +32,9 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 - Discuss migrating all thorn arrangements to GitHub
   - Brought up during 2026-11-12 call, would be a prerequisite for having ET-wide AI PR review agents
+- ET AI policy
+  - Brought up during 2026-11-12 call: provide guidance for use of agents for reporting issues, PR reviews, new thorn reviews, etc. 
+  - Do not restrict what thorn maintainers do within their individual repos; we do not police thorn-level policies outside of those that affect other thorns or existing parfiles (e.g., renaming parameters etc).
 - ET release planning
   - release chair: maybe Roland? maybe Beyhan? [release announcement](https://einsteintoolkit.org/about/releases/ET_2026_05_announcement.html)
 - Accumulated updates after the release

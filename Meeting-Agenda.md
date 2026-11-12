@@ -31,7 +31,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 | Deborah    | Lucas        | (spontaneous)        |
 
 - ET release planning
-  - release chair: maybe Roland?
+  - release chair: maybe Roland? maybe Beyhan? [release announcement](https://einsteintoolkit.org/about/releases/ET_2026_05_announcement.html)
 - Accumulated updates after the release
   - McLachlan updates
 

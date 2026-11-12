@@ -37,7 +37,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
   - Brought up during 2026-11-12 call: provide guidance for use of agents for reporting issues, PR reviews, new thorn reviews, etc. 
   - Do not restrict what thorn maintainers do within their individual repos; we do not police thorn-level policies outside of those that affect other thorns or existing parfiles (e.g., renaming parameters etc).
 - ET release planning
-  - release chair: maybe Roland? maybe Beyhan? [release announcement](https://einsteintoolkit.org/about/releases/ET_2026_05_announcement.html)
+  - release chair: Roland [release announcement](https://einsteintoolkit.org/about/releases/ET_2026_05_announcement.html)
 - Accumulated updates after the release
   - McLachlan updates
 - Release Cadence discussion / Point release (Max)
@@ -63,9 +63,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
-<!--
-[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/thread/SY3ADQW5IBZM6UMZ47YRJO7PFNPD35W6/)
--->
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/thread/XIQ4Q7QNQKKSJ62UGV77D3FY6UPDUWXM/)
 
 ## 2026-11-05
 

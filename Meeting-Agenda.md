@@ -34,6 +34,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
   - release chair: maybe Roland? maybe Beyhan? [release announcement](https://einsteintoolkit.org/about/releases/ET_2026_05_announcement.html)
 - Accumulated updates after the release
   - McLachlan updates
+- Release Cadence discussion / Point release (Max)
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 

@@ -115,6 +115,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/thread/TZFQWEDT47CJ454LGHZ7CBFJG4LVWBH6/)
 <!--
 [Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XTEXMTH7PDULQZ4PCQOUYUTPURE7XRH6)
 -->
@@ -191,6 +192,8 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
   - McLachlan updates
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
+
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/thread/V5BUKBUTKKLDW6F6NLGCSLUUVNBSA322/)
 
 ## 2026-08-27
 

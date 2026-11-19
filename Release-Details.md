@@ -14,39 +14,38 @@
 ### Gallery tests
 
 <table border="1">
-
      <tr>
        <th>Gallery Example</th>
        <th>Tester</th>
        <th>Status</th>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example Binary black hole GW150914]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example">Binary black hole GW150914</a></td>
        <td>Yuvraj Sharma</td>
        <td>Done</td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example Poisson Equation]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example">Poisson Equation</a></td>
        <td>Johnny</td>
        <td>Done</td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation Multi Patch Scalar Wave Equation]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation">Multi Patch Scalar Wave Equation</a></td>
        <td>Lucas</td>
        <td>Done</td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2175/test-single-stable-neutron-star-example Single, stable neutron star]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2175/test-single-stable-neutron-star-example">Single, stable neutron star</a></td>
        <td>Beyhan</td>
        <td>Done</td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2176/test-binary-neutron-star-example Binary neutron star]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2176/test-binary-neutron-star-example">Binary neutron star</a></td>
        <td>Leo</td>
        <td>Done</td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2870/test-black-hole-hair-in-axi-dilaton Black-hole hair in axi-dilaton gravity]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2870/test-black-hole-hair-in-axi-dilaton Black-hole">hair in axi-dilaton gravity</a></td>
        <td>Noora</td>
        <td>Done</td>
      </tr>
@@ -61,7 +60,6 @@
 ### Clusters and testers
 
 <table border="1">
-
      <tr>
        <th>Cluster</th>
        <th>Tester</th>
@@ -137,13 +135,11 @@
        <td> Steve </td>
        <td></td>
      </tr>
-
 </table>
 
 ### Proposed Inclusions
 
 <table border="1">
-
      <tr>
        <th>Thorn</th>
        <th>Champion</th>
@@ -192,7 +188,6 @@
        <td>Zach</td>
        <td>Included</td>
      </tr>
-
 </table>
 
 ### Schedule
@@ -238,7 +233,6 @@ Jun 1: Release
 - Clusters and testers:
 
 <table border="1">
-
      <tr>
        <th>Cluster</th>
        <th>Tester</th> 
@@ -287,42 +281,39 @@ Jun 1: Release
        <td>QueenBeeD</td>
        <td> Steve Brandt </td>
      </tr>
-
 </table>
 
 - Gallery examples:
 
 <table border="1">
-
      <tr>
        <th>Gallery Example</th>
        <th>Volunteer</th> 
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2176/test-binary-neutron-star-example BNS]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2176/test-binary-neutron-star-example">BNS</a></td>
        <td> Leo Werneck </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example BBH]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example">BBH</a></td>
        <td> Zach Etienne </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2175/test-single-stable-neutron-star-example TOV]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2175/test-single-stable-neutron-star-example">TOV</a></td>
        <td> Johnny Tsao </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation Scalar Wave]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation">Scalar Wave</a></td>
        <td> Lucas Sanches </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example Poisson Equation]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example">Poisson Equation</a></td>
        <td> Steve Brandt </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2870/test-black-hole-hair-in-axi-dilaton Black-hole hair in axi-dilaton gravity]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2870/test-black-hole-hair-in-axi-dilaton Black-hole">hair in axi-dilaton gravity</a></td>
        <td> Deborah Ferguson </td>
      </tr>
-
 </table>
 
 ### Proposed Inclusions
@@ -364,11 +355,7 @@ Jun 1: Release
 
 ## Details for ET_2024_11
 
-<h3>
-
-Release team
-
-</h3>
+<h3> Release team </h3>
 
 - Roland Haas, release manager
 - Maxwell Rizzo, release co-manager
@@ -377,7 +364,6 @@ Release team
 - Clusters and testers:
 
 <table border="1">
-
      <tr>
        <th>Cluster</th>
        <th>Tester</th> 
@@ -426,13 +412,11 @@ Release team
        <td>QueenBeeD</td>
        <td> Steve Brandt </td>
      </tr>
-
 </table>
 
 - Gallery examples:
 
 <table border="1">
-
      <tr>
        <th>Gallery Example</th>
        <th>Volunteer</th> 
@@ -457,23 +441,15 @@ Release team
        <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example Poisson Equation]</td>
        <td> Lucas </td>
      </tr>
-
 </table>
-<h3>
 
-Proposed Inclusions
-
-</h3>
+<h3> Proposed Inclusions </h3>
 
 - Inclusions for this release (champion, reviewer):
   - TOVola (David, Maxwell)
   - ~~Z4c (Erik, Steve)~~ missing test cases
 
-<h3>
-
-Schedule
-
-</h3>
+<h3> Schedule </h3>
 
 - 2024-08-02 (-18wk): propose functionality to include
 - 2024-08-23 (-15wk): choose features which are going to be included
@@ -500,15 +476,9 @@ Schedule
 - 2024-11-22 (-1wk): make branches, prepare updates for websites, test-send announcement (to maintainers@einsteintoolkit.org)
 - 2024-11-29: release date
 
-<h2>
+<h2> Release names </h2>
 
-Release names
-
-</h2>
-
-<!-- -->
-
-    <li>The list of proposed names for last release was
+The list of proposed names for last release was
      <ul>
       <li> [https://en.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet Émilie du Châtelet] (1749) </li>
       <li> [https://en.wikipedia.org/wiki/Andr%C3%A9-Marie_Amp%C3%A8re Ampère] </li>
@@ -529,11 +499,12 @@ Release names
       <li> [https://en.wikipedia.org/wiki/Dorothy_Vaughan Dorothy Vaughan (Computer Scientist, 2008)] </li>
       <li> [https://en.wikipedia.org/wiki/Mary_Jackson_(engineer) Mary W. Jackson (Engineer, Mathematician, 2005)] </li>
       <li> [https://www.thoughtco.com/famous-women-scientists-3528329 Female Scientists] </li>
-     </ul>
-    </li>
-    <li>Prior [https://einsteintoolkit.org/past-releases releases]
-    <li>The list of names already used, see also on the website's [https://www.einsteintoolkit.org/past-releases.html past releases] page
-      <ul>
+    </ul>
+
+Prior [https://einsteintoolkit.org/past-releases releases]
+
+The list of names already used, see also on the website's [https://www.einsteintoolkit.org/past-releases.html past releases] page
+    <ul>
       <li> [https://en.wikipedia.org/wiki/Martin_David_Kruskal Kruskal]: May 2025 </li>
       <li> [https://en.wikipedia.org/wiki/Annie_Jump_Cannon Annie Jump Cannon] (Astronomer 1941): November 2024 </li>
       <li> [https://en.wikipedia.org/wiki/Lev_Landau Lev Landau]: June 2024 </li>
@@ -564,38 +535,25 @@ Release names
       <li> [http://en.wikipedia.org/wiki/Marie_Curie Curie]: May 2011 </li>
       <li> [http://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar Chandrasekhar]: Nov 2010</li>
       <li> [http://en.wikipedia.org/wiki/Bohr-Einstein_debates Bohr]: June 2010</li>
-      </ul>
-    <li> Considered and rejected names
-      <ul>
+    </ul>
+Considered and rejected names
+    <ul>
       <li> [https://en.wikipedia.org/wiki/Marsha_Berger Marsha Berger]</li>
       <li> [https://en.wikipedia.org/wiki/Roy_Kerr Roy Kerr]</li>
       </ul>
     </li>
 
-</ul>
-<h2>
+<h2> Tools/Links </h2>
 
-Tools/Links
-
-</h2>
-
-<!-- -->
-
-    <li><!--[https://build.barrywardell.net/view/EinsteinToolkitMulti/job/EinsteinToolkitReport-sandbox/ Jenkins hosted Testsuite status page]-->
-      [http://einsteintoolkit.org/testsuite_results/index.php Testsuite status page]
+<ul>
+    <li> [http://einsteintoolkit.org/testsuite_results/index.php Testsuite status page]
     </li>
     <li>Instructions for running the tests using SimFactory: [http://docs.einsteintoolkit.org/et-docs/Testsuite_Machines Testsuite Machines]</li>
     <li>Release announcements: [wiki sandbox](Detailed-Release-Announcement)</li>
     <li>See [https://docs.einsteintoolkit.org/et-docs/Release_Process#The_release list] in [Release Process](Release-Process)</li>
     <li>Testing is performed on the latest version of common operating systems, for example Debian, Ubuntu, Fedora, Scientific Linux, Mac OS etc.  People often want to build the ET on their laptop or workstation.  Instructions for which packages etc are needed can be found in the respective Simfactory option list.  This information could also be provided on the Cactus website.</li>
-
 </ul>
-<h2>
 
-Release Plan
-
-</h2>
+<h2> Release Plan </h2>
 
 Test status is on [Release coordination](Release-coordination) page.
-
-<sub>Imported from the [Einstein Toolkit wiki](https://docs.einsteintoolkit.org/et-docs/Release_Details).</sub>

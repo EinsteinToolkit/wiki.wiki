@@ -422,23 +422,23 @@ Jun 1: Release
        <th>Volunteer</th> 
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2176/test-binary-neutron-star-example BNS]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2176/test-binary-neutron-star-example">BNS</a></td>
        <td> Maxwell </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example BBH]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example">BBH</a></td>
        <td> Peter </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2175/test-single-stable-neutron-star-example TOV]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2175/test-single-stable-neutron-star-example">TOV</a></td>
        <td> David </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation Scalar Wave]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation">Scalar Wave</a></td>
        <td> Domenica </td>
      </tr>
      <tr>
-       <td>[https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example Poisson Equation]</td>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example">Poisson Equation</a></td>
        <td> Lucas </td>
      </tr>
 </table>
@@ -480,77 +480,76 @@ Jun 1: Release
 
 The list of proposed names for last release was
      <ul>
-      <li> [https://en.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet Émilie du Châtelet] (1749) </li>
-      <li> [https://en.wikipedia.org/wiki/Andr%C3%A9-Marie_Amp%C3%A8re Ampère] </li>
-      <li> [https://en.wikipedia.org/wiki/Annie_Easley Annie Easley] (Mathematician, computer scientist, rocket scientist 2011) </li>
-      <li> [https://en.wikipedia.org/wiki/Bryce_DeWitt DeWitt] 2004 </li>
-      <li> [https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger Schrödinger] </li>
-      <li> [https://en.wikipedia.org/wiki/Fritz_Zwicky Zwicky] 1974 </li>
-      <li> [https://en.wikipedia.org/wiki/Harriet_Brooks Harriet Brooks] (Nuclear physics 1933) </li>
-      <li> [https://en.wikipedia.org/wiki/Kurt_G%C3%B6del Gödel] </li>
-      <li> [https://en.wikipedia.org/wiki/Laura_Bassi Laura Maria Caterina Bassi] (Astronomer 1778) </li>
-      <li> [https://en.wikipedia.org/wiki/Lise_Meitner Lise Meitner] (Nuclear phyisics) </li>
-      <li> [https://en.wikipedia.org/wiki/Marcel_Grossmann Grossman] </li>
-      <li> [https://en.wikipedia.org/wiki/Maria_Gaetana_Agnesi Maria Agnesi] (Mathematician 1799) </li>
-      <li> [https://en.wikipedia.org/wiki/Max_Planck Planck] </li>
-      <li> [https://en.wikipedia.org/wiki/Richard_Feynman Feynman] </li>
-      <li> [https://en.wikipedia.org/wiki/Sophie_Germain Sophie Germain] (Mathematician, 1831) </li>
-      <li> [https://en.wikipedia.org/wiki/Werner_Heisenberg Heisenberg] </li>
-      <li> [https://en.wikipedia.org/wiki/Dorothy_Vaughan Dorothy Vaughan (Computer Scientist, 2008)] </li>
-      <li> [https://en.wikipedia.org/wiki/Mary_Jackson_(engineer) Mary W. Jackson (Engineer, Mathematician, 2005)] </li>
-      <li> [https://www.thoughtco.com/famous-women-scientists-3528329 Female Scientists] </li>
+      <li> <a href="https://en.wikipedia.org/wiki/%C3%89milie_du_Ch%C3%A2telet">Émilie du Châtelet</a> (1749) </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Andr%C3%A9-Marie_Amp%C3%A8re">Ampère</a> </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Annie_Easley">Annie Easley</a> (Mathematician, computer scientist, rocket scientist 2011) </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Bryce_DeWitt">DeWitt</a> 2004 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger">Schrödinger</a> </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Fritz_Zwicky">Zwicky</a> 1974 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Harriet_Brooks">Harriet Brooks</a> (Nuclear physics 1933) </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Kurt_G%C3%B6del">Gödel</a> </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Laura_Bassi">Laura Maria Caterina Bassi</a> (Astronomer 1778) </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Lise_Meitner">Lise Meitner</a> (Nuclear phyisics) </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Marcel_Grossmann">Grossman</a> </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Maria_Gaetana_Agnesi">Maria Agnesi</a> (Mathematician 1799) </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Max_Planck">Planck</a> </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Richard_Feynman">Feynman</a> </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Sophie_Germain">Sophie Germain</a> (Mathematician, 1831) </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Werner_Heisenberg">Heisenberg</a> </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Dorothy_Vaughan">Dorothy Vaughan (Computer Scientist, 2008)</a> </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Mary_Jackson_(engineer)">Mary W. Jackson (Engineer, Mathematician, 2005)</a> </li>
+      <li> <a href="https://www.thoughtco.com/famous-women-scientists-3528329">Female Scientists</a> </li>
     </ul>
 
-Prior [https://einsteintoolkit.org/past-releases releases]
+Prior <a href="https://einsteintoolkit.org/past-releases">releases</a>
 
-The list of names already used, see also on the website's [https://www.einsteintoolkit.org/past-releases.html past releases] page
+The list of names already used, see also on the website's <a href="https://www.einsteintoolkit.org/past-releases.html">past releases</a> page
     <ul>
-      <li> [https://en.wikipedia.org/wiki/Martin_David_Kruskal Kruskal]: May 2025 </li>
-      <li> [https://en.wikipedia.org/wiki/Annie_Jump_Cannon Annie Jump Cannon] (Astronomer 1941): November 2024 </li>
-      <li> [https://en.wikipedia.org/wiki/Lev_Landau Lev Landau]: June 2024 </li>
-      <li> [https://en.wikipedia.org/wiki/Lise_Meitner Lise Meitner]: December 2023 </li>
-      <li> [https://en.wikipedia.org/wiki/Karl_Schwarzschild Schwarzchild]: May 2023 </li>
-      <li> [https://en.wikipedia.org/wiki/Sofia_Kovalevskaya Sofia Kovalevskaya]: November 2022 </li>
-      <li> [https://en.wikipedia.org/wiki/Bernhard_Riemann Riemann]: May 2022 </li>
-      <li> [https://en.wikipedia.org/wiki/Katherine_Johnson Johnson]: November 2021 </li>
-      <li> [https://en.wikipedia.org/wiki/Hendrik_Lorentz Lorentz]: May 2021</li>
-      <li> [https://en.wikipedia.org/wiki/C%C3%A9cile_DeWitt-Morette DeWitt-Morette]: November 2020</li>
-      <li> [https://en.wikipedia.org/wiki/Alan_Turing Turing]: May 2020 </li>
-      <li> [https://en.wikipedia.org/wiki/Maria_Goeppert_Mayer Maria Goeppert Mayer] (Physicist, Nobel prize 1963, 1972): October 2019
-      <li> [https://en.wikipedia.org/wiki/Alexandru_Proca Proca]: March 2019 </li>
-      <li> [https://en.wikipedia.org/wiki/Chien-Shiung_Wu Wu]: September 2018 </li>
-      <li> [https://en.wikipedia.org/wiki/Nikola_Tesla Tesla]: February 2018 </li>
-      <li> [https://en.wikipedia.org/wiki/Margherita_Hack Hack]: June 2017 </li>
-      <li> [https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin Payne-Gaposchkin]: Nov 2016</li>
-      <li> [https://en.wikipedia.org/wiki/Tycho_Brahe Brahe]: May 2016 </li>
-      <li> [https://en.wikipedia.org/wiki/Mary_Somerville Sommerville]: Nov 2015 </li>
-      <li> [http://en.wikipedia.org/wiki/David_Hilbert Hilbert]: May 2015 </li>
-      <li> [http://en.wikipedia.org/wiki/Caroline_Herschel Herschel]: Nov 2014 </li>
-      <li> [https://en.wikipedia.org/wiki/John_Archibald_Wheeler Wheeler]: May 2014 </li>
-      <li> [http://en.wikipedia.org/wiki/Emmy_Noether Noether]: Nov 2013 </li>
-      <li> [http://en.wikipedia.org/wiki/Carl_Friedrich_Gauss Gauss]: May 2013 </li>
-      <li> [http://en.wikipedia.org/wiki/Hans_Christian_%C3%98rsted Ørsted]: Nov 2012 </li>
-      <li> [http://en.wikipedia.org/wiki/Ada_Lovelace Lovelace]: May 2012 </li>
-      <li> [http://en.wikipedia.org/wiki/James_Clerk_Maxwell Maxwell]: Oct 2011 </li>
-      <li> [http://en.wikipedia.org/wiki/Marie_Curie Curie]: May 2011 </li>
-      <li> [http://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar Chandrasekhar]: Nov 2010</li>
-      <li> [http://en.wikipedia.org/wiki/Bohr-Einstein_debates Bohr]: June 2010</li>
+      <li> <a href="https://en.wikipedia.org/wiki/Martin_David_Kruskal">Kruskal</a>: May 2025 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Annie_Jump_Cannon">Annie Jump Cannon</a> (Astronomer 1941): November 2024 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Lev_Landau">Lev Landau</a>: June 2024 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Lise_Meitner">Lise Meitner</a>: December 2023 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Karl_Schwarzschild">Schwarzchild</a>: May 2023 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Sofia_Kovalevskaya">Sofia Kovalevskaya</a>: November 2022 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Bernhard_Riemann">Riemann</a>: May 2022 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Katherine_Johnson">Johnson</a>: November 2021 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Hendrik_Lorentz">Lorentz</a>: May 2021</li>
+      <li> <a href="https://en.wikipedia.org/wiki/C%C3%A9cile_DeWitt-Morette">DeWitt-Morette</a>: November 2020</li>
+      <li> <a href="https://en.wikipedia.org/wiki/Alan_Turing">Turing</a>: May 2020 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Maria_Goeppert_Mayer">Maria Goeppert Mayer</a> (Physicist, Nobel prize 1963, 1972): October 2019
+      <li> <a href="https://en.wikipedia.org/wiki/Alexandru_Proca">Proca</a>: March 2019 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Chien-Shiung_Wu">Wu</a>: September 2018 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Nikola_Tesla">Tesla</a>: February 2018 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Margherita_Hack">Hack</a>: June 2017 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Cecilia_Payne-Gaposchkin">Payne-Gaposchkin</a>: Nov 2016</li>
+      <li> <a href="https://en.wikipedia.org/wiki/Tycho_Brahe">Brahe</a>: May 2016 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Mary_Somerville">Sommerville</a>: Nov 2015 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/David_Hilbert">Hilbert</a>: May 2015 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Caroline_Herschel">Herschel</a>: Nov 2014 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/John_Archibald_Wheeler">Wheeler</a>: May 2014 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Emmy_Noether">Noether</a>: Nov 2013 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss">Gauss</a>: May 2013 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Hans_Christian_%C3%98rsted">Ørsted</a>: Nov 2012 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Ada_Lovelace">Lovelace</a>: May 2012 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/James_Clerk_Maxwell">Maxwell</a>: Oct 2011 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Marie_Curie">Curie</a>: May 2011 </li>
+      <li> <a href="https://en.wikipedia.org/wiki/Subrahmanyan_Chandrasekhar">Chandrasekhar</a>: Nov 2010</li>
+      <li> <a href="https://en.wikipedia.org/wiki/Bohr-Einstein_debates">Bohr</a>: June 2010</li>
     </ul>
 Considered and rejected names
     <ul>
-      <li> [https://en.wikipedia.org/wiki/Marsha_Berger Marsha Berger]</li>
-      <li> [https://en.wikipedia.org/wiki/Roy_Kerr Roy Kerr]</li>
+      <li> <a href="https://en.wikipedia.org/wiki/Marsha_Berger">Marsha Berger</a></li>
+      <li> <a href="https://en.wikipedia.org/wiki/Roy_Kerr">Roy Kerr</a></li>
       </ul>
     </li>
 
 <h2> Tools/Links </h2>
 
 <ul>
-    <li> [http://einsteintoolkit.org/testsuite_results/index.php Testsuite status page]
-    </li>
-    <li>Instructions for running the tests using SimFactory: [http://docs.einsteintoolkit.org/et-docs/Testsuite_Machines Testsuite Machines]</li>
+    <li> <a href="https://einsteintoolkit.org/testsuite_results/index.php">Testsuite status page</a> </li>
+    <li>Instructions for running the tests using SimFactory: <a href="https://docs.einsteintoolkit.org/et-docs/Testsuite_Machines">Testsuite Machines</a></li>
     <li>Release announcements: [wiki sandbox](Detailed-Release-Announcement)</li>
-    <li>See [https://docs.einsteintoolkit.org/et-docs/Release_Process#The_release list] in [Release Process](Release-Process)</li>
+    <li>See <a href="https://docs.einsteintoolkit.org/et-docs/Release_Process#The_release">list</a> in [Release Process](Release-Process)</li>
     <li>Testing is performed on the latest version of common operating systems, for example Debian, Ubuntu, Fedora, Scientific Linux, Mac OS etc.  People often want to build the ET on their laptop or workstation.  Instructions for which packages etc are needed can be found in the respective Simfactory option list.  This information could also be provided on the Cactus website.</li>
 </ul>
 

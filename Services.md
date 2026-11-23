@@ -96,10 +96,20 @@ github is used by gitter.im to authenticate users but access to <https://gitter.
 
 - <http://lists.einsteintoolkit.org/mailman/listinfo>
 - Location: A VM at CCT, hostname lists.einsteintoolkit.org port 2525 reachable via bounce.cct.lsu.edu
+  - mailman runs as as set of podman containers
+  - mounted volumes are in /srv/etk-mailman accessible only to `root`
 - Administrator: Steve Brandt. He needs to filter the spam daily. For those who want to know, Russian brides are still a popular subject in spam.
-- archives wrap text emails at the 80 character mark using CSS in `/etc/mailman/templates/en/article.html`
+- email footers contain an archived-at link via (`/srv/etk-mailman/volumes/core/var/templates/site/en/list:member:generic:footer.txt`):
 
-<!-- -->
+       --
+       ${display_name} mailing list -- ${listname}
+       Message archived at ${hyperkitty_url}
+       To unsubscribe send an email to ${short_listname}-leave@${domain}
+
+
+### The following is not yet supported in the new Mailman 3 installation
+
+- archives wrap text emails at the 80 character mark using CSS in `/etc/mailman/templates/en/article.html`
 
        <STYLE TYPE="text/css">
          pre {
@@ -118,21 +128,17 @@ github is used by gitter.im to authenticate users but access to <https://gitter.
   - if emails need to be removed, then <https://www.cyberciti.biz/tips/howto-postfix-flush-mail-queue.html> is helpful
 - enable form-timestamping and text-captcha (Einstein backwards) for subscription form by adding to `/etc/mailman/mm_cfg.py`:
 
-<!-- -->
-
-    # fight ET mailing list sending SPAM`
-    SUBSCRIBE_FORM_SECRET = "Fahquo2bah1na4mee2eGhahng" # a random string
-    CAPTCHAS = {
-      'en': [
-        ("Please enter 'Einstein' backwards here.", '(nietsniE)'),
-      ],
-    }
+       # fight ET mailing list sending SPAM`
+       SUBSCRIBE_FORM_SECRET = "Fahquo2bah1na4mee2eGhahng" # a random string
+       CAPTCHAS = {
+         'en': [
+           ("Please enter 'Einstein' backwards here.", '(nietsniE)'),
+         ],
+       }
 
 - ensuring that mailman's aliases are seen by postfix requires following instructions on <https://www.gnu.org/software/mailman/mailman-install/postfix-integration.html#SECTION001611000000000000000> and setting alias_map in main.cf to::
 
-<!-- -->
-
-    alias_maps = hash:/etc/aliases, hash:/etc/mailman/aliases
+       alias_maps = hash:/etc/aliases, hash:/etc/mailman/aliases
 
 Have to force-allow some SMTP servers (Google.com in particular) for postdfix, currently in a file `/etc/postfix/google_acces` and `/etc/postfix/main.cf`
 

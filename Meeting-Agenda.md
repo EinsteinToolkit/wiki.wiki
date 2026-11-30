@@ -24,11 +24,38 @@ Chair: Peter, Roland, Deborah, Steve, Zach, Lucas
 
 Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
+## 2026-12-03
+
+| call chair | minute taker | Working Group Update |
+|------------|--------------|----------------------|
+| Roland     | Nikolai      | (spontaneous)        |
+
+- Discuss migrating all thorn arrangements to GitHub
+  - Thorns that need to be migrated
+  - [CTThorns](https://bitbucket.org/eloisa/ctthorns.git), [Llama](https://bitbucket.org/llamacode/llama.git), [Lean](https://bitbucket.org/canuda/lean_public.git), [CanudaX](https://bitbucket.org/canuda/canudax.git), [Proca](https://bitbucket.org/canuda/Proca.git), [Scalar](https://bitbucket.org/canuda/Scalar.git), [WVUThorns](https://bitbucket.org/zach_etienne/wvuthorns.git), [WVUThorns_Diagnostics](https://bitbucket.org/zach_etienne/wvuthorns_diagnostics.git)
+  - With thorn maintainers' permission migrate thorns away from individual repos to common arrangement repos.
+- ET AI policy
+  - provide guidance for use of agents for reporting issues, PR reviews, new thorn reviews, etc. 
+  - Do not restrict what thorn maintainers do within their individual repos; we do not police thorn-level policies outside of those that affect other thorns or existing parfiles (e.g., renaming parameters etc).
+- ET release planning
+  - release chair: Roland
+  - release details [timeline](https://github.com/EinsteinToolkit/wiki/wiki/Release-Details)
+- Accumulated updates after the release
+  - McLachlan updates
+- [UKNR Benchmarking reports](https://github.com/UKNumericalRelativity/uknr-benchmarking-report)
+- Release Cadence discussion / Point release (Max)
+
+[unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
+
+## 2026-11-26
+
+- [No ET meeting due to US Thanksgiving](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/thread/HL6W4VORR2T2S2GHHG6YDLPQM7YHLESG/)
+
 ## 2026-11-19
 
 | call chair | minute taker | Working Group Update |
 |------------|--------------|----------------------|
-| Lucas      | Deborah      | (spontaneous)        |
+| Peter      | Roland       | (spontaneous)        |
 
 - Discuss migrating all thorn arrangements to GitHub
   - Brought up during 2026-11-12 call, would be a (very helpful) prerequisite for having ET-wide AI PR review agents
@@ -46,7 +73,6 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
 [Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/thread/SAQN24QQDGF44S5MB65O3LDQS62GSPLH/)
-
 
 ## 2026-11-12
 

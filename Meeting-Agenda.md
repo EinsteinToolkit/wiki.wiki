@@ -68,6 +68,8 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
+[Minutes](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ALGII2BADAH5OBPWL3GOE7GMIKNG4UAY/)
+
 ## 2026-11-26
 
 - [No ET meeting due to US Thanksgiving](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/thread/HL6W4VORR2T2S2GHHG6YDLPQM7YHLESG/)

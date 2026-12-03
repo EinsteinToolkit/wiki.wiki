@@ -6,6 +6,21 @@ This pages lists email threads that should be considered as "answered" for the p
 - Email links are identified using a regular expression `http://lists\.einsteintoolkit\.org/pipermail/users/\d\d\d\d-\w+/\d+\.html` so that you can freely add other text in between
 - all html formatting is ignored
 
+## 2026-12-03
+
+<div style="white-space: pre">
+
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/2RSNNM4LIFGXU27TGICENX7WQ5CVRHTL/ -- postdoc ad
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/XAE2HDTWR2L5CHHG7BAVPCOYSXA2RAR2/ -- answered out-of-band by Beyhan
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DZFMD23ORWBHC5TA2RP6BJODBAQFY3RI/ -- NR call reminder
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5K4GTT7R6UJEIFJJQQIRNKNUKN7OH5UI/ -- answered out-of-band by Beyhan
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/AKL743HIPA5YRX2CJBC5Q4JO7GFANI4Q/ -- handled by Steve
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/ECJ72XVXUEDIVAQNJOGAMCGHH65VGIDM/ -- handled by Steve
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DX4TXUHF2FB45XIDPAWKHQDO7WQEVSF7/ -- handled by Steve
+
+</div>
+
+
 ## 2026-11-19
 
 <div style="white-space: pre">

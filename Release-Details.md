@@ -146,7 +146,7 @@
        <th>Status</th>
      </tr>
      <tr>
-       <td>BhahahaGPU</td>
+       <td>KEHpler</td>
        <td>Zach</td>
        <td> TBD </td>
        <td> TBD </td>
@@ -158,10 +158,34 @@
        <td> TBD </td>
      </tr>
      <tr>
-       <td>CapyrX?</td>
-       <td>Lucas</td>
+       <td>AsterX</td>
+       <td>Jay</td>
        <td> TBD </td>
-       <td>not included</td>
+       <td> TBD </td>
+     </tr>
+     <tr>
+     <td>Brain repo</td>
+       <td>Steve</td>
+       <td> TBD </td>
+       <td> TBD </td>
+     </tr>
+     <tr>
+       <td>COCAL ID reader</td>
+       <td>Maxwell</td>
+       <td> TBD </td>
+       <td> TBD </td>
+     </tr>
+     <tr>
+     <td>CarpetX multi-step</td>
+       <td>Lucas / Steve</td>
+       <td> TBD </td>
+       <td> TBD </td>
+     </tr>
+     <tr>
+     <td>TargetTracker</td>
+       <td>Jordan</td>
+       <td> TBD </td>
+       <td> TBD </td>
      </tr>
 </table>
 

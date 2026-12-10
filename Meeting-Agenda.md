@@ -28,7 +28,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 
 | call chair | minute taker | Working Group Update |
 |------------|--------------|----------------------|
-| Deborah    | Steve        | (spontaneous)        |
+| Zach       | Steve        | (spontaneous)        |
 
 - Accumulated updates after the release
   - McLachlan updates

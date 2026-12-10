@@ -1,5 +1,334 @@
 # Release Details
 
+## Details for ET_2027_05
+
+### Release team
+
+- Roland, release manager
+- TBD, co-chair
+- Steve, release manager emeritus
+- the release date will be May 31st 2026
+- the code name for the release will be TBD
+
+### Gallery tests
+
+<table border="1">
+     <tr>
+       <th>Gallery Example</th>
+       <th>Tester</th>
+       <th>Status</th>
+     </tr>
+     <tr>
+       <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2172">Binary black hole GW150914</a></td>
+       <td>TBD</td>
+       <td>Done</td>
+     </tr>
+     <tr>
+       <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2173">Poisson Equation</a></td>
+       <td>TBD</td>
+       <td>Done</td>
+     </tr>
+     <tr>
+       <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2174">Multi Patch Scalar Wave Equation</a></td>
+       <td>Lucas</td>
+       <td>Done</td>
+     </tr>
+     <tr>
+       <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2175">Single, stable neutron star</a></td>
+       <td>TBD</td>
+       <td>Done</td>
+     </tr>
+     <tr>
+       <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2176">Binary neutron star</a></td>
+       <td>TBD</td>
+       <td>Done</td>
+     </tr>
+     <tr>
+       <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2870">hair in axi-dilaton gravity</a></td>
+       <td>TBD</td>
+       <td>Done</td>
+     </tr>
+     <tr>
+       <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2919">Black hole-neutron star</a></td>
+       <td>TBD</td>
+       <td>Done</td>
+     </tr>
+
+</table>
+
+### Clusters and testers
+
+<table border="1">
+     <tr>
+       <th>Cluster</th>
+       <th>Tester</th>
+       <th>Status</th> 
+     </tr>
+     <tr>
+       <td>Deep Bayou</td>
+       <td> Steve Brandt </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>Delta</td>
+       <td> TBD </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>DIRAC/Cosma 8</td>
+       <td> TBD </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>Sunrise</td>
+       <td> Peter Diener </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>Anvil</td>
+       <td> TBD </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>Expanse</td>
+       <td> TBD </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>Frontera</td>
+       <td> TBD </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>SuperMUC</td>
+       <td> TBD </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>SuperMIKE</td>
+       <td> Steve Brandt </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>QueenBee</td>
+       <td> Steve Brandt </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>QueenBeeC</td>
+       <td> Steve Brandt </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>QueenBeeD</td>
+       <td> Steve Brandt </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>Stampede</td>
+       <td> TBD </td>
+       <td></td>
+     </tr>
+     <tr>
+       <td>Frank(enstein)</td>
+       <td> TBD </td>
+       <td></td>
+     </tr>
+</table>
+
+### Proposed Inclusions
+
+<table border="1">
+     <tr>
+       <th>Thorn</th>
+       <th>Champion</th>
+       <th>Reviewers</th>
+       <th>Status</th>
+     </tr>
+     <tr>
+       <td>BhahahaGPU</td>
+       <td>Zach</td>
+       <td> TBD </td>
+       <td> TBD </td>
+     </tr>
+     <tr>
+       <td>CarpetX subcycling</td>
+       <td>Liwei</td>
+       <td>Erik, TBD</td>
+       <td> TBD </td>
+     </tr>
+     <tr>
+       <td>CapyrX?</td>
+       <td>Lucas</td>
+       <td> TBD </td>
+       <td>not included</td>
+     </tr>
+</table>
+
+### Schedule
+
+Jan 22:
+
+       Add call for new features to the website
+       These  are the things to be included as of now
+       - LSU: Cottonmouth
+       - UIUC: CanudaX
+       - Idaho: Bhahaha
+       - BHNS merger gallery example
+
+Mar 1: Step 3
+
+       Choose features, update master thornlist this month
+       Find reviewers for features
+       Decide on release-critical compute systems
+       Regenerate auto-generated thorns for the first time
+
+Apr 1: Step 5: Start testing
+
+       Release-critical testing
+
+May 1: Step 6: Release Prep
+
+       Feature Freeze
+       Create Zenodo item
+       Draft Release Announcement
+       Contact contributors and release team about inclusion
+
+Jun 1: Release
+
+## Details for ET_2025_05
+
+### Release team
+
+- Maxwell Rizzo, release manager
+- Roland Haas, release co-manager
+- Steven R. Brandt, release manager emeritus
+- The codename for the ET_2025_05 will be [Martin D. Kruskal](https://en.wikipedia.org/wiki/Martin_David_Kruskal)
+- the release date will be May 29 2025
+- Clusters and testers:
+
+<table border="1">
+     <tr>
+       <th>Cluster</th>
+       <th>Tester</th> 
+     </tr>
+     <tr>
+       <td>Deep Bayou</td>
+       <td> Steve Brandt </td>
+     </tr>
+     <tr>
+       <td>Delta</td>
+       <td> Roland Haas </td>
+     </tr>
+     <tr>
+       <td>Sunrise</td>
+       <td> Peter Diener </td>
+     </tr>
+     <tr>
+       <td>Anvil</td>
+       <td> Maxwell Rizzo </td>
+     </tr>
+     <tr>
+       <td>Expanse</td>
+       <td> Roland Haas </td>
+     </tr>
+     <tr>
+       <td>Frontera</td>
+       <td> Johnny Tsao </td>
+     </tr>
+     <tr>
+       <td>SuperMUC</td>
+       <td> N/A </td>
+     </tr>
+     <tr>
+       <td>SuperMIKE</td>
+       <td> Steve Brandt </td>
+     </tr>
+     <tr>
+       <td>QueenBee</td>
+       <td> Steve Brandt </td>
+     </tr>
+     <tr>
+       <td>QueenBeeC</td>
+       <td> Steve Brandt </td>
+     </tr>
+     <tr>
+       <td>QueenBeeD</td>
+       <td> Steve Brandt </td>
+     </tr>
+</table>
+
+- Gallery examples:
+
+<table border="1">
+     <tr>
+       <th>Gallery Example</th>
+       <th>Volunteer</th> 
+     </tr>
+     <tr>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2176/test-binary-neutron-star-example">BNS</a></td>
+       <td> Leo Werneck </td>
+     </tr>
+     <tr>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2172/test-binary-black-hole-gw150914-example">BBH</a></td>
+       <td> Zach Etienne </td>
+     </tr>
+     <tr>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2175/test-single-stable-neutron-star-example">TOV</a></td>
+       <td> Johnny Tsao </td>
+     </tr>
+     <tr>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2174/test-multi-patch-scalar-wave-equation">Scalar Wave</a></td>
+       <td> Lucas Sanches </td>
+     </tr>
+     <tr>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2173/test-poisson-equation-example">Poisson Equation</a></td>
+       <td> Steve Brandt </td>
+     </tr>
+     <tr>
+       <td><a href="https://bitbucket.org/einsteintoolkit/tickets/issues/2870/test-black-hole-hair-in-axi-dilaton Black-hole">hair in axi-dilaton gravity</a></td>
+       <td> Deborah Ferguson </td>
+     </tr>
+</table>
+
+### Proposed Inclusions
+
+- Inclusions for this release (champion, reviewer):
+  - Z4c (Erik/Roland, Steve/Peter)
+  - BHaHAHA (Zach, Peter)
+  - CCE_Export \[Spectre\] (Deborah, Lucas)
+  - FLRWSolver (Hayley, Zach)
+- Gallery Examples:
+  - New axi-dilaton gallery example (already reviewed)
+
+### Schedule
+
+- 2025-01-23 (-18wk): propose functionality to include
+- 2025-02-13 (-15wk): choose features which are going to be included
+  - ask for review volunteers, assign tasks to people
+  - create tickets for each proposed item [tickets repo](https://trac.einsteintoolkit.org)
+  - decide on a list of release-critical compute systems
+- 2025-03-20 (-10wk): all codes proposed for inclusion in master branch (still under review)
+- 2025-04-17 (-6wk): all codes proposed for inclusion have finished review
+- 2025-04-17 (-6wk): [regenerate](https://docs.einsteintoolkit.org/et-docs/Release_Process#regenerate_files) Kranc and NRPy+ codes
+- 2025-04-17 (-6wk): [start testing](http://einsteintoolkit.org/testsuite_results/index.php)
+  - gallery examples
+  - test simfactory on clusters
+  - test in docker images / VM for "common" OS
+- 2025-04-24 (-5wk): decide on name
+- 2025-05-01 (-4wk): [feature freeze](https://www.timeanddate.com/countdown/generic?iso=20241101T17&p0=5158&msg=ET+2024-11+freeze&font=cursive&csz=1): no new features allowed anymore, extensive testing begins
+- 2025-05-01 (-4wk): create first draft of the release notes as an md file
+  - Identify contributors to the release
+  - Identify the release team
+  - Identify major changes to call out in the release notes.
+- 2025-05-01 (-4wk): announce date publicly
+- 2025-05-15 (-2wk): draft release announcement
+- 2025-05-22 (-1wk): [testing done](http://einsteintoolkit.org/testsuite_results/index.php)
+- 2025-05-22 (-1wk): hard freeze, no more changes at all
+- 2025-05-22 (-1wk): make branches, prepare updates for websites, test-send announcement (to maintainers@einsteintoolkit.org)
+- 2025-05-29: release date
+
+
 ## Details for ET_2026_05
 
 ### Release team

@@ -39,7 +39,6 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
 - Discuss migrating all thorn arrangements to GitHub
   - [CTThorns](https://bitbucket.org/eloisa/ctthorns.git), [Llama](https://bitbucket.org/llamacode/llama.git), [Lean](https://bitbucket.org/canuda/lean_public.git), [CanudaX](https://bitbucket.org/canuda/canudax.git), [Proca](https://bitbucket.org/canuda/Proca.git), [Scalar](https://bitbucket.org/canuda/Scalar.git), [WVUThorns](https://bitbucket.org/zach_etienne/wvuthorns.git), [WVUThorns_Diagnostics](https://bitbucket.org/zach_etienne/wvuthorns_diagnostics.git)
   - With thorn maintainers' permission migrate thorns away from individual repos to common arrangement repos.
-- ET AI policy
 - Release Cadence discussion / Point release (Max)
 - [UKNR Benchmarking reports](https://github.com/UKNumericalRelativity/uknr-benchmarking-report)
 

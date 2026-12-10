@@ -30,7 +30,7 @@
      </tr>
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2174">Multi Patch Scalar Wave Equation</a></td>
-       <td>Lucas</td>
+       <td>TBD</td>
        <td>Done</td>
      </tr>
      <tr>

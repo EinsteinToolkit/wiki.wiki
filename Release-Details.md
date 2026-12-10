@@ -5,7 +5,7 @@
 ### Release team
 
 - Roland, release manager
-- TBD, co-chair
+- Lucas, co-chair
 - Steve, release manager emeritus
 - the release date will be May 31st 2026
 - the code name for the release will be TBD

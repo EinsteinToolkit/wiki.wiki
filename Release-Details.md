@@ -35,7 +35,7 @@
      </tr>
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2175">Single, stable neutron star</a></td>
-       <td>Beyhan</td>
+       <td>Beyhan Karacas</td>
        <td>TBD</td>
      </tr>
      <tr>

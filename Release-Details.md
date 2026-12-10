@@ -7,7 +7,7 @@
 - Roland, release manager
 - Lucas, co-chair
 - Steve, release manager emeritus
-- the release date will be May 31st 2026
+- the release date will be May 31st 2027
 - the code name for the release will be TBD
 
 ### Gallery tests

@@ -11,6 +11,7 @@ This pages lists email threads that should be considered as "answered" for the p
 <div style="white-space: pre">
 
 * https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5WKCSKSCRT2S7N56Q77R4VBDRJTNSIXF/ -- NR community call
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/DZFMD23ORWBHC5TA2RP6BJODBAQFY3RI/ -- NR community call
 
 </div>
 

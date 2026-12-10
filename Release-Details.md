@@ -20,7 +20,7 @@
      </tr>
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2172">Binary black hole GW150914</a></td>
-       <td>TBD</td>
+       <td>Steve</td>
        <td>Done</td>
      </tr>
      <tr>
@@ -126,7 +126,7 @@
      </tr>
      <tr>
        <td>Stampede</td>
-       <td> TBD </td>
+       <td> Steve </td>
        <td></td>
      </tr>
      <tr>

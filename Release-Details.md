@@ -20,7 +20,7 @@
      </tr>
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2172">Binary black hole GW150914</a></td>
-       <td>Steve</td>
+       <td>Steve Brandt</td>
        <td>Done</td>
      </tr>
      <tr>

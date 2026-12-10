@@ -6,6 +6,14 @@ This pages lists email threads that should be considered as "answered" for the p
 - Email links are identified using a regular expression `http://lists\.einsteintoolkit\.org/pipermail/users/\d\d\d\d-\w+/\d+\.html` so that you can freely add other text in between
 - all html formatting is ignored
 
+## 2026-12-10
+
+<div style="white-space: pre">
+
+* https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/5WKCSKSCRT2S7N56Q77R4VBDRJTNSIXF/ -- NR community call
+
+</div>
+
 ## 2026-12-03
 
 <div style="white-space: pre">

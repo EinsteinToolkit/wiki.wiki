@@ -21,22 +21,22 @@
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2172">Binary black hole GW150914</a></td>
        <td>Steve Brandt</td>
-       <td>Done</td>
+       <td>TBD</td>
      </tr>
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2173">Poisson Equation</a></td>
        <td>TBD</td>
-       <td>Done</td>
+       <td>TBD</td>
      </tr>
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2174">Multi Patch Scalar Wave Equation</a></td>
        <td>TBD</td>
-       <td>Done</td>
+       <td>TBD</td>
      </tr>
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2175">Single, stable neutron star</a></td>
+       <td>Beyhan</td>
        <td>TBD</td>
-       <td>Done</td>
      </tr>
      <tr>
        <td><a href="https://github.com/EinsteinToolkit/tickets/issues/2176">Binary neutron star</a></td>
@@ -184,6 +184,12 @@
      <tr>
      <td>TargetTracker</td>
        <td>Jordan</td>
+       <td> TBD </td>
+       <td> TBD </td>
+     </tr>
+     <tr>
+     <td>LORENE2 (and update)</td>
+       <td>TBD</td>
        <td> TBD </td>
        <td> TBD </td>
      </tr>

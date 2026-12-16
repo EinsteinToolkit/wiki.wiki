@@ -626,7 +626,7 @@ As of August 2017 meeting minutes are primarily kept on the [meeting agenda](Mee
 #### June 2018
 
 - [2018-06-25](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/NZUM5PMHUETGSBI2RDRJMNPNY4ZLDSN2)
-- No meeting on 2018-06-18 due to ET meeting at GT. ET meeting [slides](https://docs.einsteintoolkit.org/et-docs/images/4/43/ETWorkshop_Updates_GT2018.pdf%7Csummary).
+- No meeting on 2018-06-18 due to ET meeting at GT. ET meeting [slides](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/ETWorkshop_Updates_GT2018.pdf).
 - [2018-06-11](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/SIGFT24S4IA7O4JRTIEI4VSW2KJ4KW6Z)
 - [2018-06-04](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/MK5WWRBBIXME2ZV7DSOLNFYMQGEV4UVE)
 

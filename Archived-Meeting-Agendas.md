@@ -873,7 +873,7 @@ Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists
 | Steve B    | Atul K       | (spontaneous)        |
 
 - SPEC benchmark contribution [task](https://bitbucket.org/einsteintoolkit/tickets/issues/2470) \[RH, SB\]
-- Simfactory usage survey results [PDF](https://docs.einsteintoolkit.org/et-docs/images/d/d2/Simulation_Factory_user_survey_2021.pdf) [online HTML](https://docs.google.com/forms/d/1EMXtmrsk6d-lnOePQG3sVcfA2cPbxLgKJ2gnqm1IepQ/viewanalytics) \[RH\]
+- Simfactory usage survey results [PDF](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/Simulation_Factory_user_survey_2021.pdf) [online HTML](https://docs.google.com/forms/d/1EMXtmrsk6d-lnOePQG3sVcfA2cPbxLgKJ2gnqm1IepQ/viewanalytics) \[RH\]
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
 
@@ -968,7 +968,7 @@ Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists
 - SPEC benchmark contribution [task](https://bitbucket.org/einsteintoolkit/tickets/issues/2470) \[RH, SB\]
 - search for ET release team \[RH\]
 - simfactory usage survey, [draft](https://docs.google.com/forms/d/e/1FAIpQLSf3RzB_o8Y8fIdwZOPoWJyKp9jvV2tIvoml7z2bO0lyOPfvUA/viewform?usp=sf_link) \[RH\]
-- BBH gallery inclusion of LIGO data \[RH\], see [Minutes for 2020-09-03](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HLFZNZIIRB7VUYHR6F2ONEXJHLDDT6NV), the proposed [figure](https://docs.einsteintoolkit.org/et-docs/images/d/d8/ET_2020_05_strain-NR-HA.pdf)
+- BBH gallery inclusion of LIGO data \[RH\], see [Minutes for 2020-09-03](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/HLFZNZIIRB7VUYHR6F2ONEXJHLDDT6NV), the proposed [figure](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/ET_2020_05_strain-NR-HA.pdf)
 - call for projects to be included in the next release \[RH\]
   - Simfactory Python3 support \[SB, RH\]
   - POWER [\#2413](https://bitbucket.org/einsteintoolkit/tickets/issues/2413/include-power-code-to-extrapolate) \[RH, MH\]
@@ -2114,7 +2114,7 @@ Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists
 |------------|--------------|--------------------------|
 | Steve      | Bill         | Performance Optimization |
 
-- AMReX work with Erik, Steve [slides](https://docs.einsteintoolkit.org/et-docs/images/3/3f/AMReX-20200109.pdf) \[RH\]
+- AMReX work with Erik, Steve [slides](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/AMReX-20200109.pdf) \[RH\]
 - Einsteintoolkit Toolkit Workshop in August
 
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://bitbucket.org/einsteintoolkit/tickets/issues?status=open&status=new&sort=-updated_on) / [tickets ready for review](https://bitbucket.org/einsteintoolkit/tickets/issues?status=new&status=open&sort=-updated_on&q=Please%20review)
@@ -3149,7 +3149,7 @@ Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists
 ## 2018-04-30
 
 - \[SB\] Working Group updates
-  - [Working Group on Data Dependent Task Scheduler](https://docs.einsteintoolkit.org/et-docs/images/8/8d/WorkingGroupScheduler.pdf)
+  - [Working Group on Data Dependent Task Scheduler](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/WorkingGroupScheduler.pdf)
   - \[ZE\] [IllinoisGRMHD Working Group](https://docs.google.com/presentation/d/1imIZ5Yf6Hw4FZPH9RklrKExlxkP3JQ-21o-8QNxeuUE/edit?usp=sharing)
 - \[RH\] server status
   - ssl on trac and wiki sites
@@ -3160,7 +3160,7 @@ Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists
 
 - \[ZE\] New ETK gitter chat rooms: [Users/Developers Chat](https://gitter.im/EinsteinToolkit/EinsteinToolkit) ; [Performance Optimization Working Group](https://gitter.im/EinsteinToolkit/WG-PerformanceOptimization)
 - \[RH\] working group updates
-  - \[RH\] [Working Group on Performance optimization](https://docs.einsteintoolkit.org/et-docs/images/b/b0/PF-WG-20180423.pdf)
+  - \[RH\] [Working Group on Performance optimization](https://raw.githubusercontent.com/wiki/EinsteinToolkit/wiki/assets/PF-WG-20180423.pdf)
 
 Minutes are [here](https://lists.einsteintoolkit.org/hyperkitty/list/users@lists.einsteintoolkit.org/message/PHSXI25OTXBT3CRY5MKRI6UUHW7GCEPP)
 

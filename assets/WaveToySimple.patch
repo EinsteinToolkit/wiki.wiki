@@ -1,0 +1,264 @@
+Index: arrangements/NewSchedule/WaveToySimple/interface.ccl
+===================================================================
+--- arrangements/NewSchedule/WaveToySimple/interface.ccl	(revision 3)
++++ arrangements/NewSchedule/WaveToySimple/interface.ccl	(working copy)
+@@ -1,4 +1,4 @@
+-IMPLEMENTS: wavetoy_simple
++IMPLEMENTS: wavetoysimple
+ INHERITS: grid
+ 
+ PUBLIC:
+@@ -8,9 +8,7 @@
+   phi
+ } "The evolved scalar field"
+ 
+-
+-CCTK_INT FUNCTION Boundary_SelectVarForBC(CCTK_POINTER_TO_CONST IN GH, \
+-  CCTK_INT IN faces, CCTK_INT IN boundary_width, CCTK_INT IN table_handle, \
+-  CCTK_STRING IN var_name, CCTK_STRING IN bc_name)
+-
+-REQUIRES FUNCTION Boundary_SelectVarForBC
++CCTK_REAL scalaranalysis TYPE=gf TIMELEVELS=1
++{
++  phi2
++} "Analysis quantities"
+Index: arrangements/NewSchedule/WaveToySimple/par/WaveToyVerySimple.par
+===================================================================
+--- arrangements/NewSchedule/WaveToySimple/par/WaveToyVerySimple.par	(revision 0)
++++ arrangements/NewSchedule/WaveToySimple/par/WaveToyVerySimple.par	(revision 0)
+@@ -0,0 +1,29 @@
++!DESC "Scalar Wave Equation (no output)"
++
++ActiveThorns = "
++  CoordBase
++  Carpet
++  CarpetLib
++  CartGrid3D
++  IOUtil
++  Time
++  WaveToySimple
++"
++
++# Grid setup
++Cactus::terminate               = time
++Cactus::cctk_final_time         = 100
++driver::global_nx               = 41
++driver::global_ny               = 41
++driver::global_nz               = 41
++
++Grid::type                      = "ByRange"
++Grid::domain                    = "full"
++Grid::xmin                      = -20
++Grid::xmax                      = 20
++Grid::ymin                      = -20
++Grid::ymax                      = 20
++Grid::zmin                      = -20
++Grid::zmax                      = 20
++
++time::dtfac = 0.5
+Index: arrangements/NewSchedule/WaveToySimple/par/WaveToySimple.par
+===================================================================
+--- arrangements/NewSchedule/WaveToySimple/par/WaveToySimple.par	(revision 0)
++++ arrangements/NewSchedule/WaveToySimple/par/WaveToySimple.par	(revision 0)
+@@ -0,0 +1,40 @@
++!DESC "Scalar Wave Equation"
++
++ActiveThorns = "
++  CoordBase
++  Carpet
++  CarpetIOBasic
++  CarpetLib
++  CarpetReduce
++  CartGrid3D
++  IOUtil
++  SymBase
++  Time
++  WaveToySimple
++"
++
++# Grid setup
++Cactus::terminate               = time
++Cactus::cctk_final_time         = 100
++driver::global_nx               = 41
++driver::global_ny               = 41
++driver::global_nz               = 41
++
++Grid::type                      = "ByRange"
++Grid::domain                    = "full"
++Grid::xmin                      = -20
++Grid::xmax                      = 20
++Grid::ymin                      = -20
++Grid::ymax                      = 20
++Grid::zmin                      = -20
++Grid::zmax                      = 20
++
++time::dtfac = 0.5
++
++# Output
++IO::out_dir                     = $parfile
++CarpetIOBasic::outInfo_every    = 10
++CarpetIOBasic::outInfo_vars     = "
++  WaveToySimple::phi
++  WaveToySimple::phi2
++"
+Index: arrangements/NewSchedule/WaveToySimple/src/WaveToy.c
+===================================================================
+--- arrangements/NewSchedule/WaveToySimple/src/WaveToy.c	(revision 3)
++++ arrangements/NewSchedule/WaveToySimple/src/WaveToy.c	(working copy)
+@@ -7,7 +7,7 @@
+ 
+ #define SQ(x) ((x)*(x))
+ 
+-/*
++/**
+  * Initial data: gaussian pulse
+  */
+ void WaveToy_InitialData(CCTK_ARGUMENTS)
+@@ -46,8 +46,9 @@
+   }
+ }
+ 
+-/* 
+- * Evolution routine
++/**
++ * Evolution routine.
++ * We solve d^2phi/dt^2 = d^2phi/dx^2 + d^2phi/dy^2 + d^2phi/dz^2.
+  */
+ void  WaveToy_Evolution(CCTK_ARGUMENTS)
+ {
+@@ -55,7 +56,7 @@
+ 
+   CCTK_INT i,j,k;
+   CCTK_INT vindex;
+-  CCTK_REAL dx2i,dy2i,dz2i,dt2,factor;
++  CCTK_REAL dx2i,dy2i,dz2i,dt2;
+ 
+   /* Set up shorthands */
+   dx2i = 1.0/SQ(CCTK_DELTA_SPACE(0));
+@@ -63,42 +64,71 @@
+   dz2i = 1.0/SQ(CCTK_DELTA_SPACE(2));
+   dt2  = SQ(CCTK_DELTA_TIME);
+ 
+-  factor = 2*(1 - (dt2)*(dx2i + dy2i + dz2i));
+-
+   /* Main loop */
+   for (k=1; k<cctk_lsh[2]-1; k++) {
+     for (j=1; j<cctk_lsh[1]-1; j++) {
+       for (i=1; i<cctk_lsh[0]-1; i++) {
+         vindex = CCTK_GFINDEX3D(cctkGH,i,j,k);
+ 
+-        phi[vindex] = factor*
+-                     phi_p[vindex] - phi_p_p[vindex]
+-                     + (dt2) *
+-                   ( ( phi_p[CCTK_GFINDEX3D(cctkGH,i+1,j  ,k  )]
+-                      +phi_p[CCTK_GFINDEX3D(cctkGH,i-1,j  ,k  )] )*dx2i
+-                    +( phi_p[CCTK_GFINDEX3D(cctkGH,i  ,j+1,k  )]
+-                      +phi_p[CCTK_GFINDEX3D(cctkGH,i  ,j-1,k  )] )*dy2i
+-                    +( phi_p[CCTK_GFINDEX3D(cctkGH,i  ,j  ,k+1)]
+-                      +phi_p[CCTK_GFINDEX3D(cctkGH,i  ,j,  k-1)] )*dz2i);
++        phi[vindex] = 2*phi_p[vindex] - phi_p_p[vindex] + (dt2)*(
++            dx2i*(phi_p[CCTK_GFINDEX3D(cctkGH,i+1,j,k)] - 2*phi_p[vindex]
++                + phi_p[CCTK_GFINDEX3D(cctkGH,i-1,j,k)])
++          + dy2i*(phi_p[CCTK_GFINDEX3D(cctkGH,i,j+1,k)] - 2*phi_p[vindex]
++                + phi_p[CCTK_GFINDEX3D(cctkGH,i,j-1,k)])
++          + dz2i*(phi_p[CCTK_GFINDEX3D(cctkGH,i,j,k+1)] - 2*phi_p[vindex]
++                + phi_p[CCTK_GFINDEX3D(cctkGH,i,j,k-1)] ));
+       }
+     }
+   }
+ }
+ 
+ 
+-/*
+- * Select boundary condition
++/**
++ * Apply Neumann boundary conditions
+  */
+ void WaveToy_Boundaries(CCTK_ARGUMENTS)
+ {
+   DECLARE_CCTK_ARGUMENTS;
+ 
+-  const char *bctype = "scalar";
++  int i, j, k, vindex;
++  
++  for (j=0; j<cctk_lsh[1]; j++)
++    for (i=0; i<cctk_lsh[0]; i++)
++    {
++      phi[CCTK_GFINDEX3D(cctkGH,i,j,0)] = phi[CCTK_GFINDEX3D(cctkGH,i,j,1)];
++      phi[CCTK_GFINDEX3D(cctkGH,i,j,cctk_lsh[2]-1)] = phi[CCTK_GFINDEX3D(cctkGH,i,j,cctk_lsh[2]-2)];
++    }
+ 
+-  /* Uses all default arguments, so invalid table handle -1 can be passed */
+-  if (Boundary_SelectVarForBC (cctkGH, CCTK_ALL_FACES, 1, -1,
+-                                         "wavetoy_simple::phi", bctype) < 0)  {
+-    CCTK_WARN (0, "WaveToy_Boundaries: Error selecting boundary condition");
++  for (k=0; k<cctk_lsh[2]; k++)
++    for (i=0; i<cctk_lsh[0]; i++)
++    {
++      phi[CCTK_GFINDEX3D(cctkGH,i,0,k)] = phi[CCTK_GFINDEX3D(cctkGH,i,1,k)];
++      phi[CCTK_GFINDEX3D(cctkGH,i,cctk_lsh[1]-1,k)] = phi[CCTK_GFINDEX3D(cctkGH,i,cctk_lsh[1]-2,k)];
++    }
++    
++  for (k=0; k<cctk_lsh[2]; k++)
++    for (j=0; j<cctk_lsh[1]; j++)
++    {
++      phi[CCTK_GFINDEX3D(cctkGH,0,j,k)] = phi[CCTK_GFINDEX3D(cctkGH,1,j,k)];
++      phi[CCTK_GFINDEX3D(cctkGH,cctk_lsh[0]-1,j,k)] = phi[CCTK_GFINDEX3D(cctkGH,cctk_lsh[0]-2,j,k)];
++    }
++}
++
++/*
++ * Analysis routine - compute phi^2
++ */
++void WaveToy_Analysis(CCTK_ARGUMENTS)
++{
++  DECLARE_CCTK_ARGUMENTS;
++  CCTK_INT i,j,k,vindex;
++  
++  for (k=1; k<cctk_lsh[2]-1; k++) {
++    for (j=1; j<cctk_lsh[1]-1; j++) {
++      for (i=1; i<cctk_lsh[0]-1; i++) {
++        vindex = CCTK_GFINDEX3D(cctkGH,i,j,k);
++        phi2[vindex] = SQ(phi[vindex]);
++      }
++    }
+   }
+ }
+ 
+Index: arrangements/NewSchedule/WaveToySimple/schedule.ccl
+===================================================================
+--- arrangements/NewSchedule/WaveToySimple/schedule.ccl	(revision 3)
++++ arrangements/NewSchedule/WaveToySimple/schedule.ccl	(working copy)
+@@ -1,21 +1,28 @@
+-STORAGE: scalarevolve[3]
++STORAGE: scalarevolve[3], scalaranalysis
+ 
+ SCHEDULE WaveToy_InitialData AT CCTK_INITIAL
+ {
+   LANG: C
++  PROVIDES: scalarevolve scalarevolve_p
+ } "Initial data for 3D wave equation"
+ 
+ SCHEDULE WaveToy_Evolution AT CCTK_EVOL
+ {
+   LANG: C
+   SYNC: scalarevolve
++  REQUIRES: scalarevolve_p scalarevolve_p_p[Interior]
++  PROVIDES: scalarevolve[Interior]
+ } "Evolution of 3D wave equation"
+ 
+ SCHEDULE WaveToy_Boundaries AT CCTK_EVOL AFTER WaveToy_Evolution
+ {
+   LANG: C
+-} "Select boundary conditions for the evolved scalar"
++  PROVIDES: scalarevolve[PhysicalBoundary]
++} "Apply boundary conditions"
+ 
+-SCHEDULE GROUP ApplyBCs as WaveToy_ApplyBCs AT CCTK_EVOL AFTER WaveToy_Boundaries
++SCHEDULE WaveToy_Analysis AT ANALYSIS
+ {
+-} "Apply boundary conditions"
++  LANG: C
++  REQUIRES: scalarevolve
++  PROVIDES: scalaranalysis
++} "Compute analysis quantities"

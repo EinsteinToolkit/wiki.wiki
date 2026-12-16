@@ -1,0 +1,419 @@
+Index: src/include/cctk.h
+===================================================================
+--- src/include/cctk.h	(revision 4666)
++++ src/include/cctk.h	(working copy)
+@@ -292,25 +292,25 @@
+ #define _DECLARE_CCTK_CARGUMENTS \
+         CCTK_DECLARE_INIT(ptrdiff_t,cctki_dummy_int,0);\
+         CCTK_DECLARE_INIT(int,cctk_dim,cctkGH->cctk_dim);\
+-        CCTK_DECLARE_INIT(int,*cctk_gsh,cctkGH->cctk_gsh);\
+-        CCTK_DECLARE_INIT(int,*cctk_lsh,cctkGH->cctk_lsh);\
+-        CCTK_DECLARE_INIT(int,*cctk_lbnd,cctkGH->cctk_lbnd);\
+-        CCTK_DECLARE_INIT(int,*cctk_ubnd,cctkGH->cctk_ubnd);\
+-        CCTK_DECLARE_INIT(int,*cctk_lssh,cctkGH->cctk_lssh);\
+-        CCTK_DECLARE_INIT(int,*cctk_from,cctkGH->cctk_from);\
+-        CCTK_DECLARE_INIT(int,*cctk_to,cctkGH->cctk_to);\
+-        CCTK_DECLARE_INIT(int,*cctk_bbox,cctkGH->cctk_bbox);\
++        CCTK_DECLARE_INIT(int*,cctk_gsh,cctkGH->cctk_gsh);\
++        CCTK_DECLARE_INIT(int*,cctk_lsh,cctkGH->cctk_lsh);\
++        CCTK_DECLARE_INIT(int*,cctk_lbnd,cctkGH->cctk_lbnd);\
++        CCTK_DECLARE_INIT(int*,cctk_ubnd,cctkGH->cctk_ubnd);\
++        CCTK_DECLARE_INIT(int*,cctk_lssh,cctkGH->cctk_lssh);\
++        CCTK_DECLARE_INIT(int*,cctk_from,cctkGH->cctk_from);\
++        CCTK_DECLARE_INIT(int*,cctk_to,cctkGH->cctk_to);\
++        CCTK_DECLARE_INIT(int*,cctk_bbox,cctkGH->cctk_bbox);\
+         CCTK_DECLARE_INIT(CCTK_REAL,cctk_delta_time,cctkGH->cctk_delta_time);\
+         CCTK_DECLARE_INIT(CCTK_REAL,cctk_time,cctkGH->cctk_time);\
+-        CCTK_DECLARE_INIT(CCTK_REAL,*cctk_delta_space,cctkGH->cctk_delta_space);\
+-        CCTK_DECLARE_INIT(CCTK_REAL,*cctk_origin_space,cctkGH->cctk_origin_space);\
+-        CCTK_DECLARE_INIT(int,*cctk_levfac,cctkGH->cctk_levfac);\
+-        CCTK_DECLARE_INIT(int,*cctk_levoff,cctkGH->cctk_levoff);\
+-        CCTK_DECLARE_INIT(int,*cctk_levoffdenom,cctkGH->cctk_levoffdenom);\
++        CCTK_DECLARE_INIT(CCTK_REAL*,cctk_delta_space,cctkGH->cctk_delta_space);\
++        CCTK_DECLARE_INIT(CCTK_REAL*,cctk_origin_space,cctkGH->cctk_origin_space);\
++        CCTK_DECLARE_INIT(int*,cctk_levfac,cctkGH->cctk_levfac);\
++        CCTK_DECLARE_INIT(int*,cctk_levoff,cctkGH->cctk_levoff);\
++        CCTK_DECLARE_INIT(int*,cctk_levoffdenom,cctkGH->cctk_levoffdenom);\
+         CCTK_DECLARE_INIT(int,cctk_timefac,cctkGH->cctk_timefac);\
+         CCTK_DECLARE_INIT(int,cctk_convlevel,cctkGH->cctk_convlevel);\
+         CCTK_DECLARE_INIT(int,cctk_convfac,cctkGH->cctk_convfac);\
+-        CCTK_DECLARE_INIT(int,*cctk_nghostzones,cctkGH->cctk_nghostzones);\
++        CCTK_DECLARE_INIT(int*,cctk_nghostzones,cctkGH->cctk_nghostzones);\
+         CCTK_DECLARE_INIT(int,cctk_iteration,cctkGH->cctk_iteration);\
+ 
+ #define _INITIALISE_CCTK_C2F
+Index: src/include/cctk_Schedule.h
+===================================================================
+--- src/include/cctk_Schedule.h	(revision 4666)
++++ src/include/cctk_Schedule.h	(working copy)
+@@ -46,10 +46,19 @@
+   int loop_singlemap;
+   int loop_local;
+ 
++  int tags;
++
+   /* The last items should be considered volatile and may not stay here */
+ 
+   int n_TriggerGroups;
+   int *TriggerGroups;
++
++#define CACTUS_HAS_REQUIRES_CLAUSES
++  int n_ProvidesClauses;
++  const char **ProvidesClauses;
++  int n_RequiresClauses;
++  const char **RequiresClauses;
++
+   char *where;
+   char *routine;
+   char *thorn;
+@@ -88,6 +97,8 @@
+                           int n_trigger_groups,
+                           int n_before,
+                           int n_after,
++                          int n_provides,
++                          int n_requires,
+                           int n_while,
+                           int n_if,
+                           ...);
+Index: src/include/cctki_ScheduleBindings.h
+===================================================================
+--- src/include/cctki_ScheduleBindings.h	(revision 4666)
++++ src/include/cctki_ScheduleBindings.h	(working copy)
+@@ -29,6 +29,8 @@
+                            int n_comm_groups,
+                            int n_trigger_groups,
+                            int n_sync_groups,
++                           int n_provides,
++                           int n_requires,
+                            int n_options,
+                            int n_before,
+                            int n_after,
+@@ -47,6 +49,8 @@
+                         int n_comm_groups,
+                         int n_trigger_groups,
+                         int n_sync_groups,
++                        int n_provides,
++                        int n_requires,
+                         int n_options,
+                         int n_before,
+                         int n_after,
+Index: src/main/ScheduleInterface.c
+===================================================================
+--- src/main/ScheduleInterface.c	(revision 4666)
++++ src/main/ScheduleInterface.c	(working copy)
+@@ -123,6 +123,8 @@
+                                     int n_comm_groups,
+                                     int n_trigger_groups,
+                                     int n_sync_groups,
++                                    int n_provides,
++                                    int n_requires,
+                                     int n_options,
+                                     const int *timelevels,
+                                     va_list *ap);
+@@ -131,6 +133,9 @@
+                            t_attribute *attribute,
+                            va_list *ap);
+ 
++static int ParseTagsTable(t_attribute *attribute,
++                          va_list *ap);
++
+ static int InitialiseOptionList(t_attribute *attribute);
+ 
+ static int ParseOption(t_attribute *attribute,
+@@ -145,6 +150,7 @@
+ int ValidateModifiers(t_sched_modifier *modifier);
+ 
+ static int CreateGroupIndexList(int n_items, int *array, va_list *ap);
++static int CreateStringList(int n_items, const char **array, va_list *ap);
+ static t_sched_modifier *CreateTypedModifier(t_sched_modifier *modifier,
+                                              const char *type,
+                                              int n_items,
+@@ -371,6 +377,16 @@
+    @vtype   int
+    @vio     in
+    @endvar
++   @var     n_provides
++   @vdesc   Number of provides clauses
++   @vtype   int
++   @vio     in
++   @endvar
++   @var     n_requires
++   @vdesc   Number of requires clauses
++   @vtype   int
++   @vio     in
++   @endvar
+    @var     n_options
+    @vdesc   Number of options for this schedule block
+    @vtype   int
+@@ -423,6 +439,8 @@
+                            int n_comm_groups,
+                            int n_trigger_groups,
+                            int n_sync_groups,
++                           int n_provides,
++                           int n_requires,
+                            int n_options,
+                            int n_before,
+                            int n_after,
+@@ -441,7 +459,8 @@
+ 
+   attribute = CreateAttribute(where,name,description, language, thorn, implementation,
+                               n_mem_groups, n_comm_groups, n_trigger_groups,
+-                              n_sync_groups, n_options, timelevels, &ap);
++                              n_sync_groups, n_provides, n_requires,
++                              n_options, timelevels, &ap);
+   modifier  = CreateModifiers(n_before, n_after, n_while, n_if, &ap);
+ 
+   va_end(ap);
+@@ -534,6 +553,16 @@
+    @vtype   int
+    @vio     in
+    @endvar
++   @var     n_provides
++   @vdesc   Number of provides clauses
++   @vtype   int
++   @vio     in
++   @endvar
++   @var     n_requires
++   @vdesc   Number of requires clauses
++   @vtype   int
++   @vio     in
++   @endvar
+    @var     n_options
+    @vdesc   Number of options for this schedule block
+    @vtype   int
+@@ -584,6 +613,8 @@
+                         int n_comm_groups,
+                         int n_trigger_groups,
+                         int n_sync_groups,
++                        int n_provides,
++                        int n_requires,
+                         int n_options,
+                         int n_before,
+                         int n_after,
+@@ -602,7 +633,8 @@
+ 
+   attribute = CreateAttribute(where,name,description, NULL, thorn, implementation,
+                               n_mem_groups, n_comm_groups, n_trigger_groups,
+-                              n_sync_groups, n_options, timelevels, &ap);
++                              n_sync_groups, n_provides, n_requires,
++                              n_options, timelevels, &ap);
+   modifier  = CreateModifiers(n_before, n_after, n_while, n_if, &ap);
+ 
+   va_end(ap);
+@@ -610,6 +642,7 @@
+   ValidateModifiers(modifier);
+ 
+   if(attribute && (modifier || (n_before == 0 && n_after == 0 &&
++                                n_provides == 0 && n_requires == 0 &&
+                                 n_while == 0 && n_if == 0)))
+   {
+     retcode = CCTKi_DoScheduleGroup(where, name, realname, modifier, (void *)attribute);
+@@ -1338,6 +1371,16 @@
+    @vtype   int
+    @vio     in
+    @endvar
++   @var     n_provides
++   @vdesc   Number of provides clauses
++   @vtype   int
++   @vio     in
++   @endvar
++   @var     n_requires
++   @vdesc   Number of requires clauses
++   @vtype   int
++   @vio     in
++   @endvar
+    @var     n_options
+    @vdesc   Number of options for this schedule block
+    @vtype   int
+@@ -1369,6 +1412,8 @@
+                                     int n_comm_groups,
+                                     int n_trigger_groups,
+                                     int n_sync_groups,
++                                    int n_provides,
++                                    int n_requires,
+                                     int n_options,
+                                     const int *timelevels,
+                                     va_list *ap)
+@@ -1399,6 +1444,14 @@
+     {
+       this->FunctionData.SyncGroups = malloc(n_sync_groups*sizeof(int));
+     }
++    if (n_provides > 0)
++    {
++      this->FunctionData.ProvidesClauses = malloc(n_provides*sizeof(char*));
++    }
++    if (n_requires > 0)
++    {
++      this->FunctionData.RequiresClauses = malloc(n_requires*sizeof(char*));
++    }
+     if (n_comm_groups > 0)
+     {
+       this->comm_groups    = malloc(n_comm_groups*sizeof(int));
+@@ -1415,7 +1468,9 @@
+        (this->StorageOnEntry || n_mem_groups==0)         &&
+        (this->comm_groups || n_comm_groups==0)       &&
+        (this->FunctionData.TriggerGroups || n_trigger_groups==0) &&
+-       (this->FunctionData.SyncGroups || n_sync_groups==0))
++       (this->FunctionData.SyncGroups || n_sync_groups==0) &&
++       (this->FunctionData.ProvidesClauses || n_provides==0) &&
++       (this->FunctionData.RequiresClauses || n_requires==0))
+     {
+       strcpy(this->FunctionData.where,where);
+       strcpy(this->FunctionData.routine,name);
+@@ -1439,6 +1494,8 @@
+       CreateGroupIndexList(n_comm_groups,    this->comm_groups, ap);
+       CreateGroupIndexList(n_trigger_groups, this->FunctionData.TriggerGroups, ap);
+       CreateGroupIndexList(n_sync_groups,    this->FunctionData.SyncGroups, ap);
++      CreateStringList    (n_provides,       this->FunctionData.ProvidesClauses, ap);
++      CreateStringList    (n_requires,       this->FunctionData.RequiresClauses, ap);
+ 
+       for(i=0; i< n_mem_groups; i++)
+       {
+@@ -1450,10 +1507,15 @@
+       InitialiseOptionList(this);
+       ParseOptionList(n_options, this, ap);
+ 
++      /* Check the tags */
++      ParseTagsTable(this, ap);
++
+       this->n_mem_groups     = n_mem_groups;
+       this->n_comm_groups    = n_comm_groups;
+       this->FunctionData.n_TriggerGroups = n_trigger_groups;
+       this->FunctionData.n_SyncGroups = n_sync_groups;
++      this->FunctionData.n_ProvidesClauses = n_provides;
++      this->FunctionData.n_RequiresClauses = n_requires;
+ 
+       this->timers = NULL;
+     }
+@@ -1465,6 +1527,8 @@
+       free(this->comm_groups);
+       free(this->FunctionData.TriggerGroups);
+       free(this->FunctionData.SyncGroups);
++      free(this->FunctionData.ProvidesClauses);
++      free(this->FunctionData.RequiresClauses);
+       free(this);
+       this = NULL;
+     }
+@@ -1645,6 +1709,53 @@
+ }
+ 
+ 
++/*@@
++   @routine    CreateStringList
++   @date       2007-05-24
++   @author     Erik Schnetter
++   @desc
++   Gets the next n_items group names from the variable argument list
++   and converts them to strings.
++   @enddesc
++   @calls
++
++   @var     n_items
++   @vdesc   number of items on the list
++   @vtype   int
++   @vio     in
++   @endvar
++   @var     array
++   @vdesc   array of strings
++   @vtype   char **
++   @vio     out
++   @endvar
++   @var     ap
++   @vdesc   argument list
++   @vtype   va_list of const char *
++   @vio     inout
++   @endvar
++
++   @returntype int
++   @returndesc
++   0 - success
++   @endreturndesc
++@@*/
++static int CreateStringList(int n_items, const char **array, va_list *ap)
++{
++  int i;
++  const char *item;
++
++  for(i=0; i < n_items; i++)
++  {
++    item = va_arg(*ap, const char *);
++
++    array[i] = strdup(item);
++  }
++
++  return 0;
++}
++
++
+  /*@@
+    @routine    ParseOptionList
+    @date       Thu Jan 27 20:26:42 2000
+@@ -1830,6 +1941,50 @@
+   return 0;
+ }
+ 
++
++ /*@@
++   @routine    ParseTagsTable
++   @date       2006-08-03
++   @author     Erik Schnetter
++   @desc
++   Extract the tags table in a schedule group definition.
++   @enddesc
++   @calls
++
++   @var     attribute
++   @vdesc   attribute list
++   @vtype   t_attribute *
++   @vio     inout
++   @endvar
++   @var     ap
++   @vdesc   argument list
++   @vtype   va_list of const char *
++   @vio     inout
++   @endvar
++
++   @returntype int
++   @returndesc
++   0 - success
++   @endreturndesc
++@@*/
++static int ParseTagsTable(t_attribute *attribute,
++                          va_list *ap)
++{
++  const char *item;
++  int table;
++
++  item = va_arg(*ap, const char *);
++  table = Util_TableCreateFromString (item);
++  if (table < 0)
++  {
++    return table;
++  }
++  attribute->FunctionData.tags = table;
++
++  return 0;
++}
++
++
+ /*@@
+    @routine    CreateTypedModifier
+    @date       Fri Sep 17 21:50:59 1999
+@@ -1968,7 +2123,7 @@
+ 
+    @returntype int
+    @returndesc
+-   return of DoScheduleTravers or
++   return code of DoScheduleTraverse or
+    0 - where is NULL
+    @endreturndesc
+ @@*/
+@@ -2026,7 +2181,7 @@
+ 
+    @returntype int
+    @returndesc
+-   return of DoScheduleTravers or
++   return code of DoScheduleTraverse or
+    0 - where is NULL
+    @endreturndesc
+ @@*/

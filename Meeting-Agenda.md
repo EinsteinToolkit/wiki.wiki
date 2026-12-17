@@ -41,7 +41,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, Max, ifneedsbe: Bill
   - [CTThorns](https://bitbucket.org/eloisa/ctthorns.git), [Llama](https://bitbucket.org/llamacode/llama.git), [Lean](https://bitbucket.org/canuda/lean_public.git), [CanudaX](https://bitbucket.org/canuda/canudax.git), [Proca](https://bitbucket.org/canuda/Proca.git), [Scalar](https://bitbucket.org/canuda/Scalar.git), [WVUThorns](https://bitbucket.org/zach_etienne/wvuthorns.git), [WVUThorns_Diagnostics](https://bitbucket.org/zach_etienne/wvuthorns_diagnostics.git)
   - With thorn maintainers' permission migrate thorns away from individual repos to common arrangement repos.
 
-[ticket progress](https://www.einsteintoolkit.org/tools/weekly-tickets.php)
+[ticket progress](https://www.einsteintoolkit.org/tools/weekly-tickets.php) /
 [unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
 ## 2026-12-10

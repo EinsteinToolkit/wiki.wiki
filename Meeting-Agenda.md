@@ -34,6 +34,7 @@ Minutes: Deborah, Lucas, Roland, Nikolai, Steve, Max, ifneedsbe: Bill
   - McLachlan updates
 - ET release planning
   - release chair: Roland
+  - release co-chair: Lucas
   - release details [timeline](https://github.com/EinsteinToolkit/wiki/wiki/Release-Details)
   - Features to be included
 - Discuss migrating all thorn arrangements to GitHub

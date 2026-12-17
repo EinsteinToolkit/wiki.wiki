@@ -22,7 +22,27 @@ Older meeting agendas and minutes are archived on the page [Archived Meeting Age
 
 Chair: Peter, Roland, Deborah, Steve, Zach, Lucas
 
-Minutes: Deborah, Lucas, Roland, Nikolai, Steve, ifneedsbe: Bill
+Minutes: Deborah, Lucas, Roland, Nikolai, Steve, Max, ifneedsbe: Bill
+
+## 2026-12-17
+
+| call chair | minute taker | Working Group Update |
+|------------|--------------|----------------------|
+| Lucas      | Max          | (spontaneous)        |
+
+- Accumulated updates after the release
+  - McLachlan updates
+- ET release planning
+  - release chair: Roland
+  - release details [timeline](https://github.com/EinsteinToolkit/wiki/wiki/Release-Details)
+  - Features to be included
+- Discuss migrating all thorn arrangements to GitHub
+  - [CTThorns](https://bitbucket.org/eloisa/ctthorns.git), [Llama](https://bitbucket.org/llamacode/llama.git), [Lean](https://bitbucket.org/canuda/lean_public.git), [CanudaX](https://bitbucket.org/canuda/canudax.git), [Proca](https://bitbucket.org/canuda/Proca.git), [Scalar](https://bitbucket.org/canuda/Scalar.git), [WVUThorns](https://bitbucket.org/zach_etienne/wvuthorns.git), [WVUThorns_Diagnostics](https://bitbucket.org/zach_etienne/wvuthorns_diagnostics.git)
+  - With thorn maintainers' permission migrate thorns away from individual repos to common arrangement repos.
+- Release Cadence discussion / Point release (Max)
+- [UKNR Benchmarking reports](https://github.com/UKNumericalRelativity/uknr-benchmarking-report)
+
+[unanswered question on mailing list](https://www.einsteintoolkit.org/tools/unanswered.php) / [open tickets sorted by update time](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc) / [tickets ready for review](https://github.com/EinsteinToolkit/tickets/issues?q=is%3Aissue%20state%3Aopen%20sort%3Aupdated-desc%20%22Please%20review%22)
 
 ## 2026-12-10
 
